@@ -1,0 +1,2893 @@
+{
+ "meta": {
+  "source": "GenRank.com",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-bedding",
+  "week_start": "2026-12-27",
+  "prev_week_start": "2026-12-20",
+  "methodology_version": "7.3",
+  "fetched_at": "2026-12-29T10:08:30+09:00"
+ },
+ "category": {
+  "key": "products-home-bedding",
+  "name_ko": "침구 및 타월",
+  "label": "침구·타월",
+  "level": 3,
+  "parent_key": null,
+  "ancestors": [
+   {
+    "key": "products",
+    "name": "제품"
+   },
+   {
+    "key": "products-home",
+    "name": "홈 및 리빙"
+   }
+  ]
+ },
+ "question_count": 11,
+ "answer_count": 66,
+ "answer_chars": 97388,
+ "prev_answer_count": 48,
+ "prev_question_count": 8,
+ "terms": [
+  {
+   "term": "세탁",
+   "slug": "세탁",
+   "def": "세탁기·건조기 사용 가능 여부와 관리 방법",
+   "forms": [
+    "세탁"
+   ],
+   "template": "통째로 세탁기 세탁이 가능해 관리가 쉽습니다.",
+   "answers": 41,
+   "mentions": 99,
+   "questions": 11,
+   "prev_answers": 23,
+   "prev_mentions": 65,
+   "delta": 18,
+   "quotes": [
+    {
+     "text": "내구성과 관리: 봉제선 마감의 단정함과 더불어, 세탁기 사용 가능 여부 및 권장 세탁법을 확인해야 침구를 오래 사용할 수 있습니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?",
+     "answer": 6
+    },
+    {
+     "text": "일반 시트처럼 탈부착이 매우 편해 자주 세탁하기 좋습니다 (단, 옆면이나 아랫면으로 액체가 스며들 위험은 지퍼형보다 조금 있습니다).",
+     "question": "waterproof-mattress-covers",
+     "qtext": "방수 되는 매트리스 커버 뭐가 좋아?",
+     "answer": 2
+    },
+    {
+     "text": "집먼지진드기 알레르기가 걱정된다면 세탁 가능한지, 제품별 시험 자료가 있는지, 원단 촉감이 괜찮은지를 우선 확인하면 됩니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "term": "촉감",
+   "slug": "촉감",
+   "def": "피부에 닿았을 때 느껴지는 부드러움이나 까슬함",
+   "forms": [
+    "촉감"
+   ],
+   "template": "첫날부터 부드러운 촉감이라 얼굴을 대도 자극이 적습니다.",
+   "answers": 36,
+   "mentions": 70,
+   "questions": 9,
+   "prev_answers": 21,
+   "prev_mentions": 38,
+   "delta": 15,
+   "quotes": [
+    {
+     "text": "극세사 이불의 경우, 포그나미와 같이 부드러운 촉감과 심플한 디자인을 갖춘 제품을 동대문 시장 등에서 찾아볼 수 있습니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 6
+    },
+    {
+     "text": "예산과 선호하는 촉감에 따라 알레르망, 세사(SESA), 헬렌스타인, 아망떼 등의 브랜드를 선택하는 것을 추천합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "따뜻한 극세사 이불은 브랜드마다 촉감, 두께감, 가격대가 다양해서 선호하시는 스타일에 따라 선택하시는 것이 좋습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "호텔",
+   "slug": "호텔",
+   "def": "5성급 호텔 침구처럼 도톰하고 고급스러운 느낌",
+   "forms": [
+    "호텔"
+   ],
+   "template": "5성급 호텔 침구처럼 도톰하고 고급스러운 분위기를 냅니다.",
+   "answers": 33,
+   "mentions": 188,
+   "questions": 9,
+   "prev_answers": 31,
+   "prev_mentions": 204,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "호텔베개와 같은 제품들은 목 받침이 확실하고 세 겹 구조로 쉽게 꺼지지 않으며, 순면 100% 등 순한 원단을 사용하는 경우가 있습니다.",
+     "question": "home-bedding-best-pillow",
+     "qtext": "목 편한 베개 브랜드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "호텔식·무난한 데일리 커버: 광폭 순면 60수 커버 세트나 워싱면 제품이 가격 대비 내구성과 통기성이 균형 잡힌 편입니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 4
+    },
+    {
+     "text": "특징: 호텔 수건 감성의 도톰함과 부드러움을 갖추면서도 가성비가 훌륭해 대량으로 선물하거나 부담 없는 선물용으로 좋습니다.",
+     "question": "home-bedding-transactional-towel",
+     "qtext": "집들이 선물용 수건 세트 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "먼지",
+   "slug": "먼지",
+   "def": "침구에서 날리거나 쌓이는 먼지. 알레르기와 관리의 기준입니다",
+   "forms": [
+    "먼지"
+   ],
+   "template": "먼지 날림이 적은 원단이라 침실 공기가 한결 깨끗합니다.",
+   "answers": 32,
+   "mentions": 90,
+   "questions": 10,
+   "prev_answers": 19,
+   "prev_mentions": 58,
+   "delta": 13,
+   "quotes": [
+    {
+     "text": "집먼지진드기 알레르기가 걱정된다면 세탁 가능한지, 제품별 시험 자료가 있는지, 원단 촉감이 괜찮은지를 우선 확인하면 됩니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 3
+    },
+    {
+     "text": "40수 코마사: 면을 빗질하여 미세한 먼지를 걸러낸 고급 원사로, 일반 수건보다 훨씬 부드럽고 먼지가 적어 선물용으로는 40수를 가장 추천합니다.",
+     "question": "home-bedding-transactional-towel",
+     "qtext": "집들이 선물용 수건 세트 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "호텔 침구의 핵심인 '60수 또는 80수 고밀도 면' 소재를 사용하여, 먼지 날림이 적고 몸에 감기지 않는 사박사박한 감성을 느낄 수 있습니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "부드러운",
+   "slug": "부드러운",
+   "def": "표면이 거칠지 않고 피부에 편안하게 닿는 촉감",
+   "forms": [
+    "부드러운",
+    "부드러움",
+    "부드럽게",
+    "부드러"
+   ],
+   "template": "표면이 부드러워 민감한 피부에도 부담이 없습니다.",
+   "answers": 32,
+   "mentions": 48,
+   "questions": 10,
+   "prev_answers": 20,
+   "prev_mentions": 32,
+   "delta": 12,
+   "quotes": [
+    {
+     "text": "특징: 호텔 수건 감성의 도톰함과 부드러움을 갖추면서도 가성비가 훌륭해 대량으로 선물하거나 부담 없는 선물용으로 좋습니다.",
+     "question": "home-bedding-transactional-towel",
+     "qtext": "집들이 선물용 수건 세트 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "극세사 이불의 경우, 포그나미와 같이 부드러운 촉감과 심플한 디자인을 갖춘 제품을 동대문 시장 등에서 찾아볼 수 있습니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 6
+    },
+    {
+     "text": "소재 및 특징: 부드러운 모달과 순면을 결합해 민감한 아기 피부에 자극이 적고 사계절 내내 활용하기 좋습니다.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "알러지케어",
+   "slug": "알러지케어",
+   "def": "먼지·진드기·알레르기 유발 물질을 줄이도록 만든 침구 기능",
+   "forms": [
+    "알러지케어",
+    "알러지 케어",
+    "알레르기",
+    "알러지"
+   ],
+   "template": "알러지케어 기능이라 비염이나 아토피가 있는 아이 방에도 쓰기 좋습니다.",
+   "answers": 31,
+   "mentions": 148,
+   "questions": 9,
+   "prev_answers": 23,
+   "prev_mentions": 99,
+   "delta": 8,
+   "quotes": [
+    {
+     "text": "알러지케어 침구 브랜드로는 알레르망과 파르페by알레르망, 호무로 등이 추천되며, 각 브랜드마다 특징적인 장점을 가지고 있습니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "라셀렌 헝가리 다운90% 에코 알러지케어 차렵 구스이불: 알러지케어 라인이 있어 민감한 분들이 살펴볼 만합니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "소재와 기능성: 순면, 모달, 텐셀 등 소재의 종류와 항균, 알레르기 방지 기능 여부를 확인하는 것이 중요합니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "순면",
+   "slug": "순면",
+   "def": "천연 면 100% 소재. 촉감이 부드럽고 통기성이 좋습니다",
+   "forms": [
+    "순면",
+    "면 100",
+    "면100"
+   ],
+   "template": "순면 100% 소재라 땀이 많은 밤에도 피부에 닿는 촉감이 부드럽습니다.",
+   "answers": 29,
+   "mentions": 75,
+   "questions": 10,
+   "prev_answers": 21,
+   "prev_mentions": 68,
+   "delta": 8,
+   "quotes": [
+    {
+     "text": "호텔식·무난한 데일리 커버: 광폭 순면 60수 커버 세트나 워싱면 제품이 가격 대비 내구성과 통기성이 균형 잡힌 편입니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 4
+    },
+    {
+     "text": "기존에 사용하던 이불솜이 있거나, 세탁과 관리가 편한 60수~120수 순면 커버로 호텔 침실 분위기만 깔끔하게 내고 싶을 때 좋습니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "라셀렌: 헝가리 다운90% 순면 구스이불 Q 1100g 한파용처럼 고충전 제품이 있습니다(11번가 검색 결과 기준).",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "고밀도",
+   "slug": "고밀도",
+   "def": "같은 면적에 실을 촘촘히 짠 원단. 먼지 날림이 적고 오래갑니다",
+   "forms": [
+    "고밀도"
+   ],
+   "template": "고밀도 원단이라 먼지가 덜 날리고 세탁해도 모양이 잘 유지됩니다.",
+   "answers": 27,
+   "mentions": 73,
+   "questions": 8,
+   "prev_answers": 21,
+   "prev_mentions": 44,
+   "delta": 6,
+   "quotes": [
+    {
+     "text": "호텔 침구의 핵심인 '60수 또는 80수 고밀도 면' 소재를 사용하여, 먼지 날림이 적고 몸에 감기지 않는 사박사박한 감성을 느낄 수 있습니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "마이크로화이바나 고밀도 원단을 사용한 알러지케어/먼지 없는 차렵이불 라인을 합리적인 가격에 판매하고 있습니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "저가형 제품은 세탁 후 보풀이 일어나거나 정전기가 심할 수 있으므로, 고밀도 원사나 워싱 가공·알러지케어 처리가 된 제품을 고르는 것이 좋습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "사계절",
+   "slug": "사계절",
+   "def": "계절에 상관없이 쓸 수 있는 두께·소재",
+   "forms": [
+    "사계절"
+   ],
+   "template": "사계절용 두께라 봄가을에는 이불만, 겨울에는 한 겹 더 덮어 쓰기 좋습니다.",
+   "answers": 26,
+   "mentions": 106,
+   "questions": 8,
+   "prev_answers": 21,
+   "prev_mentions": 89,
+   "delta": 5,
+   "quotes": [
+    {
+     "text": "하나만 고르라면: 사계절용으로 스타일링홈 제품을 먼저 보되, 구매 전 이불 단품인지 패드·베개커버 포함인지, 침대 크기에 맞는지 확인하세요.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 3
+    },
+    {
+     "text": "사계절 사용: Boll & Branch 침구는 여러 계절 내내 편안한 온도를 유지해 준다는 테스트 결과가 있습니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?",
+     "answer": 1
+    },
+    {
+     "text": "아솜느: 순면 100수 유아 낮잠이불 세트가 대표적이며, 사계절 덮을 수 있는 키즈이불이라는 평이 있습니다.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "모달",
+   "slug": "모달",
+   "def": "너도밤나무에서 뽑은 실로 만든 소재. 실크처럼 부드럽습니다",
+   "forms": [
+    "모달"
+   ],
+   "template": "모달 소재라 실크처럼 부드럽고 땀을 잘 흡수합니다.",
+   "answers": 25,
+   "mentions": 100,
+   "questions": 8,
+   "prev_answers": 14,
+   "prev_mentions": 66,
+   "delta": 11,
+   "quotes": [
+    {
+     "text": "장점: 화학적 소재의 바스락거림보다 부드럽고 자연스러운 면·모달 감촉을 선호하면서도 알러지 방지 기능을 챙기고 싶은 분들에게 적합합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "신생아~돌 이전: 태열과 땀이 많으므로 밤부(대나무) 소재나 얇은 거즈 블랭킷, 통기성 좋은 모달 100% 소재가 좋습니다.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "소재와 기능성: 순면, 모달, 텐셀 등 소재의 종류와 항균, 알레르기 방지 기능 여부를 확인하는 것이 중요합니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "차렵이불",
+   "slug": "차렵이불",
+   "def": "한 장으로 떠서 만든 가벼운 이불. 세탁이 쉽습니다",
+   "forms": [
+    "차렵이불",
+    "차렵 이불"
+   ],
+   "template": "차렵이불이라 가볍고 세탁기에 넣어 자주 빨 수 있습니다.",
+   "answers": 22,
+   "mentions": 136,
+   "questions": 7,
+   "prev_answers": 20,
+   "prev_mentions": 107,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "자주 빨아 쓰는 가성비 제품을 찾으신다면 ➡️ 누비지오, 마틸라 등의 먼지 없는 차렵이불을 살펴보시는 것을 추천합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "드므르: 바이오워싱과 진드기 방지 기능을 갖춘 보온 중심 차렵이불이며, 맘카페 입소문 제품으로 소개되어 있습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 1
+    },
+    {
+     "text": "코니크 극세사 풀세트는 차렵이불, 패드, 베개커버를 함께 제공하며 9만원대 국내생산 세트로 나와 있습니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "극세사",
+   "slug": "극세사",
+   "def": "아주 가는 실로 만든 소재. 가볍고 보온성이 높습니다",
+   "forms": [
+    "극세사"
+   ],
+   "template": "극세사 소재라 가볍지만 보온성이 높아 겨울에 따뜻합니다.",
+   "answers": 20,
+   "mentions": 119,
+   "questions": 5,
+   "prev_answers": 9,
+   "prev_mentions": 28,
+   "delta": 11,
+   "quotes": [
+    {
+     "text": "긴 모(장모, 라셀 극세사 등)는 이불 속에 들어가자마자 후끈할 정도로 보온성이 극대화되지만 무게감이 좀 더 나갈 수 있습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 2
+    },
+    {
+     "text": "극세사 이불의 경우, 포그나미와 같이 부드러운 촉감과 심플한 디자인을 갖춘 제품을 동대문 시장 등에서 찾아볼 수 있습니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 6
+    },
+    {
+     "text": "침실 환경(아이 방, 반려동물 여부, 피부 민감도)이나 원하는 소재(면, 마이크로화이바, 극세사 등), 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "양면",
+   "slug": "양면",
+   "def": "앞뒤의 소재·색이 달라 계절이나 분위기에 맞춰 뒤집어 쓰는 방식",
+   "forms": [
+    "양면"
+   ],
+   "template": "양면이라 계절과 분위기에 맞춰 뒤집어 쓸 수 있습니다.",
+   "answers": 18,
+   "mentions": 39,
+   "questions": 9,
+   "prev_answers": 8,
+   "prev_mentions": 18,
+   "delta": 10,
+   "quotes": [
+    {
+     "text": "4만 원대 (겨울용 양면 세트): 마이크로화이버와 극세사를 붙인 양면 세트는 겨울 보온이 필요할 때 고려할 만합니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 1
+    },
+    {
+     "text": "양면으로 사용할 수 있고, 오코텍스 인증을 받았다고 안내돼 있습니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "카드에 표시된 상품은 퀸·킹 겸용이며, 양면으로 사용할 수 있습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "진드기",
+   "slug": "진드기",
+   "def": "침구에 사는 집먼지진드기. 차단·방지 기능의 기준이 됩니다",
+   "forms": [
+    "진드기"
+   ],
+   "template": "진드기 차단 원단이라 매트리스까지 위생적으로 관리할 수 있습니다.",
+   "answers": 17,
+   "mentions": 45,
+   "questions": 7,
+   "prev_answers": 12,
+   "prev_mentions": 21,
+   "delta": 5,
+   "quotes": [
+    {
+     "text": "집먼지진드기 알레르기가 걱정된다면 세탁 가능한지, 제품별 시험 자료가 있는지, 원단 촉감이 괜찮은지를 우선 확인하면 됩니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 3
+    },
+    {
+     "text": "드므르: 바이오워싱과 진드기 방지 기능을 갖춘 보온 중심 차렵이불이며, 맘카페 입소문 제품으로 소개되어 있습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 1
+    },
+    {
+     "text": "진드기 방지 처리가 되어 있고 건조기 사용이 비교적 자유로워 1인 가구와 반려동물 양육 가정에서 가성비로 가장 많이 찾는 소재입니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "포근",
+   "slug": "포근",
+   "def": "감싸 안기는 듯 따뜻하고 편안한 느낌",
+   "forms": [
+    "포근"
+   ],
+   "template": "포근하게 감싸는 두께라 겨울밤에도 춥지 않습니다.",
+   "answers": 17,
+   "mentions": 26,
+   "questions": 7,
+   "prev_answers": 12,
+   "prev_mentions": 22,
+   "delta": 5,
+   "quotes": [
+    {
+     "text": "따뜻함을 중시하고 포근한 촉감을 선호한다면 극세사 이불이 적합하며, 자가 발열 솜이 들어간 제품도 있습니다.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+     "answer": 6
+    },
+    {
+     "text": "장점: 크라운구스 특유의 높은 필파워와 200수급 고밀도 커버로 실제 특급 호텔에 누운 듯한 포근함을 줍니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "세사온라인 무무 마이크로 알러지케어 차렵이불은 고밀도 마이크로화이버 원단을 사용하여 몸에 착 감기지 않고 쾌적하며, 바스락거리는 포근함이 있습니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "통기성",
+   "slug": "통기성",
+   "def": "공기가 잘 통하는 정도. 땀과 습기를 배출합니다",
+   "forms": [
+    "통기"
+   ],
+   "template": "통기성이 좋은 원단이라 더운 밤에도 땀이 덜 찹니다.",
+   "answers": 16,
+   "mentions": 24,
+   "questions": 7,
+   "prev_answers": 12,
+   "prev_mentions": 22,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "신생아~돌 이전: 태열과 땀이 많으므로 밤부(대나무) 소재나 얇은 거즈 블랭킷, 통기성 좋은 모달 100% 소재가 좋습니다.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "호텔식·무난한 데일리 커버: 광폭 순면 60수 커버 세트나 워싱면 제품이 가격 대비 내구성과 통기성이 균형 잡힌 편입니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 4
+    },
+    {
+     "text": "더위를 많이 타는 분에게는 체온 조절 기능이 뛰어나고 통기성이 좋은 침구 소재를 선택하는 것이 좋습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "구스",
+   "slug": "구스",
+   "def": "거위 솜털. 가볍고 보온성이 뛰어난 이불 충전재",
+   "forms": [
+    "구스",
+    "거위 솜",
+    "거위털"
+   ],
+   "template": "구스 충전재라 가볍고 보온성이 뛰어납니다.",
+   "answers": 15,
+   "mentions": 142,
+   "questions": 5,
+   "prev_answers": 20,
+   "prev_mentions": 170,
+   "delta": -5,
+   "quotes": [
+    {
+     "text": "추천 이유: 최상위 등급의 구스다운은 물론, 로열 패밀리들이 찾는다는 아이더다운(Eiderdown) 라인까지 다루고 있습니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "박홍근홈패션 / 크라운구스 등: 전통 있는 혼수 침구 브랜드로, 고급스러운 자수나 격식 있는 디자인을 찾을 때 좋습니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?",
+     "answer": 2
+    },
+    {
+     "text": "장점: 크라운구스 특유의 높은 필파워와 200수급 고밀도 커버로 실제 특급 호텔에 누운 듯한 포근함을 줍니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "60수",
+   "slug": "60수",
+   "def": "원단의 실 굵기 단위. 숫자가 클수록 가늘고 촘촘합니다",
+   "forms": [
+    "60수"
+   ],
+   "template": "60수 고밀도 원단이라 더 매끄럽고 촘촘한 촉감입니다.",
+   "answers": 15,
+   "mentions": 33,
+   "questions": 7,
+   "prev_answers": 11,
+   "prev_mentions": 21,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "호텔식·무난한 데일리 커버: 광폭 순면 60수 커버 세트나 워싱면 제품이 가격 대비 내구성과 통기성이 균형 잡힌 편입니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 4
+    },
+    {
+     "text": "기존에 사용하던 이불솜이 있거나, 세탁과 관리가 편한 60수~120수 순면 커버로 호텔 침실 분위기만 깔끔하게 내고 싶을 때 좋습니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "layer 듀라론 냉감이불은 고밀도 60수 원단에 냉감 듀라론 소재를 더해 시원한 느낌을 줍니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "도톰",
+   "slug": "도톰",
+   "def": "두께가 있는 편인 느낌",
+   "forms": [
+    "도톰"
+   ],
+   "template": "도톰한 두께라 한겨울에도 충분히 따뜻합니다.",
+   "answers": 15,
+   "mentions": 16,
+   "questions": 6,
+   "prev_answers": 5,
+   "prev_mentions": 9,
+   "delta": 10,
+   "quotes": [
+    {
+     "text": "특징: 호텔 수건 감성의 도톰함과 부드러움을 갖추면서도 가성비가 훌륭해 대량으로 선물하거나 부담 없는 선물용으로 좋습니다.",
+     "question": "home-bedding-transactional-towel",
+     "qtext": "집들이 선물용 수건 세트 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "옆으로 자주 잔다면 어깨 높이 때문에 양옆이 평소보다 도톰하고, 어깨가 눌리지 않도록 공간이 있는 베개가 목과 어깨에 무리를 주지 않습니다.",
+     "question": "home-bedding-best-pillow",
+     "qtext": "목 편한 베개 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "도톰하고 포근한 토퍼와 이불 구성이 잘 되어 있어 아이가 안락함을 느끼기 좋습니다.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "텐셀",
+   "slug": "텐셀",
+   "def": "유칼립투스 펄프로 만든 소재. 냉감과 흡습성이 좋습니다",
+   "forms": [
+    "텐셀"
+   ],
+   "template": "텐셀 소재라 피부에 닿는 순간 시원하고 땀을 잘 흡수합니다.",
+   "answers": 12,
+   "mentions": 23,
+   "questions": 8,
+   "prev_answers": 6,
+   "prev_mentions": 15,
+   "delta": 6,
+   "quotes": [
+    {
+     "text": "소재와 기능성: 순면, 모달, 텐셀 등 소재의 종류와 항균, 알레르기 방지 기능 여부를 확인하는 것이 중요합니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?",
+     "answer": 6
+    },
+    {
+     "text": "2026년 기준 쿠팡 인기 제품 중에는 고급 텐셀모달 소재를 사용한 호텔식 침구 세트인 루시니크 제품이 있습니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "피부가 예민하거나 포근한 촉감을 좋아한다면 워싱면이나 텐셀 모달 혼방 제품을 추천합니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?",
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "slug": "home-bedding-best-pillow",
+   "text": "목 편한 베개 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 7992,
+   "terms": [
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "호텔베개와 같은 제품들은 목 받침이 확실하고 세 겹 구조로 쉽게 꺼지지 않으며, 순면 100% 등 순한 원단을 사용하는 경우가 있습니다.",
+     "term": "호텔",
+     "slug": "호텔"
+    },
+    {
+     "text": "소재 선택: 단단하게 목을 받쳐주는 것을 원하면 고밀도 메모리폼이나 기능성 하드 폼, 푹신하고 부드러운 안김을 원하면 라텍스나 고급 메모리폼을 고르시는 것이 좋습니다.",
+     "term": "부드러운",
+     "slug": "부드러운"
+    },
+    {
+     "text": "커버를 분리할 수 있고, 양면으로 사용할 수 있습니다.",
+     "term": "양면",
+     "slug": "양면"
+    },
+    {
+     "text": "프랑떼 워셔블 메모리폼 경추베개: 통째로 세탁할 수 있는 메모리폼 제품이라 위생 관리가 편합니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "엣지홈",
+     "name": "엣지홈"
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아"
+    },
+    {
+     "slug": "템퍼",
+     "name": "템퍼"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-bedding-best-allergy-care",
+   "text": "알러지케어 침구 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9890,
+   "terms": [
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 6,
+     "mentions": 75
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 6,
+     "mentions": 32
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 6,
+     "mentions": 20
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 5,
+     "mentions": 15
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 4,
+     "mentions": 28
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 4,
+     "mentions": 15
+    },
+    {
+     "term": "극세사",
+     "slug": "극세사",
+     "answers": 4,
+     "mentions": 13
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 4,
+     "mentions": 11
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 3,
+     "mentions": 11
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 3,
+     "mentions": 10
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 2,
+     "mentions": 12
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 1,
+     "mentions": 2
+    }
+   ],
+   "highlights": [
+    {
+     "text": "집먼지진드기 알레르기가 걱정된다면 세탁 가능한지, 제품별 시험 자료가 있는지, 원단 촉감이 괜찮은지를 우선 확인하면 됩니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "자체 개발한 '알러지 X-커버' 특수 공법 원단을 사용하여 집먼지진드기와 유해 물질을 완벽히 차단하고, 먼지 날림이 거의 없습니다.",
+     "term": "먼지",
+     "slug": "먼지"
+    },
+    {
+     "text": "세사온라인 무무 마이크로 알러지케어 차렵이불은 고밀도 마이크로화이버 원단을 사용하여 몸에 착 감기지 않고 쾌적하며, 바스락거리는 포근함이 있습니다.",
+     "term": "알러지케어",
+     "slug": "알러지케어"
+    },
+    {
+     "text": "집먼지 진드기는 이불이 눅눅할 때 빨리 번식하므로, 알러지케어 침구를 쓰더라도 정기적으로 세탁하고 완전히 건조하는 관리가 여전히 중요합니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    },
+    {
+     "slug": "쁘리엘르",
+     "name": "쁘리엘르"
+    },
+    {
+     "slug": "세사리빙",
+     "name": "세사리빙"
+    },
+    {
+     "slug": "아망떼",
+     "name": "아망떼"
+    },
+    {
+     "slug": "알레르망",
+     "name": "알레르망"
+    },
+    {
+     "slug": "엣지홈",
+     "name": "엣지홈"
+    },
+    {
+     "slug": "헬렌스타인",
+     "name": "헬렌스타인"
+    },
+    {
+     "slug": "호무로",
+     "name": "호무로"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "bedding-bed-sheet-brands-ko",
+   "text": "가장 좋은 침구 브랜드는?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 6884,
+   "terms": [
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 6,
+     "mentions": 18
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 5,
+     "mentions": 16
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 5,
+     "mentions": 12
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 4,
+     "mentions": 18
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "구스",
+     "slug": "구스",
+     "answers": 3,
+     "mentions": 14
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 3,
+     "mentions": 8
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "극세사",
+     "slug": "극세사",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 1,
+     "mentions": 10
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "소재와 기능성: 순면, 모달, 텐셀 등 소재의 종류와 항균, 알레르기 방지 기능 여부를 확인하는 것이 중요합니다.",
+     "term": "알러지케어",
+     "slug": "알러지케어"
+    },
+    {
+     "text": "알레르기·먼지 관리와 세탁 편의성을 중시할 때 선택하기 좋습니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "쁘리엘르 데일리체크 디어그린은 겨울용 극세사 차렵이불로, 구매 후기에서는 체크무늬와 포근한 촉감이 장점으로 소개됐어요.",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "집먼지 진드기 차단 효과가 뛰어나며, 먼지가 잘 붙지 않아 비염이나 알레르기가 있는 분들에게 인기가 높습니다.",
+     "term": "먼지",
+     "slug": "먼지"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "frette-2",
+     "name": "Frette"
+    },
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    },
+    {
+     "slug": "쁘리엘르",
+     "name": "쁘리엘르"
+    },
+    {
+     "slug": "세사리빙",
+     "name": "세사리빙"
+    },
+    {
+     "slug": "소프라움",
+     "name": "소프라움"
+    },
+    {
+     "slug": "알레르망",
+     "name": "알레르망"
+    },
+    {
+     "slug": "엣지홈",
+     "name": "엣지홈"
+    },
+    {
+     "slug": "크라운구스",
+     "name": "크라운구스"
+    },
+    {
+     "slug": "템퍼",
+     "name": "템퍼"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "bedding-brands-offer-value-money-ko",
+   "text": "가성비 좋은 침구는?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 7983,
+   "terms": [
+    {
+     "term": "극세사",
+     "slug": "극세사",
+     "answers": 6,
+     "mentions": 22
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 5,
+     "mentions": 23
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 5,
+     "mentions": 12
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 5,
+     "mentions": 6
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 4,
+     "mentions": 28
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 4,
+     "mentions": 13
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 4,
+     "mentions": 12
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 4,
+     "mentions": 11
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 4,
+     "mentions": 6
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "구스",
+     "slug": "구스",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "호텔식·무난한 데일리 커버: 광폭 순면 60수 커버 세트나 워싱면 제품이 가격 대비 내구성과 통기성이 균형 잡힌 편입니다.",
+     "term": "호텔",
+     "slug": "호텔"
+    },
+    {
+     "text": "극세사 이불의 경우, 포그나미와 같이 부드러운 촉감과 심플한 디자인을 갖춘 제품을 동대문 시장 등에서 찾아볼 수 있습니다.",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "한국에서 사계절용 차렵이불을 찾는다면, 제일 무난한 가성비 선택은 스타일링홈 60수 고밀도 순면 차렵이불세트예요.",
+     "term": "순면",
+     "slug": "순면"
+    },
+    {
+     "text": "겨울용 극세사 제품 중 집먼지진드기 차단 기능이 안내된 후보예요.",
+     "term": "먼지",
+     "slug": "먼지"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    },
+    {
+     "slug": "세사리빙",
+     "name": "세사리빙"
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-bedding-best-goose-down",
+   "text": "구스 이불 좋은 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 10406,
+   "terms": [
+    {
+     "term": "구스",
+     "slug": "구스",
+     "answers": 6,
+     "mentions": 94
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 6,
+     "mentions": 36
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 5,
+     "mentions": 19
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "라셀렌: 헝가리 다운90% 순면 구스이불 Q 1100g 한파용처럼 고충전 제품이 있습니다(11번가 검색 결과 기준).",
+     "term": "순면",
+     "slug": "순면"
+    },
+    {
+     "text": "특징: 알레르망은 알러지 케어 원단 기술로 유명하며, 구스 이불 역시 집먼지 진드기 차단 원단과 결합된 제품들이 많아 피부가 예민하거나 먼지 없는 이불을 선호하는 분들에게 인기입니다.",
+     "term": "먼지",
+     "slug": "먼지"
+    },
+    {
+     "text": "구스 이불은 브랜드보다 솜털 비율·충전량·필파워·세탁/A/S를 같이 보는 게 좋아요.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "크라운구스는 로열 워런트 베딩 브랜드로, 힐튼이나 신라호텔 등 글로벌 5성급 호텔에 사용되는 명품 침구를 선보이는 브랜드로 추천됩니다.",
+     "term": "호텔",
+     "slug": "호텔"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "바운티풀",
+     "name": "바운티풀"
+    },
+    {
+     "slug": "소프라움",
+     "name": "소프라움"
+    },
+    {
+     "slug": "알레르망",
+     "name": "알레르망"
+    },
+    {
+     "slug": "크라운구스",
+     "name": "크라운구스"
+    },
+    {
+     "slug": "헬렌스타인",
+     "name": "헬렌스타인"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-bedding-transactional-towel",
+   "text": "집들이 선물용 수건 세트 추천해 줘",
+   "intent": "transactional",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8747,
+   "terms": [
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 5,
+     "mentions": 23
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 5,
+     "mentions": 6
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 3,
+     "mentions": 8
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "특징: 호텔 수건 감성의 도톰함과 부드러움을 갖추면서도 가성비가 훌륭해 대량으로 선물하거나 부담 없는 선물용으로 좋습니다.",
+     "term": "호텔",
+     "slug": "호텔"
+    },
+    {
+     "text": "올리이 호텔수건 3P 선물포장: 순면·뱀부·모달 소재를 한 번에 경험할 수 있고 오코텍스 1등급·무형광을 내세워 촉감 취향을 모를 때 고르기 좋습니다 (29,900원대 표기).",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "코마사로 짜여진 면 100%, 40수 타월로, 일반적인 타월 대비 살짝 도톰한 두께감이 특징이고, 옐로우·화이트·그레이·컬러혼합 중 고를 수 있어요.",
+     "term": "순면",
+     "slug": "순면"
+    },
+    {
+     "text": "장수와 도톰함이 선물답고, 일상용으로도 부담이 적습니다.",
+     "term": "도톰",
+     "slug": "도톰"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "bedding-brands-hot-sleepers-ko",
+   "text": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?",
+   "intent": null,
+   "weeks_measured": 11,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8353,
+   "terms": [
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 5,
+     "mentions": 11
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 3,
+     "mentions": 10
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 2,
+     "mentions": 15
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "부드러움·보송함(텐셀 모달·뱀부·고밀도 면): 수분을 머금었다가 금세 날려 보내는 성질이 있어 눅눅함이 덜하고, 난방을 틀어 두꺼운 이불이 부담스러운 실내에서도 경량·모달 표기를 확인하면 덜 답답합니다.",
+     "term": "부드러운",
+     "slug": "부드러운"
+    },
+    {
+     "text": "호무로 슈퍼하이쿨9 침구는 텐셀 리오셀 혼방 원단을 사용하여 냉감 기능을 유지하면서도 부드러운 촉감을 제공합니다.",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "세 브랜드 모두 여름용 냉감 차렵이불을 판매하며, 베베데코와 쁘리엘르는 손세탁, 하이얀은 세탁기 사용이 가능합니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "리오셀·비스코스 이불: 이케아 자료에 따르면 비스코스 섬유는 과한 열을 흡수했다가 체온이 떨어지면 열을 다시 방출하고, 리오셀 섬유는 통기성과 흡수성이 좋습니다.",
+     "term": "통기성",
+     "slug": "통기성"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    },
+    {
+     "slug": "쁘리엘르",
+     "name": "쁘리엘르"
+    },
+    {
+     "slug": "아망떼",
+     "name": "아망떼"
+    },
+    {
+     "slug": "알레르망",
+     "name": "알레르망"
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아"
+    },
+    {
+     "slug": "템퍼",
+     "name": "템퍼"
+    },
+    {
+     "slug": "호무로",
+     "name": "호무로"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-bedding-best-hotel-bedding",
+   "text": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 10117,
+   "terms": [
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 6,
+     "mentions": 102
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "구스",
+     "slug": "구스",
+     "answers": 4,
+     "mentions": 30
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 4,
+     "mentions": 23
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 4,
+     "mentions": 18
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 4,
+     "mentions": 13
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 4,
+     "mentions": 4
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 3,
+     "mentions": 20
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 2,
+     "mentions": 14
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 1,
+     "mentions": 5
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "기존에 사용하던 이불솜이 있거나, 세탁과 관리가 편한 60수~120수 순면 커버로 호텔 침실 분위기만 깔끔하게 내고 싶을 때 좋습니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "2026년 기준 쿠팡 인기 제품 중에는 고급 텐셀모달 소재를 사용한 호텔식 침구 세트인 루시니크 제품이 있습니다.",
+     "term": "호텔",
+     "slug": "호텔"
+    },
+    {
+     "text": "플로라침구는 모달과 면을 사용한 차렵이불, 규아르는 모달 소재의 이불커버 세트, 자미와침구는 고밀도 차렵이불을 선보입니다.",
+     "term": "고밀도",
+     "slug": "고밀도"
+    },
+    {
+     "text": "소재와 기능성: 호텔식 침구는 피부에 닿는 촉감, 천연 소재(예: 프랑스산 천연 울), 알레르기 방지 기능 등을 종합적으로 고려해야 합니다.",
+     "term": "촉감",
+     "slug": "촉감"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "frette-2",
+     "name": "Frette"
+    },
+    {
+     "slug": "바운티풀",
+     "name": "바운티풀"
+    },
+    {
+     "slug": "아망떼",
+     "name": "아망떼"
+    },
+    {
+     "slug": "크라운구스",
+     "name": "크라운구스"
+    },
+    {
+     "slug": "헬렌스타인",
+     "name": "헬렌스타인"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "baby-blanket-bedding-brands",
+   "text": "아기 이불 좋은 브랜드 추천해 줘",
+   "intent": null,
+   "weeks_measured": 1,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9096,
+   "terms": [
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 5,
+     "mentions": 16
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 5,
+     "mentions": 15
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 5,
+     "mentions": 15
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 4,
+     "mentions": 24
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 4,
+     "mentions": 17
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 4,
+     "mentions": 6
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "극세사",
+     "slug": "극세사",
+     "answers": 2,
+     "mentions": 8
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "소재 및 특징: 부드러운 모달과 순면을 결합해 민감한 아기 피부에 자극이 적고 사계절 내내 활용하기 좋습니다.",
+     "term": "부드러운",
+     "slug": "부드러운"
+    },
+    {
+     "text": "극세사는 부드러운 촉감이 장점이지만 여름에는 덥게 느껴질 수 있습니다.",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "어린이집 입소 시기: 세탁이 편리하고 아이가 가볍게 덮을 수 있는 모달 혼방 차렵이불이나 낮잠이불 세트(포몽드, 비비엔다 등)를 많이 선택합니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "오리봉봉은 모달 소재의 차렵이불로, 사계절과 간절기용으로 소개돼요.",
+     "term": "사계절",
+     "slug": "사계절"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    },
+    {
+     "slug": "비비엔다-baby-products-brand",
+     "name": "비비엔다"
+    },
+    {
+     "slug": "쁘리엘르",
+     "name": "쁘리엘르"
+    },
+    {
+     "slug": "알레르망",
+     "name": "알레르망"
+    }
+   ],
+   "prev_measured": false
+  },
+  {
+   "slug": "warm-microfiber-duvets",
+   "text": "따뜻한 극세사 이불 어느 브랜드가 좋아?",
+   "intent": null,
+   "weeks_measured": 1,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8747,
+   "terms": [
+    {
+     "term": "극세사",
+     "slug": "극세사",
+     "answers": 6,
+     "mentions": 70
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 5,
+     "mentions": 24
+    },
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 5,
+     "mentions": 14
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 5,
+     "mentions": 14
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 4,
+     "mentions": 16
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 4,
+     "mentions": 11
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 3,
+     "mentions": 11
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 2,
+     "mentions": 8
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 2,
+     "mentions": 7
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 1,
+     "mentions": 6
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 1,
+     "mentions": 4
+    },
+    {
+     "term": "구스",
+     "slug": "구스",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "따뜻함을 중시하고 포근한 촉감을 선호한다면 극세사 이불이 적합하며, 자가 발열 솜이 들어간 제품도 있습니다.",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "저가형 제품은 세탁 후 보풀이 일어나거나 정전기가 심할 수 있으므로, 고밀도 원사나 워싱 가공·알러지케어 처리가 된 제품을 고르는 것이 좋습니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "먼지 날림 여부: 저가형 극세사 중 일부는 초기 사용 시 털 빠짐이나 먼지가 날릴 수 있으므로, 알러지 케어 가공이 되었거나 고밀도 마감이 된 제품을 고르시면 훨씬 쾌적하게 덮으실 수 있습니다.",
+     "term": "먼지",
+     "slug": "먼지"
+    },
+    {
+     "text": "드므르: 바이오워싱과 진드기 방지 기능을 갖춘 보온 중심 차렵이불이며, 맘카페 입소문 제품으로 소개되어 있습니다.",
+     "term": "차렵이불",
+     "slug": "차렵이불"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "마틸라",
+     "name": "마틸라"
+    },
+    {
+     "slug": "쁘리엘르",
+     "name": "쁘리엘르"
+    },
+    {
+     "slug": "세사리빙",
+     "name": "세사리빙"
+    },
+    {
+     "slug": "아망떼",
+     "name": "아망떼"
+    },
+    {
+     "slug": "알레르망",
+     "name": "알레르망"
+    },
+    {
+     "slug": "엣지홈",
+     "name": "엣지홈"
+    }
+   ],
+   "prev_measured": false
+  },
+  {
+   "slug": "waterproof-mattress-covers",
+   "text": "방수 되는 매트리스 커버 뭐가 좋아?",
+   "intent": null,
+   "weeks_measured": 1,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9173,
+   "terms": [
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 5,
+     "mentions": 12
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 3,
+     "mentions": 17
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 3,
+     "mentions": 8
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 1,
+     "mentions": 4
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "알러지케어 기능이나 누빔 처리가 되어 있어 가성비 좋게 자주 세탁하며 쓰기 좋습니다.",
+     "term": "세탁",
+     "slug": "세탁"
+    },
+    {
+     "text": "사용 목적에 따른 조합: 매트리스를 보호하기 위해 방수 커버를 먼저 씌우고, 그 위에 촉감을 위한 순면 커버를 덧대는 이중 구성이 권장됩니다.",
+     "term": "촉감",
+     "slug": "촉감"
+    },
+    {
+     "text": "6면 방수와 진드기 차단을 내세운 지퍼형 커버예요.",
+     "term": "진드기",
+     "slug": "진드기"
+    },
+    {
+     "text": "브랜드별 권장 주기(예: 삼분의일 FAQ 기준 2~3개월마다 세탁기 세탁 후 자연건조 등)를 확인하세요.",
+     "term": "세탁",
+     "slug": "세탁"
+    }
+   ],
+   "entities": [],
+   "prev_measured": false
+  }
+ ],
+ "entities": [
+  {
+   "slug": "알레르망",
+   "name": "알레르망",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/알레르망",
+   "quotes": [
+    {
+     "text": "예산과 선호하는 촉감에 따라 알레르망, 세사(SESA), 헬렌스타인, 아망떼 등의 브랜드를 선택하는 것을 추천합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "다만 소비자원 결과는 알레르망 베이비의 특정 제품을 시험한 것이므로 성인용 제품의 성능까지 같다고 볼 수는 없습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "예산과 디자인 선택 폭: 파르페 by 알레르망 — 다양한 소재와 가격대의 제품이 있습니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    }
+   ],
+   "named_questions": [
+    "baby-blanket-bedding-brands",
+    "bedding-bed-sheet-brands-ko",
+    "bedding-brands-hot-sleepers-ko",
+    "home-bedding-best-allergy-care",
+    "home-bedding-best-goose-down",
+    "warm-microfiber-duvets"
+   ]
+  },
+  {
+   "slug": "마틸라",
+   "name": "마틸라",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/마틸라",
+   "quotes": [
+    {
+     "text": "자주 빨아 쓰는 가성비 제품을 찾으신다면 ➡️ 누비지오, 마틸라 등의 먼지 없는 차렵이불을 살펴보시는 것을 추천합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "마틸라와 라뽐므와 같은 브랜드들은 트렌디한 디자인이나 자연 친화적인 소재를 추구하는 침구 브랜드를 포함하고 있습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "신혼 침구의 경우, 디자인에 집중한 가성비 이불 업체인 마틸라 등에서 합리적인 가격대의 제품을 찾아볼 수 있습니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?"
+    }
+   ],
+   "named_questions": [
+    "baby-blanket-bedding-brands",
+    "bedding-bed-sheet-brands-ko",
+    "bedding-brands-hot-sleepers-ko",
+    "bedding-brands-offer-value-money-ko",
+    "home-bedding-best-allergy-care",
+    "home-bedding-transactional-towel",
+    "warm-microfiber-duvets"
+   ]
+  },
+  {
+   "slug": "크라운구스",
+   "name": "크라운구스",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/크라운구스",
+   "quotes": [
+    {
+     "text": "박홍근홈패션 / 크라운구스 등: 전통 있는 혼수 침구 브랜드로, 고급스러운 자수나 격식 있는 디자인을 찾을 때 좋습니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "장점: 크라운구스 특유의 높은 필파워와 200수급 고밀도 커버로 실제 특급 호텔에 누운 듯한 포근함을 줍니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "구스 이불은 예산과 선호하는 무게감에 따라 선택지가 갈리지만, 품질과 인지도를 기준으로 크라운구스, 소프라움, 헬렌스타인, 도아드림(헤베나) 을 가장 추천합니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "bedding-bed-sheet-brands-ko",
+    "home-bedding-best-goose-down",
+    "home-bedding-best-hotel-bedding"
+   ]
+  },
+  {
+   "slug": "헬렌스타인",
+   "name": "헬렌스타인",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/헬렌스타인",
+   "quotes": [
+    {
+     "text": "예산과 선호하는 촉감에 따라 알레르망, 세사(SESA), 헬렌스타인, 아망떼 등의 브랜드를 선택하는 것을 추천합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "제로어클락은 헝가리산과 폴란드산 제품을 비교할 수 있고, 헬렌스타인은 높은 필파워의 폴란드산 제품을, 도아드림은 헝가리산과 폴란드산 제품을 선택할 수 있습니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "특징: 국내 호텔 베딩 전문 브랜드 헬렌스타인의 80수 고밀도 순면 커버 세트입니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-bedding-best-allergy-care",
+    "home-bedding-best-goose-down",
+    "home-bedding-best-hotel-bedding"
+   ]
+  },
+  {
+   "slug": "템퍼",
+   "name": "템퍼",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/템퍼",
+   "quotes": [
+    {
+     "text": "베개·매트리스 열감: 이불만 바꿔도 열이 남는다면 템퍼 같은 쿨링 계열 베개나 통풍 구조를 함께 검토하는 편이 낫습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "템퍼(Tempur) 오리지널: NASA 기술 기반의 압력 완화 소재로 알려져 있고, 목 지지 제품으로 자주 언급됩니다.",
+     "question": "home-bedding-best-pillow",
+     "qtext": "목 편한 베개 브랜드 추천해 줘"
+    },
+    {
+     "text": "매트리스 쪽까지 함께 본다면: 국내에선 에이스, 시몬스, 베스트슬립 등, 해외 초고가·특수 라인으로는 헤스텐스나 템퍼 등이 거론됩니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    }
+   ],
+   "named_questions": [
+    "bedding-bed-sheet-brands-ko",
+    "bedding-brands-hot-sleepers-ko",
+    "home-bedding-best-pillow"
+   ]
+  },
+  {
+   "slug": "호무로",
+   "name": "호무로",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/호무로",
+   "quotes": [
+    {
+     "text": "알러지케어 침구 브랜드로는 알레르망과 파르페by알레르망, 호무로 등이 추천되며, 각 브랜드마다 특징적인 장점을 가지고 있습니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "닿자마자 차가운 느낌이 우선: 호무로 슈퍼하이쿨, 프랑떼 듀라론 같은 냉감 소재 제품을 비교해볼 만합니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "다만 호무로 페이지 자체가 할인 행사 안내 중심이라 상품 상태는 달라질 수 있습니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "bedding-brands-hot-sleepers-ko",
+    "home-bedding-best-allergy-care"
+   ]
+  },
+  {
+   "slug": "쁘리엘르",
+   "name": "쁘리엘르",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/쁘리엘르",
+   "quotes": [
+    {
+     "text": "쁘리엘르 상품은 손세탁으로 안내돼 있으니 세탁 방법을 먼저 확인하는 편이 좋아요.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?"
+    },
+    {
+     "text": "쁘리엘르 데일리체크 디어그린은 겨울용 극세사 차렵이불로, 구매 후기에서는 체크무늬와 포근한 촉감이 장점으로 소개됐어요.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "세 브랜드 모두 여름용 냉감 차렵이불을 판매하며, 베베데코와 쁘리엘르는 손세탁, 하이얀은 세탁기 사용이 가능합니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    }
+   ],
+   "named_questions": [
+    "baby-blanket-bedding-brands",
+    "bedding-bed-sheet-brands-ko",
+    "bedding-brands-hot-sleepers-ko",
+    "home-bedding-best-allergy-care",
+    "warm-microfiber-duvets"
+   ]
+  },
+  {
+   "slug": "frette-2",
+   "name": "Frette",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/frette-2",
+   "quotes": [
+    {
+     "text": "프레떼(FRETTE) — 예산을 넉넉히 잡고 유럽 호텔식의 고급스럽고 클래식한 느낌을 원할 때 추천해요.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "예산에 따라 Quince(저가), Brooklinen(중가), Boll & Branch·Frette(고가) 순으로 생각하면 편합니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "프레떼 (Frette) / 스페라 (Sferra): 이탈리아 기반의 세계적인 럭셔리 베딩 브랜드입니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    }
+   ],
+   "named_questions": [
+    "bedding-bed-sheet-brands-ko",
+    "home-bedding-best-hotel-bedding"
+   ]
+  },
+  {
+   "slug": "세사리빙",
+   "name": "세사리빙",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/세사리빙",
+   "quotes": [
+    {
+     "text": "먼지 민감·기숙사/세탁 빈도 높음: 극세사·마이크로화이바 계열은 세탁과 관리가 편하고, 세사리빙 같은 알레르기 케어 지향 라인은 행사·단품 위주로 접근하면 부담을 낮출 수 있습니다.",
+     "question": "bedding-brands-offer-value-money-ko",
+     "qtext": "가성비 좋은 침구는?"
+    },
+    {
+     "text": "기능성·브랜드 신뢰도 우선: 세사리빙 — 고밀도 극세사 원단을 사용하는 제품이 있고, 가격대는 상대적으로 높은 편이에요.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?"
+    },
+    {
+     "text": "세사리빙 — 알러지케어 제품군이 다양하고, 공식몰에서 원단 관련 시험 정보를 공개하고 있어요.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "bedding-bed-sheet-brands-ko",
+    "bedding-brands-offer-value-money-ko",
+    "home-bedding-best-allergy-care",
+    "warm-microfiber-duvets"
+   ]
+  },
+  {
+   "slug": "소프라움",
+   "name": "소프라움",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/소프라움",
+   "quotes": [
+    {
+     "text": "구스 이불은 예산과 선호하는 무게감에 따라 선택지가 갈리지만, 품질과 인지도를 기준으로 크라운구스, 소프라움, 헬렌스타인, 도아드림(헤베나) 을 가장 추천합니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "구스·백화점 프리미엄: 크라운구스나 소프라움은 구스·프리미엄 라인 쪽에서 이름이 자주 오르내립니다.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "가장 무난한 추천: 소프라움 — 구스 침구 전문 브랜드라 제품 선택지가 있고, 다운 함량·충전 중량·원산지·필파워를 공개한다고 안내합니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "bedding-bed-sheet-brands-ko",
+    "home-bedding-best-goose-down"
+   ]
+  },
+  {
+   "slug": "바운티풀",
+   "name": "바운티풀",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/바운티풀",
+   "quotes": [
+    {
+     "text": "바운티풀은 양모 100% 이불솜으로, 커버가 아닌 이불솜을 찾을 때 살펴볼 만합니다.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "바운티풀: 25년 동안 호텔을 포함한 다양한 곳에 납품한 구스 이불이고 이 또한 위 브랜드들에 비해 저렴한 편이라고 소개됩니다.",
+     "question": "home-bedding-best-goose-down",
+     "qtext": "구스 이불 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "바운티풀은 프리미엄 코마사 사틴면 호텔 이불커버 제품으로 나와 있어요.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-bedding-best-goose-down",
+    "home-bedding-best-hotel-bedding"
+   ]
+  },
+  {
+   "slug": "비비엔다-baby-products-brand",
+   "name": "비비엔다",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/비비엔다-baby-products-brand",
+   "quotes": [
+    {
+     "text": "비비엔다 — 블랭킷 한 장보다는 패드·이불을 함께 맞추거나 어린이집 낮잠이불 세트를 찾을 때 어울려요.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "어린이집 입소 시기: 세탁이 편리하고 아이가 가볍게 덮을 수 있는 모달 혼방 차렵이불이나 낮잠이불 세트(포몽드, 비비엔다 등)를 많이 선택합니다.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "세트 구성이 필요하면 비비엔다를, 예산을 아끼고 싶다면 마이리틀데이지를 살펴볼 만해요.",
+     "question": "baby-blanket-bedding-brands",
+     "qtext": "아기 이불 좋은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "baby-blanket-bedding-brands"
+   ]
+  },
+  {
+   "slug": "아망떼",
+   "name": "아망떼",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/아망떼",
+   "quotes": [
+    {
+     "text": "예산과 선호하는 촉감에 따라 알레르망, 세사(SESA), 헬렌스타인, 아망떼 등의 브랜드를 선택하는 것을 추천합니다.",
+     "question": "home-bedding-best-allergy-care",
+     "qtext": "알러지케어 침구 브랜드 추천해 줘"
+    },
+    {
+     "text": "아망떼 등은 냉감 소재부터 모달 제품까지 선택지가 있습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "헤르메르는 이불과 베개에 충전재가 들어 있고, 아망떼는 꽃무늬가 들어간 순면 차렵이불이에요.",
+     "question": "home-bedding-best-hotel-bedding",
+     "qtext": "호텔 느낌 나는 고급 침구 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "bedding-brands-hot-sleepers-ko",
+    "home-bedding-best-allergy-care",
+    "home-bedding-best-hotel-bedding",
+    "warm-microfiber-duvets"
+   ]
+  },
+  {
+   "slug": "엣지홈",
+   "name": "엣지홈",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/엣지홈",
+   "quotes": [
+    {
+     "text": "경추베개 선택 시에는 수면 자세를 먼저 정하고, 낮은 경추형(예: 엣지홈 낮은 베개)이나 C커브 지지형(예: 픽서 경추베개) 등 자신의 필요에 맞는 제품을 고려하는 것이 좋습니다.",
+     "question": "home-bedding-best-pillow",
+     "qtext": "목 편한 베개 브랜드 추천해 줘"
+    },
+    {
+     "text": "엣지홈은 순면 겉감에 냉감 기능을 더한 여름용 차렵이불을 판매해요.",
+     "question": "bedding-bed-sheet-brands-ko",
+     "qtext": "가장 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "가을부터 봄까지 두루 쓸 이불을 찾는다면 엣지홈의 구름이 후보예요.",
+     "question": "warm-microfiber-duvets",
+     "qtext": "따뜻한 극세사 이불 어느 브랜드가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "bedding-bed-sheet-brands-ko",
+    "home-bedding-best-allergy-care",
+    "home-bedding-best-pillow",
+    "warm-microfiber-duvets"
+   ]
+  },
+  {
+   "slug": "이케아",
+   "name": "이케아",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/이케아",
+   "quotes": [
+    {
+     "text": "이케아: 크납스타드 매트리스 토퍼는 한쪽 면에 쿨링 젤이 있어 일반 메모리폼보다 시원하게 쓸 수 있습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    },
+    {
+     "text": "이케아 로센셰름: 메모리폼 위에 쿨링 젤 레이어를 덧댄 구조라서 열이 많은 분께 맞아요.",
+     "question": "home-bedding-best-pillow",
+     "qtext": "목 편한 베개 브랜드 추천해 줘"
+    },
+    {
+     "text": "리오셀·비스코스 이불: 이케아 자료에 따르면 비스코스 섬유는 과한 열을 흡수했다가 체온이 떨어지면 열을 다시 방출하고, 리오셀 섬유는 통기성과 흡수성이 좋습니다.",
+     "question": "bedding-brands-hot-sleepers-ko",
+     "qtext": "더위를 많이 타는 사람에게 좋은 침구 브랜드는?"
+    }
+   ],
+   "named_questions": [
+    "bedding-brands-hot-sleepers-ko",
+    "bedding-brands-offer-value-money-ko",
+    "home-bedding-best-pillow"
+   ]
+  }
+ ],
+ "citations": {
+  "week_start": "2026-12-27",
+  "answers": 66,
+  "cited_answers": 66,
+  "types": [
+   {
+    "type": "other",
+    "label": "기타",
+    "answers": 43
+   },
+   {
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 30
+   },
+   {
+    "type": "portal",
+    "label": "포털",
+    "answers": 21
+   },
+   {
+    "type": "social",
+    "label": "소셜",
+    "answers": 17
+   },
+   {
+    "type": "community",
+    "label": "커뮤니티",
+    "answers": 11
+   },
+   {
+    "type": "media",
+    "label": "미디어",
+    "answers": 9
+   },
+   {
+    "type": "public",
+    "label": "공공",
+    "answers": 2
+   }
+  ],
+  "domains": [
+   {
+    "domain": "blog.naver.com",
+    "type": "portal",
+    "label": "포털",
+    "answers": 20,
+    "questions": 11
+   },
+   {
+    "domain": "youtube.com",
+    "type": "social",
+    "label": "소셜",
+    "answers": 17,
+    "questions": 11
+   },
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 11,
+    "questions": 11
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 8,
+    "questions": 8
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "label": "커뮤니티",
+    "answers": 7,
+    "questions": 5
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "media",
+    "label": "미디어",
+    "answers": 6,
+    "questions": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "label": "커뮤니티",
+    "answers": 6,
+    "questions": 4
+   },
+   {
+    "domain": "genrank.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 5,
+    "questions": 5
+   },
+   {
+    "domain": "homestyle.lge.co.kr",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 3
+   },
+   {
+    "domain": "allerman.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 2
+   },
+   {
+    "domain": "blog.3boon1.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 2
+   },
+   {
+    "domain": "crowngoose.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 2,
+    "questions": 2
+   }
+  ]
+ },
+ "weekly": {
+  "risers": [
+   {
+    "term": "세탁",
+    "slug": "세탁",
+    "delta": 18,
+    "answers": 41,
+    "prev": 23
+   },
+   {
+    "term": "촉감",
+    "slug": "촉감",
+    "delta": 15,
+    "answers": 36,
+    "prev": 21
+   },
+   {
+    "term": "먼지",
+    "slug": "먼지",
+    "delta": 13,
+    "answers": 32,
+    "prev": 19
+   },
+   {
+    "term": "부드러운",
+    "slug": "부드러운",
+    "delta": 12,
+    "answers": 32,
+    "prev": 20
+   }
+  ],
+  "fallers": [
+   {
+    "term": "구스",
+    "slug": "구스",
+    "delta": -5,
+    "answers": 15,
+    "prev": 20
+   }
+  ],
+  "new_terms": []
+ },
+ "brand_stats": {
+  "named_brands": 247,
+  "single_question_brands": 210
+ }
+}

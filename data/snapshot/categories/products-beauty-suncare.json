@@ -1,0 +1,2754 @@
+{
+ "meta": {
+  "source": "GenRank.com",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-beauty-suncare",
+  "week_start": "2026-12-27",
+  "prev_week_start": "2026-12-20",
+  "methodology_version": "7.3",
+  "fetched_at": "2026-12-29T10:09:18+09:00"
+ },
+ "category": {
+  "key": "products-beauty-suncare",
+  "name_ko": "선케어 및 자외선 차단제",
+  "label": "선케어·자외선 차단",
+  "level": 3,
+  "parent_key": null,
+  "ancestors": [
+   {
+    "key": "products",
+    "name": "제품"
+   },
+   {
+    "key": "products-beauty",
+    "name": "뷰티 및 퍼스널케어"
+   }
+  ]
+ },
+ "question_count": 8,
+ "answer_count": 48,
+ "answer_chars": 69840,
+ "prev_answer_count": 48,
+ "prev_question_count": 8,
+ "terms": [
+  {
+   "term": "백탁",
+   "slug": "백탁",
+   "def": "선크림을 바른 뒤 피부가 하얗게 뜨는 현상",
+   "forms": [
+    "백탁"
+   ],
+   "template": "백탁 현상이 거의 없어 메이크업 위에 덧발라도 하얗게 뜨지 않습니다.",
+   "answers": 38,
+   "mentions": 125,
+   "questions": 8,
+   "prev_answers": 36,
+   "prev_mentions": 140,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "백탁이 적은 무기자차로는 아토99 순한 무기자차 선크림, 마녀공장 파데프리 선크림, 셀퓨전씨 더마 릴리프 썬스크린을 추천해요.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "백탁 없이 자연스럽게 톤업되는 선크림을 찾으신다면, 피부 톤을 은은하게 정돈해주면서도 산뜻하게 마무리되는 제품들을 고려해 보시는 것이 좋습니다.",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "눈시림·마무리: 유기자차/혼합자차는 가볍지만 눈시림이 맞지 않을 수 있고, 무기자차는 뻑뻑함이나 백탁을 확인하는 게 좋습니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "무기자차",
+   "slug": "무기자차",
+   "def": "징크옥사이드·티타늄디옥사이드 등 미네랄 성분으로 막는 자외선 차단제",
+   "forms": [
+    "무기자차"
+   ],
+   "template": "무기자차라 피부 표면을 막아 민감한 피부에도 순하게 작용합니다.",
+   "answers": 37,
+   "mentions": 186,
+   "questions": 8,
+   "prev_answers": 37,
+   "prev_mentions": 189,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "무기자차 사용 시 백탁이 있을 수 있으나, 나노 입자를 사용하거나 톤업 기능이 있는 제품을 선택하면 단점을 줄일 수 있습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "눈시림·마무리: 유기자차/혼합자차는 가볍지만 눈시림이 맞지 않을 수 있고, 무기자차는 뻑뻑함이나 백탁을 확인하는 게 좋습니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?",
+     "answer": 4
+    },
+    {
+     "text": "피부 타입별 고려 사항: 민감성 피부는 자극이 적은 무기자차를, 가벼운 사용감을 선호한다면 유기자차를 고려할 수 있습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "수분",
+   "slug": "수분",
+   "def": "피부에 물기를 공급하는 보습 성분·촉촉한 제형",
+   "forms": [
+    "수분",
+    "보습"
+   ],
+   "template": "수분 에센스가 들어 있어 바른 뒤에도 당김 없이 촉촉합니다.",
+   "answers": 37,
+   "mentions": 131,
+   "questions": 8,
+   "prev_answers": 37,
+   "prev_mentions": 118,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "촉촉한 사용감을 원한다면 메디힐 마데카소사이드 수분 선세럼, 피부톤 보정을 원한다면 달바 비건 워터풀 핑크 톤업 선크림을 추천해요.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 5
+    },
+    {
+     "text": "최근에는 제조 기술이 좋아져서 백탁을 최소화하고 수분 로션이나 에센스처럼 부드럽게 발리는 무기자차 제품들이 많이 출시되어 있습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "지성",
+   "slug": "지성",
+   "def": "유분 분비가 많은 피부 타입",
+   "forms": [
+    "지성"
+   ],
+   "template": "지성 피부도 답답하지 않도록 번들거림을 잡아 주는 산뜻한 제형입니다.",
+   "answers": 36,
+   "mentions": 95,
+   "questions": 8,
+   "prev_answers": 34,
+   "prev_mentions": 81,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "번들거림을 싫어하고 땀이나 피지 분비가 많은 지성 피부가 사용하기 좋으며, 가벼운 톤업 기능이 더해져 파데프리 용으로도 적합합니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "지성 피부는 유분 조절 여부, 백탁 없는 톤, SPF50+ PA++++ 여부를 체크리스트처럼 확인하라고 권장돼요.",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "톤업 기능이 있어 자연스럽게 피부톤을 밝혀주며, 번들거림 없이 보송하게 마무리되어 지성 피부나 가벼운 파데프리 메이크업용으로 좋습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "민감성",
+   "slug": "민감성",
+   "def": "자극에 예민해 붉어짐·트러블이 잘 생기는 피부 타입",
+   "forms": [
+    "민감성",
+    "민감한 피부",
+    "민감 피부",
+    "민감"
+   ],
+   "template": "민감성 피부를 위한 저자극 처방이라 자극 없이 발릴 수 있습니다.",
+   "answers": 33,
+   "mentions": 101,
+   "questions": 8,
+   "prev_answers": 33,
+   "prev_mentions": 92,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "피부가 많이 민감하시면 구달이나 닥터지 쪽을, 붉은기나 트러블이 고민이시면 아떼 제품을 먼저 시도해 보시는 것을 추천합니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "피부 타입별 고려 사항: 민감성 피부는 자극이 적은 무기자차를, 가벼운 사용감을 선호한다면 유기자차를 고려할 수 있습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 6
+    },
+    {
+     "text": "징크옥사이드 성분이 들어가 자외선을 차단해주고, 병풀 추출물 등이 함유되어 트러블성·민감성 지성 피부가 편안하게 쓰기 좋습니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "발림",
+   "slug": "발림",
+   "def": "선크림이 피부에 펴 발리는 정도",
+   "forms": [
+    "발림",
+    "발리",
+    "발려"
+   ],
+   "template": "발림이 부드럽고 끈적임 없이 스르륵 펴집니다.",
+   "answers": 33,
+   "mentions": 66,
+   "questions": 8,
+   "prev_answers": 34,
+   "prev_mentions": 55,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "추천 이유: 뻑뻑함 없이 촉촉하게 펴 발리며, 백탁 현상과 밀림 현상을 최소화하여 메이크업 전에 발라도 요철이나 들뜸이 적습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "지성 피부라면 보송한 마무리감을 원할 때는 퓨리토, 가벼운 발림성을 우선하면 스킨1004를 먼저 봐도 좋아요.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "term": "건성",
+   "slug": "건성",
+   "def": "피부가 건조해 당김·각질이 잘 생기는 피부 타입",
+   "forms": [
+    "건성"
+   ],
+   "template": "건성 피부도 당기지 않도록 수분을 오래 잡아 주는 촉촉한 제형입니다.",
+   "answers": 30,
+   "mentions": 42,
+   "questions": 7,
+   "prev_answers": 28,
+   "prev_mentions": 43,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "제형 선택 시 건성 및 예민한 피부는 보습감 있는 크림이나 '수분', '보습'을 강조한 제형을 선택하는 것이 좋습니다.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?",
+     "answer": 6
+    },
+    {
+     "text": "지성 피부는 가벼운 워터리 선크림을, 건성 피부는 에센스형 선크림을 선택하는 것이 좋습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 6
+    },
+    {
+     "text": "고려사항: 산뜻하고 보송한 마무리감 위주라 극건성 피부에는 다소 건조할 수 있습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "마무리감",
+   "slug": "마무리감",
+   "def": "바른 뒤 남는 느낌(보송함·매끄러움 등)",
+   "forms": [
+    "마무리감",
+    "마무리"
+   ],
+   "template": "바른 뒤 보송하게 마무리되어 메이크업 밑바탕으로도 좋습니다.",
+   "answers": 29,
+   "mentions": 62,
+   "questions": 8,
+   "prev_answers": 26,
+   "prev_mentions": 55,
+   "delta": 3,
+   "quotes": [
+    {
+     "text": "눈시림·마무리: 유기자차/혼합자차는 가볍지만 눈시림이 맞지 않을 수 있고, 무기자차는 뻑뻑함이나 백탁을 확인하는 게 좋습니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?",
+     "answer": 4
+    },
+    {
+     "text": "토코보 비타 워터프루프 선스틱은 소프트 매트한 마무리감과 워터프루프 기능이 있어 땀이나 야외 활동 시에도 보송함을 유지해 줍니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "마무리감: 건조한 편이면 에센스·글로우 타입, 번들거림이 신경 쓰이면 세미-매트나 파우더 마무리를 염두에 두는 게 좋아요.",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "촉촉",
+   "slug": "촉촉",
+   "def": "피부에 물기가 남아 윤기 있는 상태",
+   "forms": [
+    "촉촉"
+   ],
+   "template": "촉촉하게 마무리되어 건조한 실내에서도 당김이 적습니다.",
+   "answers": 28,
+   "mentions": 88,
+   "questions": 8,
+   "prev_answers": 30,
+   "prev_mentions": 108,
+   "delta": -2,
+   "quotes": [
+    {
+     "text": "촉촉한 사용감을 원한다면 메디힐 마데카소사이드 수분 선세럼, 피부톤 보정을 원한다면 달바 비건 워터풀 핑크 톤업 선크림을 추천해요.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 5
+    },
+    {
+     "text": "추천 이유: 뻑뻑함 없이 촉촉하게 펴 발리며, 백탁 현상과 밀림 현상을 최소화하여 메이크업 전에 발라도 요철이나 들뜸이 적습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "SPF50",
+   "slug": "spf50",
+   "def": "자외선B(UVB) 차단 지수. 숫자가 높을수록 차단 시간이 깁니다",
+   "forms": [
+    "SPF50",
+    "SPF 50",
+    "SPF50+",
+    "SPF 50+"
+   ],
+   "template": "SPF50+ PA++++로 야외 활동에도 자외선을 든든하게 막아 줍니다.",
+   "answers": 27,
+   "mentions": 134,
+   "questions": 8,
+   "prev_answers": 35,
+   "prev_mentions": 149,
+   "delta": -8,
+   "quotes": [
+    {
+     "text": "비오템 UV 디펜스 울트라 라이트 SPF 50+ PA+++: 매우 가벼운 포뮬러로 피부에 빠르게 흡수되는 편이라는 평가가 있습니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "자외선 차단 지수: 일상·야외 모두 SPF 50+ / PA++++ 수준을 기본으로 보되, 땀이나 물에 노출되면 내수성 여부를 함께 확인하세요.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?",
+     "answer": 4
+    },
+    {
+     "text": "지성 피부는 유분 조절 여부, 백탁 없는 톤, SPF50+ PA++++ 여부를 체크리스트처럼 확인하라고 권장돼요.",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "PA",
+   "slug": "pa",
+   "def": "자외선A(UVA) 차단 등급. +가 많을수록 차단력이 높습니다",
+   "forms": [
+    "PA++++",
+    "PA+++",
+    "PA++",
+    "PA+"
+   ],
+   "template": "PA++++ 등급으로 자외선A까지 꼼꼼하게 차단합니다.",
+   "answers": 25,
+   "mentions": 105,
+   "questions": 8,
+   "prev_answers": 34,
+   "prev_mentions": 124,
+   "delta": -9,
+   "quotes": [
+    {
+     "text": "비오템 UV 디펜스 울트라 라이트 SPF 50+ PA+++: 매우 가벼운 포뮬러로 피부에 빠르게 흡수되는 편이라는 평가가 있습니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "자외선 차단 지수: 일상·야외 모두 SPF 50+ / PA++++ 수준을 기본으로 보되, 땀이나 물에 노출되면 내수성 여부를 함께 확인하세요.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?",
+     "answer": 4
+    },
+    {
+     "text": "지성 피부는 유분 조절 여부, 백탁 없는 톤, SPF50+ PA++++ 여부를 체크리스트처럼 확인하라고 권장돼요.",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "유기자차",
+   "slug": "유기자차",
+   "def": "화학 성분이 자외선을 흡수해 막는 타입. 발림이 가볍습니다",
+   "forms": [
+    "유기자차"
+   ],
+   "template": "유기자차라 발림이 가볍고 끈적임이 적습니다.",
+   "answers": 25,
+   "mentions": 49,
+   "questions": 8,
+   "prev_answers": 20,
+   "prev_mentions": 35,
+   "delta": 5,
+   "quotes": [
+    {
+     "text": "눈시림·마무리: 유기자차/혼합자차는 가볍지만 눈시림이 맞지 않을 수 있고, 무기자차는 뻑뻑함이나 백탁을 확인하는 게 좋습니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?",
+     "answer": 4
+    },
+    {
+     "text": "유기자차는 자외선을 흡수해 열로 바꾸는 방식이며, 발림성이 가볍고 투명하지만 민감한 피부에 눈시림이 올 수 있습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "디어 클레어스 올 데이 에어리 선스크린: 유기자차 중에서 산뜻하고 가벼운 마무리감이 특징이고 건조함이 적은 편입니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "보송",
+   "slug": "보송",
+   "def": "유분기 없이 말끔하고 부드러운 상태",
+   "forms": [
+    "보송"
+   ],
+   "template": "보송하게 마무리되어 하루 종일 번들거림이 적습니다.",
+   "answers": 23,
+   "mentions": 63,
+   "questions": 8,
+   "prev_answers": 23,
+   "prev_mentions": 53,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "톤업 기능이 있어 자연스럽게 피부톤을 밝혀주며, 번들거림 없이 보송하게 마무리되어 지성 피부나 가벼운 파데프리 메이크업용으로 좋습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 2
+    },
+    {
+     "text": "토코보 비타 워터프루프 선스틱은 소프트 매트한 마무리감과 워터프루프 기능이 있어 땀이나 야외 활동 시에도 보송함을 유지해 줍니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "제품 선택 시에는 활동 영역과 피부 타입에 맞춰 보송한 제형이나 수분 에센스 성분의 크림 제형을 고려하는 것이 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "산뜻",
+   "slug": "산뜻",
+   "def": "끈적임 없이 가볍고 개운한 느낌",
+   "forms": [
+    "산뜻"
+   ],
+   "template": "산뜻한 수분 제형이라 지성 피부도 부담 없이 씁니다.",
+   "answers": 22,
+   "mentions": 41,
+   "questions": 8,
+   "prev_answers": 19,
+   "prev_mentions": 39,
+   "delta": 3,
+   "quotes": [
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "AHC 마스터즈 에어리치 선스틱은 세범 컨트롤 포뮬러를 함유하여 여러 번 덧발라도 답답함 없이 산뜻하게 밀착되며, 백탁 현상이 없습니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "디어 클레어스 올 데이 에어리 선스크린: 유기자차 중에서 산뜻하고 가벼운 마무리감이 특징이고 건조함이 적은 편입니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "가벼운",
+   "slug": "가벼운",
+   "def": "무게감이나 끈적임 없이 가볍게 느껴지는 제형",
+   "forms": [
+    "가벼운",
+    "가볍게",
+    "가벼움"
+   ],
+   "template": "가벼운 에센스 제형이라 매일 아침 부담 없이 바를 수 있습니다.",
+   "answers": 22,
+   "mentions": 40,
+   "questions": 8,
+   "prev_answers": 22,
+   "prev_mentions": 35,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "비오템 UV 디펜스 울트라 라이트 SPF 50+ PA+++: 매우 가벼운 포뮬러로 피부에 빠르게 흡수되는 편이라는 평가가 있습니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "피부 타입별 고려 사항: 민감성 피부는 자극이 적은 무기자차를, 가벼운 사용감을 선호한다면 유기자차를 고려할 수 있습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 6
+    },
+    {
+     "text": "민감한 피부라면 닥터자르트 에브리 선 데이 마일드 선 선스크린처럼 민감성 피부에도 순하게 끈적임 없이 가볍게 발리는 무기자차 제품을 참고할 만합니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "워터프루프",
+   "slug": "워터프루프",
+   "def": "물과 땀에 지워지지 않는 방수 기능",
+   "forms": [
+    "워터프루프",
+    "워터 프루프",
+    "워터풀"
+   ],
+   "template": "워터프루프 기능이라 물놀이나 운동 중에도 땀과 물에 잘 지워지지 않습니다.",
+   "answers": 21,
+   "mentions": 87,
+   "questions": 7,
+   "prev_answers": 22,
+   "prev_mentions": 116,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "토코보 비타 워터프루프 선스틱은 소프트 매트한 마무리감과 워터프루프 기능이 있어 땀이나 야외 활동 시에도 보송함을 유지해 줍니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "촉촉한 사용감을 원한다면 메디힐 마데카소사이드 수분 선세럼, 피부톤 보정을 원한다면 달바 비건 워터풀 핑크 톤업 선크림을 추천해요.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "톤업",
+   "slug": "톤업",
+   "def": "피부 톤을 밝고 화사하게 보정하는 기능",
+   "forms": [
+    "톤업",
+    "톤 업"
+   ],
+   "template": "자연스러운 톤업 효과로 화장을 안 한 날에도 피부톤이 화사해 보입니다.",
+   "answers": 20,
+   "mentions": 132,
+   "questions": 6,
+   "prev_answers": 27,
+   "prev_mentions": 129,
+   "delta": -7,
+   "quotes": [
+    {
+     "text": "톤업 기능이 있어 자연스럽게 피부톤을 밝혀주며, 번들거림 없이 보송하게 마무리되어 지성 피부나 가벼운 파데프리 메이크업용으로 좋습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 2
+    },
+    {
+     "text": "추천 이유: 약간의 미색(톤업) 효과는 있으나 시간이 지나면서 자연스럽게 피부톤과 어우러져 허옇게 동동 뜨는 백탁이 적습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "번들거림을 싫어하고 땀이나 피지 분비가 많은 지성 피부가 사용하기 좋으며, 가벼운 톤업 기능이 더해져 파데프리 용으로도 적합합니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "끈적임",
+   "slug": "끈적임",
+   "def": "바른 뒤 피부가 달라붙는 느낌",
+   "forms": [
+    "끈적임",
+    "끈적"
+   ],
+   "template": "끈적임 없이 산뜻하게 마무리되어 마스크에도 달라붙지 않습니다.",
+   "answers": 20,
+   "mentions": 35,
+   "questions": 8,
+   "prev_answers": 23,
+   "prev_mentions": 43,
+   "delta": -3,
+   "quotes": [
+    {
+     "text": "퓨리토 데일리 소프트 터치 선크림 SPF50+ PA++++ — 끈적임과 번들거림이 적은 편이고, 보송한 마무리를 원하는 분께 추천해요.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 3
+    },
+    {
+     "text": "특징: 과도한 유분과 피지를 잡아주는 오일 컨트롤 기능이 탁월해 야외활동 중에도 끈적임이나 번들거림 없이 뽀송한 피부를 유지해 줍니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "덧바르기",
+   "slug": "덧바르기",
+   "def": "시간이 지난 뒤 다시 덧발라 주는 것. 선스틱·휴대용 선크림의 기준",
+   "forms": [
+    "덧바르",
+    "덧발라",
+    "덧바를"
+   ],
+   "template": "휴대가 쉬워 야외에서 2~3시간마다 덧바르기 편합니다.",
+   "answers": 19,
+   "mentions": 45,
+   "questions": 6,
+   "prev_answers": 15,
+   "prev_mentions": 43,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "AHC 마스터즈 에어리치 선스틱은 세범 컨트롤 포뮬러를 함유하여 여러 번 덧발라도 답답함 없이 산뜻하게 밀착되며, 백탁 현상이 없습니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "다만 내수성 제품도 물에 완전히 지워지지 않는다는 뜻은 아니니, 물에서 나온 뒤나 수건으로 닦은 뒤에는 덧바르는 것이 좋아요.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+     "answer": 3
+    },
+    {
+     "text": "고려사항: 40ml 소용량으로 야외 활동이 잦아 수시로 덧바르는 용도라면 금방 소진될 수 있습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "진정",
+   "slug": "진정",
+   "def": "붉어짐·열감을 가라앉히는 효과",
+   "forms": [
+    "진정"
+   ],
+   "template": "어성초 성분이 자외선으로 달아오른 피부를 진정시켜 줍니다.",
+   "answers": 18,
+   "mentions": 36,
+   "questions": 7,
+   "prev_answers": 24,
+   "prev_mentions": 59,
+   "delta": -6,
+   "quotes": [
+    {
+     "text": "진정·보습 성분: 병풀추출물, 판테놀, 알란토인, 히알루론산, 세라마이드 등이 자극 완화에 도움이 될 수 있습니다.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?",
+     "answer": 4
+    },
+    {
+     "text": "구달 맑은 어성초 진정 수분 선크림: 가성비 선크림으로 올리브영 추천 제품이라는 설명이 있습니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "수분감과 더불어 자외선에 자극받은 피부를 편안하게 진정시켜 주는 어성초 추출물이 함유되어 있습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "저자극",
+   "slug": "저자극",
+   "def": "피부 자극이 적도록 만든 처방",
+   "forms": [
+    "저자극",
+    "저 자극"
+   ],
+   "template": "저자극 테스트를 마친 순한 처방이라 민감성 피부도 안심하고 씁니다.",
+   "answers": 12,
+   "mentions": 20,
+   "questions": 5,
+   "prev_answers": 13,
+   "prev_mentions": 27,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "대표적인 저자극 무기자차 선크림으로, 징크 옥사이드 중심의 처방과 병풀 엑소시즘 등 진정 성분이 들어가 있어 민감·지성 피부가 쓰기 좋습니다.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?",
+     "answer": 2
+    },
+    {
+     "text": "주요 특징: 피부 장벽 케어 브랜드의 저자극 데일리 선크림으로, 백탁 부담 없이 매일 바르기 좋습니다.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "닥터지 그린 마일드 업 선플러스: 저자극 무기자차로 예민·트러블성 피부에도 사용 가능하고, 보송한 마무리감이 지성 피부에 잘 맞는다고 소개됩니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "slug": "sunscreens-ko",
+   "text": "가장 좋은 선크림은?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9129,
+   "terms": [
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 6,
+     "mentions": 24
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 6,
+     "mentions": 24
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 6,
+     "mentions": 10
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 6,
+     "mentions": 8
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 5,
+     "mentions": 26
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 5,
+     "mentions": 18
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 5,
+     "mentions": 17
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 5,
+     "mentions": 16
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 3,
+     "mentions": 16
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 3,
+     "mentions": 8
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "저자극",
+     "slug": "저자극",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "피부 타입별 고려 사항: 민감성 피부는 자극이 적은 무기자차를, 가벼운 사용감을 선호한다면 유기자차를 고려할 수 있습니다.",
+     "term": "무기자차",
+     "slug": "무기자차"
+    },
+    {
+     "text": "촉촉한 사용감을 원한다면 메디힐 마데카소사이드 수분 선세럼, 피부톤 보정을 원한다면 달바 비건 워터풀 핑크 톤업 선크림을 추천해요.",
+     "term": "수분",
+     "slug": "수분"
+    },
+    {
+     "text": "톤업 기능이 있어 자연스럽게 피부톤을 밝혀주며, 번들거림 없이 보송하게 마무리되어 지성 피부나 가벼운 파데프리 메이크업용으로 좋습니다.",
+     "term": "지성",
+     "slug": "지성"
+    },
+    {
+     "text": "제형·차단 방식: 백탁 없이 가볍게 밀착되는 유기자차·혼합자차인지, 붉은기 보정이나 자극 최소화에 유리한 무기자차인지 먼저 정하세요.",
+     "term": "백탁",
+     "slug": "백탁"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "beauty-of-joseon-relief-sun-쌀-프로바이오틱스",
+     "name": "Beauty of Joseon Relief Sun (쌀+프로바이오틱스)"
+    },
+    {
+     "slug": "구달-맑은-어성초-진정-수분-선크림",
+     "name": "구달 맑은 어성초 진정 수분 선크림"
+    },
+    {
+     "slug": "닥터지-그린-마일드-업-선-플러스",
+     "name": "닥터지 그린 마일드 업 선 플러스"
+    },
+    {
+     "slug": "닥터지-브라이트닝-업-선-플러스",
+     "name": "닥터지 브라이트닝 업 선 플러스"
+    },
+    {
+     "slug": "달바-비건-워터풀-핑크",
+     "name": "달바 비건 워터풀 핑크"
+    },
+    {
+     "slug": "라운드랩-자작나무-수분-선크림",
+     "name": "라운드랩 자작나무 수분 선크림"
+    },
+    {
+     "slug": "마녀공장-파데프리-선크림",
+     "name": "마녀공장 파데프리 선크림"
+    },
+    {
+     "slug": "스킨1004-히알루-시카-워터핏-선세럼",
+     "name": "스킨1004 히알루-시카 워터핏 선세럼"
+    },
+    {
+     "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+     "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "beauty-suncare-best-tone-up",
+   "text": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8524,
+   "terms": [
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 6,
+     "mentions": 66
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 6,
+     "mentions": 29
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 6,
+     "mentions": 20
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 5,
+     "mentions": 13
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 5,
+     "mentions": 10
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 5,
+     "mentions": 10
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 4,
+     "mentions": 12
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 4,
+     "mentions": 12
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 3,
+     "mentions": 13
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 3,
+     "mentions": 11
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 3,
+     "mentions": 9
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "지성 피부는 유분 조절 여부, 백탁 없는 톤, SPF50+ PA++++ 여부를 체크리스트처럼 확인하라고 권장돼요.",
+     "term": "백탁",
+     "slug": "백탁"
+    },
+    {
+     "text": "특징: 톤업 선크림 스테디셀러 중 하나로, 피지 흡착 파우더가 포함되어 있어 겉은 보송하고 속은 촉촉하게 마무리됩니다.",
+     "term": "마무리감",
+     "slug": "마무리감"
+    },
+    {
+     "text": "SPF50+ PA++++이고, 브랜드몰 후기에 자연스러운 톤업과 메이크업 베이스로 쓰기 좋다는 평가가 많아요.",
+     "term": "SPF50",
+     "slug": "spf50"
+    },
+    {
+     "text": "백탁 없이 자연스럽게 톤업되는 선크림을 찾으신다면, 피부 톤을 은은하게 정돈해주면서도 산뜻하게 마무리되는 제품들을 고려해 보시는 것이 좋습니다.",
+     "term": "백탁",
+     "slug": "백탁"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "닥터지-브라이트닝-업-선-플러스",
+     "name": "닥터지 브라이트닝 업 선 플러스"
+    },
+    {
+     "slug": "달바-비건-워터풀-핑크",
+     "name": "달바 비건 워터풀 핑크"
+    },
+    {
+     "slug": "마녀공장-파데프리-선크림",
+     "name": "마녀공장 파데프리 선크림"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "beauty-suncare-best-sun-stick",
+   "text": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8451,
+   "terms": [
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 6,
+     "mentions": 26
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 6,
+     "mentions": 25
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 5,
+     "mentions": 18
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 4,
+     "mentions": 4
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 3,
+     "mentions": 9
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 2,
+     "mentions": 16
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 2,
+     "mentions": 14
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 1,
+     "mentions": 2
+    }
+   ],
+   "highlights": [
+    {
+     "text": "토코보 비타 워터프루프 선스틱은 소프트 매트한 마무리감과 워터프루프 기능이 있어 땀이나 야외 활동 시에도 보송함을 유지해 줍니다.",
+     "term": "마무리감",
+     "slug": "마무리감"
+    },
+    {
+     "text": "야외활동 중 덧바르기 좋은 선스틱은 땀·물 지속력, 끈적임/보송함, 덧발랐을 때 밀림 여부를 기준으로 고르는 게 가장 편해요.",
+     "term": "보송",
+     "slug": "보송"
+    },
+    {
+     "text": "SPF50+ PA++++에 땀·물·모래·해수 관련 테스트를 안내하고 있고, 보송한 편이라 등산이나 러닝 중 덧바르기 좋아 보여요.",
+     "term": "SPF50",
+     "slug": "spf50"
+    },
+    {
+     "text": "칼라민 파우더를 함유한 유기자차 포뮬러로 백탁 없이 투명하게 발리며, 물과 땀에도 강한 5중 프루프 효과를 갖춰 여름철 야외활동용으로도 활용도가 높습니다.",
+     "term": "백탁",
+     "slug": "백탁"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "ahc-마스터즈-에어리치-선스틱",
+     "name": "AHC 마스터즈 에어리치 선스틱"
+    },
+    {
+     "slug": "그린핑거-파워쉴드-선스틱-워터프루프",
+     "name": "그린핑거 파워쉴드 선스틱 워터프루프"
+    },
+    {
+     "slug": "라운드랩-자작나무-수분-선스틱",
+     "name": "라운드랩 자작나무 수분 선스틱"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "sunscreens-offer-value-money-ko",
+   "text": "가성비 좋은 선크림은?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8751,
+   "terms": [
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 6,
+     "mentions": 22
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 6,
+     "mentions": 21
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 6,
+     "mentions": 9
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 4,
+     "mentions": 16
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 3,
+     "mentions": 14
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 2,
+     "mentions": 9
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 1,
+     "mentions": 5
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "눈시림·마무리: 유기자차/혼합자차는 가볍지만 눈시림이 맞지 않을 수 있고, 무기자차는 뻑뻑함이나 백탁을 확인하는 게 좋습니다.",
+     "term": "백탁",
+     "slug": "백탁"
+    },
+    {
+     "text": "민감한 피부라면 닥터자르트 에브리 선 데이 마일드 선 선스크린처럼 민감성 피부에도 순하게 끈적임 없이 가볍게 발리는 무기자차 제품을 참고할 만합니다.",
+     "term": "무기자차",
+     "slug": "무기자차"
+    },
+    {
+     "text": "가성비 제품으로는 벤튼 스킨핏 미네랄 무기자차 톤업 선크림, SKIN1004 히알루-시카 워터핏 선세럼, 달바 비건 워터풀 마일드 선크림을 추천해요.",
+     "term": "무기자차",
+     "slug": "무기자차"
+    },
+    {
+     "text": "본인의 피부 타입(지성 vs 건성, 무기자차 vs 유기자차)에 맞춰 선택해 보세요!",
+     "term": "무기자차",
+     "slug": "무기자차"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "beauty-of-joseon-relief-sun-쌀-프로바이오틱스",
+     "name": "Beauty of Joseon Relief Sun (쌀+프로바이오틱스)"
+    },
+    {
+     "slug": "구달-맑은-어성초-진정-수분-선크림",
+     "name": "구달 맑은 어성초 진정 수분 선크림"
+    },
+    {
+     "slug": "닥터지-그린-마일드-업-선-플러스",
+     "name": "닥터지 그린 마일드 업 선 플러스"
+    },
+    {
+     "slug": "라운드랩-자작나무-수분-선크림",
+     "name": "라운드랩 자작나무 수분 선크림"
+    },
+    {
+     "slug": "스킨1004-히알루-시카-워터핏-선세럼",
+     "name": "스킨1004 히알루-시카 워터핏 선세럼"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "sunscreens-sensitive-skin-ko",
+   "text": "민감성 피부에 좋은 선크림은?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9410,
+   "terms": [
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 6,
+     "mentions": 43
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 6,
+     "mentions": 40
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 6,
+     "mentions": 18
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 6,
+     "mentions": 13
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 6,
+     "mentions": 9
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 5,
+     "mentions": 14
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 5,
+     "mentions": 10
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "저자극",
+     "slug": "저자극",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 2,
+     "mentions": 9
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 2,
+     "mentions": 9
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 2,
+     "mentions": 8
+    },
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 1,
+     "mentions": 14
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "대표적인 저자극 무기자차 선크림으로, 징크 옥사이드 중심의 처방과 병풀 엑소시즘 등 진정 성분이 들어가 있어 민감·지성 피부가 쓰기 좋습니다.",
+     "term": "무기자차",
+     "slug": "무기자차"
+    },
+    {
+     "text": "라운드랩 자작나무 수분 선크림: 무기자차의 뻑뻑함이나 백탁 때문에 데일리 사용이 어려울 때 수분감 위주로 많이 언급되는 제품입니다.",
+     "term": "백탁",
+     "slug": "백탁"
+    },
+    {
+     "text": "민감성 피부가 건성인지, 지성인지, 또는 아토피·주사(로사시아)가 있는지 알려주시면 후보를 더 좁혀드릴게요.",
+     "term": "지성",
+     "slug": "지성"
+    },
+    {
+     "text": "민감성 피부에 적합한 선크림으로는 수분감과 진정 성분을 갖춘 제품들이 추천되며, 유기자차와 무기자차 타입별로 특징이 다릅니다.",
+     "term": "무기자차",
+     "slug": "무기자차"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "구달-맑은-어성초-진정-수분-선크림",
+     "name": "구달 맑은 어성초 진정 수분 선크림"
+    },
+    {
+     "slug": "닥터지-그린-마일드-업-선-플러스",
+     "name": "닥터지 그린 마일드 업 선 플러스"
+    },
+    {
+     "slug": "닥터지-브라이트닝-업-선-플러스",
+     "name": "닥터지 브라이트닝 업 선 플러스"
+    },
+    {
+     "slug": "라운드랩-자작나무-수분-선크림",
+     "name": "라운드랩 자작나무 수분 선크림"
+    },
+    {
+     "slug": "마일드랩-에어베리어-미네랄-무기자차-선크림",
+     "name": "마일드랩 에어베리어 미네랄 무기자차 선크림"
+    },
+    {
+     "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+     "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "beauty-suncare-best-oily-skin",
+   "text": "지성 피부에 좋은 산뜻한 선크림 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9272,
+   "terms": [
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 6,
+     "mentions": 45
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 6,
+     "mentions": 24
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 6,
+     "mentions": 22
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 6,
+     "mentions": 15
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 5,
+     "mentions": 21
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 5,
+     "mentions": 16
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 5,
+     "mentions": 12
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 5,
+     "mentions": 8
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 4,
+     "mentions": 26
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 4,
+     "mentions": 14
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 4,
+     "mentions": 6
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 3,
+     "mentions": 10
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 2,
+     "mentions": 7
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "저자극",
+     "slug": "저자극",
+     "answers": 2,
+     "mentions": 3
+    }
+   ],
+   "highlights": [
+    {
+     "text": "비오템 UV 디펜스 울트라 라이트 SPF 50+ PA+++: 매우 가벼운 포뮬러로 피부에 빠르게 흡수되는 편이라는 평가가 있습니다.",
+     "term": "SPF50",
+     "slug": "spf50"
+    },
+    {
+     "text": "번들거림을 싫어하고 땀이나 피지 분비가 많은 지성 피부가 사용하기 좋으며, 가벼운 톤업 기능이 더해져 파데프리 용으로도 적합합니다.",
+     "term": "지성",
+     "slug": "지성"
+    },
+    {
+     "text": "퓨리토 데일리 소프트 터치 선크림 SPF50+ PA++++ — 끈적임과 번들거림이 적은 편이고, 보송한 마무리를 원하는 분께 추천해요.",
+     "term": "마무리감",
+     "slug": "마무리감"
+    },
+    {
+     "text": "지성 피부에 적합한 산뜻한 선크림을 찾으신다면, 유분감이 적고 보송하게 마무리되는 제형이나 수분감이 강해 속은 촉촉하고 겉은 깔끔하게 유지해 주는 제품을 고려해 보시는 것이 좋습니다.",
+     "term": "수분",
+     "slug": "수분"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "구달-맑은-어성초-진정-수분-선크림",
+     "name": "구달 맑은 어성초 진정 수분 선크림"
+    },
+    {
+     "slug": "닥터지-그린-마일드-업-선-플러스",
+     "name": "닥터지 그린 마일드 업 선 플러스"
+    },
+    {
+     "slug": "라운드랩-자작나무-수분-선크림",
+     "name": "라운드랩 자작나무 수분 선크림"
+    },
+    {
+     "slug": "마일드랩-에어베리어-미네랄-무기자차-선크림",
+     "name": "마일드랩 에어베리어 미네랄 무기자차 선크림"
+    },
+    {
+     "slug": "스킨1004-히알루-시카-워터핏-선세럼",
+     "name": "스킨1004 히알루-시카 워터핏 선세럼"
+    },
+    {
+     "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+     "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "beauty-suncare-best-physical-chemical",
+   "text": "백탁 적은 무기자차 선크림 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8856,
+   "terms": [
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 6,
+     "mentions": 59
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 6,
+     "mentions": 43
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 6,
+     "mentions": 14
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 6,
+     "mentions": 9
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 5,
+     "mentions": 16
+    },
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 5,
+     "mentions": 15
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 5,
+     "mentions": 14
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 5,
+     "mentions": 6
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 4,
+     "mentions": 14
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 3,
+     "mentions": 18
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 3,
+     "mentions": 18
+    },
+    {
+     "term": "저자극",
+     "slug": "저자극",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "무기자차 사용 시 백탁이 있을 수 있으나, 나노 입자를 사용하거나 톤업 기능이 있는 제품을 선택하면 단점을 줄일 수 있습니다.",
+     "term": "백탁",
+     "slug": "백탁"
+    },
+    {
+     "text": "고려사항: 산뜻하고 보송한 마무리감 위주라 극건성 피부에는 다소 건조할 수 있습니다.",
+     "term": "건성",
+     "slug": "건성"
+    },
+    {
+     "text": "추천 이유: 뻑뻑함 없이 촉촉하게 펴 발리며, 백탁 현상과 밀림 현상을 최소화하여 메이크업 전에 발라도 요철이나 들뜸이 적습니다.",
+     "term": "백탁",
+     "slug": "백탁"
+    },
+    {
+     "text": "건성·민감성, 촉촉한 사용감 선호: 일리윤 무기자차 장벽 선크림 — 세라마이드·판테놀 성분이 들어 있고, 백탁이 심하지 않다는 후기가 있어요.",
+     "term": "백탁",
+     "slug": "백탁"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "구달-맑은-어성초-진정-수분-선크림",
+     "name": "구달 맑은 어성초 진정 수분 선크림"
+    },
+    {
+     "slug": "닥터지-그린-마일드-업-선-플러스",
+     "name": "닥터지 그린 마일드 업 선 플러스"
+    },
+    {
+     "slug": "라운드랩-자작나무-수분-선크림",
+     "name": "라운드랩 자작나무 수분 선크림"
+    },
+    {
+     "slug": "마녀공장-파데프리-선크림",
+     "name": "마녀공장 파데프리 선크림"
+    },
+    {
+     "slug": "마일드랩-에어베리어-미네랄-무기자차-선크림",
+     "name": "마일드랩 에어베리어 미네랄 무기자차 선크림"
+    },
+    {
+     "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+     "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "beauty-suncare-best-waterproof",
+   "text": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 7447,
+   "terms": [
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 6,
+     "mentions": 44
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 6,
+     "mentions": 13
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 5,
+     "mentions": 19
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 4,
+     "mentions": 17
+    },
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "저자극",
+     "slug": "저자극",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "워터프루프 기능이 있으면서도 수분 에센스처럼 촉촉하고 산뜻하게 발려, 무겁고 끈적이는 선크림을 싫어하는 분들에게 좋습니다.",
+     "term": "수분",
+     "slug": "수분"
+    },
+    {
+     "text": "수영·야외 스포츠용: 부쉬맨 워터프루프 프로 선크림 — SPF50+·PA++++이며, 상품 정보에 지속내수성 테스트 완료라고 표시돼 있어요.",
+     "term": "SPF50",
+     "slug": "spf50"
+    },
+    {
+     "text": "덧바르기 필수: 워터프루프 표기가 있어도 물에 들어갔다 나오거나 수건으로 닦이면 차단력이 떨어지므로 중간중간 덧발라 주세요.",
+     "term": "워터프루프",
+     "slug": "워터프루프"
+    },
+    {
+     "text": "피부 타입이 건성인지 지성인지, 얼굴에 쓸지 몸에 쓸지, 수영 시간이 얼마나 되는지 알려 주시면 더 맞춰서 골라 드릴게요.",
+     "term": "지성",
+     "slug": "지성"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "ahc-마스터즈-에어리치-선스틱",
+     "name": "AHC 마스터즈 에어리치 선스틱"
+    },
+    {
+     "slug": "그린핑거-파워쉴드-선스틱-워터프루프",
+     "name": "그린핑거 파워쉴드 선스틱 워터프루프"
+    },
+    {
+     "slug": "부쉬맨-워터프루프-프로-선크림",
+     "name": "부쉬맨 워터프루프 프로 선크림"
+    },
+    {
+     "slug": "식물나라-워터프루프-선크림",
+     "name": "식물나라 워터프루프 선크림"
+    }
+   ],
+   "prev_measured": true
+  }
+ ],
+ "entities": [
+  {
+   "slug": "닥터지-그린-마일드-업-선-플러스",
+   "name": "닥터지 그린 마일드 업 선 플러스",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/닥터지-그린-마일드-업-선-플러스",
+   "quotes": [
+    {
+     "text": "닥터지 그린 마일드 업 선플러스: 한 추천 글은 저자극 무기자차이며 예민·트러블성 피부에도 사용 가능하다고 소개합니다.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?"
+    },
+    {
+     "text": "닥터지 그린 마일드 업 선 플러스: 징크 기반 무기자차와 병풀추출물을 조합해 자극을 줄이고 보송하게 마무리되는 스테디셀러입니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘"
+    },
+    {
+     "text": "닥터지 그린 마일드 업 선 플러스: 100ml 대용량이라 가성비가 뛰어나고, 은은한 톤업 효과가 있다는 평가입니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-oily-skin",
+    "beauty-suncare-best-physical-chemical",
+    "sunscreens-ko",
+    "sunscreens-offer-value-money-ko",
+    "sunscreens-sensitive-skin-ko"
+   ]
+  },
+  {
+   "slug": "라운드랩-자작나무-수분-선크림",
+   "name": "라운드랩 자작나무 수분 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/라운드랩-자작나무-수분-선크림",
+   "quotes": [
+    {
+     "text": "라운드랩 자작나무 수분 선크림: 무기자차의 뻑뻑함이나 백탁 때문에 데일리 사용이 어려울 때 수분감 위주로 많이 언급되는 제품입니다.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?"
+    },
+    {
+     "text": "국내 실사용 랭킹과 리뷰를 종합하면 무난하게 가장 많이 꼽히는 1순위는 라운드랩 자작나무 수분 선크림 입니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    },
+    {
+     "text": "라운드랩 자작나무 수분 선크림: 가격은 높은 편이지만 용량 대비 단가가 낮아 가성비 제품으로 자주 언급됩니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-oily-skin",
+    "beauty-suncare-best-physical-chemical",
+    "sunscreens-ko",
+    "sunscreens-offer-value-money-ko",
+    "sunscreens-sensitive-skin-ko"
+   ]
+  },
+  {
+   "slug": "구달-맑은-어성초-진정-수분-선크림",
+   "name": "구달 맑은 어성초 진정 수분 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/구달-맑은-어성초-진정-수분-선크림",
+   "quotes": [
+    {
+     "text": "구달 맑은 어성초 진정 수분 선크림: 가성비 선크림으로 올리브영 추천 제품이라는 설명이 있습니다.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘"
+    },
+    {
+     "text": "구달 맑은 어성초 진정 수분 선크림이 제품의 상세 페이지로 이동합니다.: 수분감과 진정 성분을 함께 챙기고 싶을 때 평점이 높은 편입니다(글로우픽 선크림 랭킹, 올리브영 선크림 기획전).",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    },
+    {
+     "text": "구달 맑은 어성초 진정 수분 선크림: 글로우픽 선크림 랭킹 기준 50ml 22,000원대·높은 평점권으로, 올리브영 선크림 기획전에서도 진정·민감성 쪽으로 자주 묶입니다.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-oily-skin",
+    "beauty-suncare-best-physical-chemical",
+    "sunscreens-ko",
+    "sunscreens-offer-value-money-ko",
+    "sunscreens-sensitive-skin-ko"
+   ]
+  },
+  {
+   "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+   "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/에스트라-더마-uv365-장벽수분-무기자차-선크림",
+   "quotes": [
+    {
+     "text": "에스트라 더마UV365 장벽수분 무기자차 선크림: 장벽 보호·보습을 내세운 무기자차 계열로, 약간의 톤업이나 백탁을 감안하더라도 순한 쪽을 원할 때 거론됩니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    },
+    {
+     "text": "에스트라 더마UV365 장벽수분 무기자차 선크림 — 징크옥사이드 기반이고 세라마이드·히알루론산 등이 들어 있어, 건조함이나 장벽 당김이 신경 쓰일 때 후보로 볼 만해요.",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?"
+    },
+    {
+     "text": "[[트리플] 에스트라 더마UV365 장벽수분무기자차선크림 40ml SPF50+ / PA++++ x 3개](",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-oily-skin",
+    "beauty-suncare-best-physical-chemical",
+    "sunscreens-ko",
+    "sunscreens-sensitive-skin-ko"
+   ]
+  },
+  {
+   "slug": "ahc-마스터즈-에어리치-선스틱",
+   "name": "AHC 마스터즈 에어리치 선스틱",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/ahc-마스터즈-에어리치-선스틱",
+   "quotes": [
+    {
+     "text": "AHC 마스터즈 에어리치 선스틱은 세범 컨트롤 포뮬러를 함유하여 여러 번 덧발라도 답답함 없이 산뜻하게 밀착되며, 백탁 현상이 없습니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘"
+    },
+    {
+     "text": "AHC 마스터즈 에어리치 선스틱 세범 컨트롤, 백탁 없음, 끈적임 없이 산뜻함 보송함",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘"
+    },
+    {
+     "text": "땀과 피지가 많을 때: AHC 마스터즈 에어리치 선스틱",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-sun-stick",
+    "beauty-suncare-best-waterproof"
+   ]
+  },
+  {
+   "slug": "부쉬맨-워터프루프-프로-선크림",
+   "name": "부쉬맨 워터프루프 프로 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/부쉬맨-워터프루프-프로-선크림",
+   "quotes": [
+    {
+     "text": "물놀이용으로는 얼굴과 몸에 모두 바를 수 있는 부쉬맨 워터프루프 프로 선크림을 추천해요.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    },
+    {
+     "text": "수영·야외 스포츠용: 부쉬맨 워터프루프 프로 선크림 — SPF50+·PA++++이며, 상품 정보에 지속내수성 테스트 완료라고 표시돼 있어요.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    },
+    {
+     "text": "부쉬맨 워터프루프 프로 선크림 혼합자차, 백탁 적음, 뽀송한 마무리 물놀이 및 야외활동이 많은 분",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-waterproof"
+   ]
+  },
+  {
+   "slug": "닥터지-브라이트닝-업-선-플러스",
+   "name": "닥터지 브라이트닝 업 선 플러스",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/닥터지-브라이트닝-업-선-플러스",
+   "quotes": [
+    {
+     "text": "번들거림 없이 보송한 톤업을 원한다면: 닥터지 브라이트닝 업 선 플러스",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    },
+    {
+     "text": "[[듀오] 닥터지 브라이트닝 업 선 플러스 50mL X2개 톤업 선크림(SPF50+ PA+++)](",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-tone-up",
+    "sunscreens-ko",
+    "sunscreens-sensitive-skin-ko"
+   ]
+  },
+  {
+   "slug": "스킨1004-히알루-시카-워터핏-선세럼",
+   "name": "스킨1004 히알루-시카 워터핏 선세럼",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/스킨1004-히알루-시카-워터핏-선세럼",
+   "quotes": [
+    {
+     "text": "스킨1004 히알루-시카 워터핏 선세럼 SPF50+ PA++++ — 선크림의 묵직한 느낌이 싫다면 후보로 좋아요.",
+     "question": "beauty-suncare-best-oily-skin",
+     "qtext": "지성 피부에 좋은 산뜻한 선크림 추천해 줘"
+    },
+    {
+     "text": "톤업 없이 촉촉한 타입을 원한다면: 스킨1004 히알루-시카 워터핏 선세럼 50ml.",
+     "question": "sunscreens-offer-value-money-ko",
+     "qtext": "가성비 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-oily-skin",
+    "sunscreens-ko",
+    "sunscreens-offer-value-money-ko"
+   ]
+  },
+  {
+   "slug": "식물나라-워터프루프-선크림",
+   "name": "식물나라 워터프루프 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/식물나라-워터프루프-선크림",
+   "quotes": [
+    {
+     "text": "물놀이용 워터프루프 선크림은 헤라 UV 프로텍터 익스트림포스 레포츠(강한 지속력)나 식물나라 워터프루프 선크림(가성비·대용량) 처럼 내수성(워터 레지스턴스)이 검증된 제품을 고르는 게 좋아요.",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    },
+    {
+     "text": "식물나라 워터프루프 선크림 대용량, 가성비 가족이나 커플 등 가성비를 고려하는 분",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    },
+    {
+     "text": "식물나라 워터프루프 선크림 (SPF50+ / PA++++)",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-waterproof"
+   ]
+  },
+  {
+   "slug": "beauty-of-joseon-relief-sun-쌀-프로바이오틱스",
+   "name": "Beauty of Joseon Relief Sun (쌀+프로바이오틱스)",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/beauty-of-joseon-relief-sun-쌀-프로바이오틱스",
+   "quotes": [
+    {
+     "text": "Beauty of Joseon Relief Sunscreen도 Fortune에서 한국 제품 추천으로 꼽혔습니다.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "sunscreens-ko",
+    "sunscreens-offer-value-money-ko"
+   ]
+  },
+  {
+   "slug": "그린핑거-파워쉴드-선스틱-워터프루프",
+   "name": "그린핑거 파워쉴드 선스틱 워터프루프",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/그린핑거-파워쉴드-선스틱-워터프루프",
+   "quotes": [
+    {
+     "text": "그린핑거 파워쉴드 선스틱은 유아 전용 제품이라 아이와 함께 외출할 때 쓰기 좋습니다.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘"
+    },
+    {
+     "text": "AHC 마스터즈 에어 리치 선스틱 또는 그린핑거 워터프루프 선스틱",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    },
+    {
+     "text": "그린핑거 물놀이 선크림 / 선스틱 (저렴하게 쓰고 싶을 때)",
+     "question": "beauty-suncare-best-waterproof",
+     "qtext": "물놀이할 때 바르기 좋은 워터프루프 선크림 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-sun-stick",
+    "beauty-suncare-best-waterproof"
+   ]
+  },
+  {
+   "slug": "달바-비건-워터풀-핑크",
+   "name": "달바 비건 워터풀 핑크",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/달바-비건-워터풀-핑크",
+   "quotes": [
+    {
+     "text": "촉촉한 사용감을 원한다면 메디힐 마데카소사이드 수분 선세럼, 피부톤 보정을 원한다면 달바 비건 워터풀 핑크 톤업 선크림을 추천해요.",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    },
+    {
+     "text": "[[1+1] 달바 비건 워터풀 핑크 톤업 선크림 50mlX2개](",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-tone-up",
+    "sunscreens-ko"
+   ]
+  },
+  {
+   "slug": "라운드랩-자작나무-수분-선스틱",
+   "name": "라운드랩 자작나무 수분 선스틱",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/라운드랩-자작나무-수분-선스틱",
+   "quotes": [
+    {
+     "text": "라운드랩 자작나무 수분 선스틱: 화해 리뷰 수가 많은 수분 계열로, 너무 매트해 각질이 뜨는 게 걱정될 때 쓰기 좋아요.",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘"
+    },
+    {
+     "text": "인기 종합 1위권: 라운드랩 자작나무 수분 선스틱",
+     "question": "beauty-suncare-best-sun-stick",
+     "qtext": "야외활동할 때 덧바르기 좋은 선스틱 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-sun-stick"
+   ]
+  },
+  {
+   "slug": "마녀공장-파데프리-선크림",
+   "name": "마녀공장 파데프리 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/마녀공장-파데프리-선크림",
+   "quotes": [
+    {
+     "text": "백탁이 적은 무기자차로는 아토99 순한 무기자차 선크림, 마녀공장 파데프리 선크림, 셀퓨전씨 더마 릴리프 썬스크린을 추천해요.",
+     "question": "beauty-suncare-best-physical-chemical",
+     "qtext": "백탁 적은 무기자차 선크림 추천해 줘"
+    },
+    {
+     "text": "마녀공장 파데프리 선크림 (모이스처 / 일반)",
+     "question": "beauty-suncare-best-tone-up",
+     "qtext": "백탁 없이 자연스럽게 톤업되는 선크림 추천해 줘"
+    },
+    {
+     "text": "[[촉촉저자극] 마녀공장 파데프리 선크림](",
+     "question": "sunscreens-ko",
+     "qtext": "가장 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-physical-chemical",
+    "beauty-suncare-best-tone-up",
+    "sunscreens-ko"
+   ]
+  },
+  {
+   "slug": "마일드랩-에어베리어-미네랄-무기자차-선크림",
+   "name": "마일드랩 에어베리어 미네랄 무기자차 선크림",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/마일드랩-에어베리어-미네랄-무기자차-선크림",
+   "quotes": [
+    {
+     "text": "마일드랩 에어베리어 미네랄 무기자차 선크림 50ml",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?"
+    },
+    {
+     "text": "마일드랩 에어베리어 미네랄 무기자차 선크림",
+     "question": "sunscreens-sensitive-skin-ko",
+     "qtext": "민감성 피부에 좋은 선크림은?"
+    }
+   ],
+   "named_questions": [
+    "beauty-suncare-best-oily-skin",
+    "beauty-suncare-best-physical-chemical",
+    "sunscreens-sensitive-skin-ko"
+   ]
+  }
+ ],
+ "citations": {
+  "week_start": "2026-12-27",
+  "answers": 48,
+  "cited_answers": 48,
+  "types": [
+   {
+    "type": "other",
+    "label": "기타",
+    "answers": 29
+   },
+   {
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 25
+   },
+   {
+    "type": "directory",
+    "label": "디렉터리",
+    "answers": 18
+   },
+   {
+    "type": "portal",
+    "label": "포털",
+    "answers": 13
+   },
+   {
+    "type": "media",
+    "label": "미디어",
+    "answers": 12
+   },
+   {
+    "type": "social",
+    "label": "소셜",
+    "answers": 11
+   },
+   {
+    "type": "community",
+    "label": "커뮤니티",
+    "answers": 5
+   }
+  ],
+  "domains": [
+   {
+    "domain": "glowpick.com",
+    "type": "directory",
+    "label": "디렉터리",
+    "answers": 15,
+    "questions": 7
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 13,
+    "questions": 6
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "portal",
+    "label": "포털",
+    "answers": 12,
+    "questions": 8
+   },
+   {
+    "domain": "youtube.com",
+    "type": "social",
+    "label": "소셜",
+    "answers": 11,
+    "questions": 8
+   },
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 8,
+    "questions": 8
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "directory",
+    "label": "디렉터리",
+    "answers": 8,
+    "questions": 4
+   },
+   {
+    "domain": "looxk.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 4
+   },
+   {
+    "domain": "mirai-skin.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 4
+   },
+   {
+    "domain": "unpa.me",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 4
+   },
+   {
+    "domain": "blog.klavuu.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 2
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   },
+   {
+    "domain": "beauticslab.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   }
+  ]
+ },
+ "weekly": {
+  "risers": [
+   {
+    "term": "유기자차",
+    "slug": "유기자차",
+    "delta": 5,
+    "answers": 25,
+    "prev": 20
+   },
+   {
+    "term": "덧바르기",
+    "slug": "덧바르기",
+    "delta": 4,
+    "answers": 19,
+    "prev": 15
+   },
+   {
+    "term": "마무리감",
+    "slug": "마무리감",
+    "delta": 3,
+    "answers": 29,
+    "prev": 26
+   },
+   {
+    "term": "산뜻",
+    "slug": "산뜻",
+    "delta": 3,
+    "answers": 22,
+    "prev": 19
+   }
+  ],
+  "fallers": [
+   {
+    "term": "PA",
+    "slug": "pa",
+    "delta": -9,
+    "answers": 25,
+    "prev": 34
+   },
+   {
+    "term": "SPF50",
+    "slug": "spf50",
+    "delta": -8,
+    "answers": 27,
+    "prev": 35
+   },
+   {
+    "term": "톤업",
+    "slug": "톤업",
+    "delta": -7,
+    "answers": 20,
+    "prev": 27
+   }
+  ],
+  "new_terms": []
+ },
+ "brand_stats": {
+  "named_brands": 168,
+  "single_question_brands": 148
+ }
+}

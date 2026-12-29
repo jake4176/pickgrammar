@@ -1,0 +1,2311 @@
+{
+ "meta": {
+  "source": "GenRank.com",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-lighting",
+  "week_start": "2026-12-27",
+  "prev_week_start": "2026-12-20",
+  "methodology_version": "7.3",
+  "fetched_at": "2026-12-29T10:08:00+09:00"
+ },
+ "category": {
+  "key": "products-home-lighting",
+  "name_ko": "조명",
+  "label": "조명",
+  "level": 3,
+  "parent_key": null,
+  "ancestors": [
+   {
+    "key": "products",
+    "name": "제품"
+   },
+   {
+    "key": "products-home",
+    "name": "홈 및 리빙"
+   }
+  ]
+ },
+ "question_count": 8,
+ "answer_count": 48,
+ "answer_chars": 73405,
+ "prev_answer_count": 48,
+ "prev_question_count": 8,
+ "terms": [
+  {
+   "term": "색온도",
+   "slug": "색온도",
+   "def": "빛의 따뜻함과 차가움을 숫자(K)로 나타낸 값",
+   "forms": [
+    "색온도",
+    "색 온도"
+   ],
+   "template": "색온도(2700K~4000K)를 조절할 수 있어 낮에는 선명하게, 밤에는 따뜻하게 쓸 수 있습니다.",
+   "answers": 26,
+   "mentions": 42,
+   "questions": 8,
+   "prev_answers": 25,
+   "prev_mentions": 49,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "색온도는 4000K 안팎의 중간 색온도가 글자 대비와 편안함의 균형이 좋으며, 취침 전에는 따뜻한 색으로 낮추는 것이 좋습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "한국 기준으로 실패 확률을 줄이려면 가격보다 색온도(2700K~3500K 전구색 위주)와 전구 별매 여부를 먼저 확인하는 편이 좋습니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 4
+    },
+    {
+     "text": "침실용으로는 눈부심이 적고 수면을 방해하지 않는 2700~3000K(전구색·웜화이트) 색온도와 불투명한 갓 형태를 고르는 것이 좋습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "밝기 조절",
+   "slug": "밝기-조절",
+   "def": "조명의 밝기를 단계나 다이얼로 바꾸는 기능(조광·디밍)",
+   "forms": [
+    "밝기 조절",
+    "밝기조절",
+    "밝기를 조절",
+    "조광",
+    "디밍",
+    "밝기를 바꿀",
+    "밝기를 낮",
+    "밝기를 높"
+   ],
+   "template": "리모컨 하나로 밝기 조절이 되어 독서할 때는 밝게, 휴식할 때는 은은하게 바꿀 수 있습니다.",
+   "answers": 25,
+   "mentions": 55,
+   "questions": 8,
+   "prev_answers": 29,
+   "prev_mentions": 72,
+   "delta": -4,
+   "quotes": [
+    {
+     "text": "밝기 조절이나 원격 제어 기능은 상품 정보에 따로 표시돼 있지 않으니, 그 기능이 중요하다면 구매 전에 확인하는 편이 좋아요.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?",
+     "answer": 5
+    },
+    {
+     "text": "더쎈 LED 에코 디밍 T5 간접조명: 서울반도체 칩 기반에 플리커프리·밝기 조절(디밍)을 지원해 가성비와 실용성의 균형이 좋습니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+     "answer": 4
+    },
+    {
+     "text": "밝기 조절, 색상 변경, 타이머 기능, 그리고 무선 여부와 같은 추가 기능을 확인하면 만족도를 높일 수 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "전구색",
+   "slug": "전구색",
+   "def": "노란빛이 도는 따뜻한 빛. 보통 2700~3000K",
+   "forms": [
+    "전구색",
+    "전구 색"
+   ],
+   "template": "전구색(3000K)의 따뜻한 빛이라 저녁 거실을 아늑하게 만들어 줍니다.",
+   "answers": 23,
+   "mentions": 39,
+   "questions": 7,
+   "prev_answers": 22,
+   "prev_mentions": 36,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "전구색·주광색·주백색 중에서 고를 수 있어, 따뜻한 분위기나 밝은 분위기 중 원하는 느낌에 맞춰 선택할 수 있습니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "따뜻한 분위기를 원한다면 전구색(2700 ~ 3000 K)을 사용하고, 우드나 베이지 톤 인테리어와 어울리는 제품을 선택하는 것이 좋습니다.",
+     "question": "home-lighting-best-dining-light",
+     "qtext": "식탁 펜던트 조명 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "침실용으로는 눈부심이 적고 수면을 방해하지 않는 2700~3000K(전구색·웜화이트) 색온도와 불투명한 갓 형태를 고르는 것이 좋습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "눈부심",
+   "slug": "눈부심",
+   "def": "빛이 너무 강해 눈이 부시거나 피로해지는 현상",
+   "forms": [
+    "눈부심",
+    "눈 부심",
+    "눈부시"
+   ],
+   "template": "빛을 부드럽게 퍼뜨리는 갓 구조라 정면에서 봐도 눈부심이 적습니다.",
+   "answers": 22,
+   "mentions": 41,
+   "questions": 7,
+   "prev_answers": 16,
+   "prev_mentions": 42,
+   "delta": 6,
+   "quotes": [
+    {
+     "text": "침실용으로는 눈부심이 적고 수면을 방해하지 않는 2700~3000K(전구색·웜화이트) 색온도와 불투명한 갓 형태를 고르는 것이 좋습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "빛이 넓게 퍼지는 확산형 구조를 선택하고, 앉은 자세에서 LED 알갱이가 직접 보이지 않도록 광원이 가려지는 형태가 눈부심을 줄여줍니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "눈부심: 전구가 눈에 직접 들어오지 않도록 갓 형태나 유백색 확산 갓을 고르는 것이 좋습니다.",
+     "question": "home-lighting-best-dining-light",
+     "qtext": "식탁 펜던트 조명 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "플리커",
+   "slug": "플리커",
+   "def": "전원이 켜졌다 꺼지는 미세한 깜빡임. 눈의 피로와 이어집니다",
+   "forms": [
+    "플리커",
+    "플리커프리",
+    "플리커 프리",
+    "깜빡임",
+    "깜빡거림"
+   ],
+   "template": "플리커프리(Flicker-Free) 설계로 오래 켜 두어도 눈이 편안합니다.",
+   "answers": 19,
+   "mentions": 79,
+   "questions": 5,
+   "prev_answers": 20,
+   "prev_mentions": 63,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "플리커프리(Flicker-Free) 회가가 내장되어 있어 스마트폰 카메라로 비췄을 때 파르르 떨리는 현상이 없고 눈 피로도가 적습니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "더쎈 LED 에코 디밍 T5 간접조명: 서울반도체 칩 기반에 플리커프리·밝기 조절(디밍)을 지원해 가성비와 실용성의 균형이 좋습니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+     "answer": 4
+    },
+    {
+     "text": "필립스 데스크 라이트 갈릴레오: 브랜드 신뢰도가 높고, 플리커 현상이 적어 장시간 사용해도 자극이 덜하다는 평가가 있습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "주백색",
+   "slug": "주백색",
+   "def": "흰빛에 약간 노란기가 섞여 자연광에 가까운 빛(보통 4000K)",
+   "forms": [
+    "주백색",
+    "주백 색"
+   ],
+   "template": "주백색(4000K)이라 낮처럼 자연스럽고 부엌이나 서재에 잘 맞습니다.",
+   "answers": 18,
+   "mentions": 28,
+   "questions": 7,
+   "prev_answers": 14,
+   "prev_mentions": 18,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "전구색·주광색·주백색 중에서 고를 수 있어, 따뜻한 분위기나 밝은 분위기 중 원하는 느낌에 맞춰 선택할 수 있습니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "특징: 군더더기 없는 디자인에 각도 조절, 밝기 및 색온도(주광색/주백색/전구색) 조절 기능이 알차게 들어가 있습니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 2
+    },
+    {
+     "text": "비츠온은 주광색, 닥터룩스는 주백색으로 표시돼 있어 원하는 빛 색에 맞춰 고르기 좋습니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "주광색",
+   "slug": "주광색",
+   "def": "푸른기가 도는 밝은 흰빛. 가장 선명하게 보입니다(보통 6500K)",
+   "forms": [
+    "주광색",
+    "주광 색"
+   ],
+   "template": "주광색이라 밝고 선명해 작업하거나 청소할 때 시야가 또렷합니다.",
+   "answers": 16,
+   "mentions": 39,
+   "questions": 7,
+   "prev_answers": 15,
+   "prev_mentions": 30,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "전구색·주광색·주백색 중에서 고를 수 있어, 따뜻한 분위기나 밝은 분위기 중 원하는 느낌에 맞춰 선택할 수 있습니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "특징: 군더더기 없는 디자인에 각도 조절, 밝기 및 색온도(주광색/주백색/전구색) 조절 기능이 알차게 들어가 있습니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 2
+    },
+    {
+     "text": "주광색 (하얀빛, 약 6500K): 싱크대 조리대나 다용도실 등 밝은 작업용 빛이 필요할 때 적합합니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "스마트",
+   "slug": "스마트",
+   "def": "앱·음성인식·다른 기기와 연동되는 조명 기능",
+   "forms": [
+    "스마트",
+    "앱으로",
+    "음성으로",
+    "연동"
+   ],
+   "template": "스마트 조명이라 앱으로 켜고 끄거나 일몰 시간에 맞춰 자동으로 켜집니다.",
+   "answers": 15,
+   "mentions": 86,
+   "questions": 5,
+   "prev_answers": 16,
+   "prev_mentions": 100,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "스마트 조명은 기존 조명을 유지하며 스마트 스위치로 교체하거나, 조명 자체를 스마트 제품으로 교체하는 방식으로 구성할 수 있습니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?",
+     "answer": 6
+    },
+    {
+     "text": "플리커프리(Flicker-Free) 회가가 내장되어 있어 스마트폰 카메라로 비췄을 때 파르르 떨리는 현상이 없고 눈 피로도가 적습니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "침실 무드등으로는 헤이홈 스마트 무드등, 아이리버 우주 무드등, 오아 이지탭 감성 무드등을 추천해요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "리모컨",
+   "slug": "리모컨",
+   "def": "손에 들고 조명을 켜고 끄거나 밝기를 바꾸는 기기",
+   "forms": [
+    "리모컨",
+    "리모콘"
+   ],
+   "template": "침대에서 일어나지 않고 리모컨으로 켜고 끌 수 있어 편합니다.",
+   "answers": 14,
+   "mentions": 37,
+   "questions": 6,
+   "prev_answers": 11,
+   "prev_mentions": 25,
+   "delta": 3,
+   "quotes": [
+    {
+     "text": "침실 무드등은 예쁜 디자인도 중요하지만, ‘눈이 편안한 색온도(주황빛/전구색)’와 ‘사용 편의성(리모컨, 터치, 무선 등)’이 아주 중요합니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "거실등으로는 필립스 슬림 리모컨 LED등, 번개표 기쁨 LED등, 88라이팅 LED 엣지등을 추천해요.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "밝기 조절과 색상 변경이 가능하고, 리모컨으로 조작할 수 있습니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "은은",
+   "slug": "은은",
+   "def": "세지 않고 부드럽게 퍼지는 빛의 느낌",
+   "forms": [
+    "은은"
+   ],
+   "template": "은은하게 퍼지는 빛이라 잠들기 전 침실 분위기를 부드럽게 만듭니다.",
+   "answers": 14,
+   "mentions": 20,
+   "questions": 7,
+   "prev_answers": 12,
+   "prev_mentions": 19,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "은은하고 편안한 수면등이 필요한지, 아니면 화려하고 독특한 오브제 같은 무드등을 원하는지에 따라 선택이 달라질 수 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "추천 공간: 우드 톤 가구가 많은 내추럴 인테리어 거실에 은은한 무드를 더할 때 추천합니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "모니터 뒤쪽 벽도 은은하게 밝혀주는 후면 조명이 있습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "무선",
+   "slug": "무선",
+   "def": "전선 없이 배터리·충전으로 쓰는 방식",
+   "forms": [
+    "무선",
+    "배터리",
+    "충전식",
+    "USB 충전",
+    "C타입 충전"
+   ],
+   "template": "무선 충전식이라 콘센트가 없는 곳에도 어디든 두고 쓸 수 있습니다.",
+   "answers": 12,
+   "mentions": 58,
+   "questions": 4,
+   "prev_answers": 15,
+   "prev_mentions": 63,
+   "delta": -3,
+   "quotes": [
+    {
+     "text": "YOPENCE 물결 무선 무드등은 16가지 색상 조절과 밝기 조절이 가능하며 무선이라 휴대성이 좋다는 장점이 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "가성비 조명으로는 가성비 몰의 무선 붙이는 전등을 추천해요.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 5
+    },
+    {
+     "text": "USB 충전식으로, 충전 중에도 사용할 수 있는 유무선 겸용이에요.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "아늑",
+   "slug": "아늑",
+   "def": "따뜻하고 포근하게 느껴지는 공간 분위기",
+   "forms": [
+    "아늑"
+   ],
+   "template": "따뜻한 빛 덕분에 거실이 한층 아늑해집니다.",
+   "answers": 12,
+   "mentions": 14,
+   "questions": 6,
+   "prev_answers": 10,
+   "prev_mentions": 13,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "추천 공간: 키가 약 129cm로 비교적 아담해 소파 옆이나 1인용 라운지 체어 곁에 두었을 때 아늑한 무드를 연출하기 좋습니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "전구색 (2700 ~ 3000K): 노란빛으로 아늑한 분위기를 연출하며 침실이나 식탁에 적합합니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "루시아이 모노 머쉬룸 LED 조명 미니 밝기조절 수유등: 콤팩트한 버섯 모양의 무선 터치 램프로, 공간을 많이 차지하지 않으면서 아늑한 분위기를 내줍니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "간접조명",
+   "slug": "간접조명",
+   "def": "천장이나 벽 뒤에 숨겨 빛이 간접적으로 퍼지게 하는 조명",
+   "forms": [
+    "간접조명",
+    "간접 조명"
+   ],
+   "template": "천장 가장자리에 숨기는 간접조명이라 빛이 부드럽게 퍼지고 집이 넓어 보입니다.",
+   "answers": 11,
+   "mentions": 59,
+   "questions": 5,
+   "prev_answers": 13,
+   "prev_mentions": 37,
+   "delta": -2,
+   "quotes": [
+    {
+     "text": "더쎈 LED 에코 디밍 T5 간접조명: 서울반도체 칩 기반에 플리커프리·밝기 조절(디밍)을 지원해 가성비와 실용성의 균형이 좋습니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+     "answer": 4
+    },
+    {
+     "text": "가구 뒤나 천장 가장자리에 붙이는 간접조명을 원한다면 5m 길이의 티피링크 Tapo L930-5가 적합합니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?",
+     "answer": 5
+    },
+    {
+     "text": "거실 전체의 주조명 대신 저녁 시간 간접조명(무드등) 용도로 쓰실 거라면 밝기 조절(디밍)이나 색온도 조절이 되는 제품인지 확인하시는 것을 추천합니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "독서",
+   "slug": "독서",
+   "def": "책을 읽을 때 필요한 조명의 밝기·각도 기준",
+   "forms": [
+    "독서",
+    "책을 읽",
+    "책 읽"
+   ],
+   "template": "독서할 때 책상 면을 고르게 비춰 글자가 또렷하게 보입니다.",
+   "answers": 11,
+   "mentions": 44,
+   "questions": 4,
+   "prev_answers": 15,
+   "prev_mentions": 41,
+   "delta": -4,
+   "quotes": [
+    {
+     "text": "루이스 AJ(블랙/유광) 단스탠드 인테리어 침실 무드등: 모던하고 세련된 실루엣으로 침대 옆 독서등 겸 포인트 조명으로 활용하기 좋습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "추천 공간: 슬림한 니켈 도금 바디로 공간을 많이 차지하지 않아 좁은 거실이나 독서 코너에 적합합니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "추천 이유: 4만 원대의 합리적인 가격에 깜빡임(플리커)과 눈부심을 줄이는 설계가 적용되어, 좁은 책상이나 독서실·기숙사 등에서 부담 없이 쓰기 좋습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "각도",
+   "slug": "각도",
+   "def": "조명의 머리나 빛이 향하는 방향을 조절하는 정도",
+   "forms": [
+    "각도",
+    "회전"
+   ],
+   "template": "머리 각도를 자유롭게 바꿀 수 있어 벽을 비추거나 책상을 비추거나 원하는 대로 맞출 수 있습니다.",
+   "answers": 11,
+   "mentions": 21,
+   "questions": 5,
+   "prev_answers": 10,
+   "prev_mentions": 25,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "특징: 군더더기 없는 디자인에 각도 조절, 밝기 및 색온도(주광색/주백색/전구색) 조절 기능이 알차게 들어가 있습니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 2
+    },
+    {
+     "text": "세 제품 모두 밝기와 각도를 조절할 수 있고, 눈부심 방지 기능이 있습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "조명 각도와 밝기를 조절할 수 있고, 자동 전원 꺼짐 기능도 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "수면",
+   "slug": "수면",
+   "def": "잠들기 전 어두운 빛이나 취침등으로 쓰는 용도 기준",
+   "forms": [
+    "수면",
+    "취침"
+   ],
+   "template": "잠들기 전 수면에 방해되지 않도록 은은한 밝기로 낮춰 쓸 수 있습니다.",
+   "answers": 8,
+   "mentions": 34,
+   "questions": 4,
+   "prev_answers": 8,
+   "prev_mentions": 31,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "은은하고 편안한 수면등이 필요한지, 아니면 화려하고 독특한 오브제 같은 무드등을 원하는지에 따라 선택이 달라질 수 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "색온도는 4000K 안팎의 중간 색온도가 글자 대비와 편안함의 균형이 좋으며, 취침 전에는 따뜻한 색으로 낮추는 것이 좋습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "주로 어떤 용도(거실 분위기 조성, 침실 수면 유도, 인테리어 포인트)로 사용하실 예정인가요?",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "4000K",
+   "slug": "4000k",
+   "def": "주백색에 가까운 자연광 느낌의 색온도 값",
+   "forms": [
+    "4000K"
+   ],
+   "template": "4000K의 자연광에 가까운 빛이라 집안일이 한결 또렷해 보입니다.",
+   "answers": 8,
+   "mentions": 11,
+   "questions": 4,
+   "prev_answers": 8,
+   "prev_mentions": 10,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "색온도는 4000K 안팎의 중간 색온도가 글자 대비와 편안함의 균형이 좋으며, 취침 전에는 따뜻한 색으로 낮추는 것이 좋습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "색온도 선택: 선명하고 화사한 느낌을 원하면 주광색(5700K~6500K), 눈의 피로를 줄이고 아늑한 분위기를 원하면 주백색(4000K)을 선택하는 것이 좋습니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "주백색 (아이보리빛/은은한 백색, 약 4000K): 너무 노랗지도 하얗지도 않아 최근 가장 선호되는 색상입니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "3000K",
+   "slug": "3000k",
+   "def": "전구색에 가까운 따뜻한 빛의 색온도 값",
+   "forms": [
+    "3000K"
+   ],
+   "template": "3000K의 따뜻한 빛으로 저녁 시간 거실을 포근하게 밝힙니다.",
+   "answers": 8,
+   "mentions": 10,
+   "questions": 4,
+   "prev_answers": 11,
+   "prev_mentions": 13,
+   "delta": -3,
+   "quotes": [
+    {
+     "text": "침실용으로는 눈부심이 적고 수면을 방해하지 않는 2700~3000K(전구색·웜화이트) 색온도와 불투명한 갓 형태를 고르는 것이 좋습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "색온도는 2700–3000K로 분위기를 조절하는 방법이 소개되어 있고, 디머 적용 여부도 확인하세요.",
+     "question": "home-lighting-best-dining-light",
+     "qtext": "식탁 펜던트 조명 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "전구색 (2700 ~ 3000K): 노란빛으로 아늑한 분위기를 연출하며 침실이나 식탁에 적합합니다.",
+     "question": "home-lighting-best-ceiling-light",
+     "qtext": "LED 거실등 추천해 줘",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "패브릭",
+   "slug": "패브릭",
+   "def": "천 재질의 갓·커버가 만드는 부드러운 빛",
+   "forms": [
+    "패브릭",
+    "천 재질",
+    "천갓",
+    "린넨"
+   ],
+   "template": "패브릭 갓을 통과한 빛이라 벽에 생기는 그림자까지 부드럽습니다.",
+   "answers": 7,
+   "mentions": 12,
+   "questions": 4,
+   "prev_answers": 4,
+   "prev_mentions": 9,
+   "delta": 3,
+   "quotes": [
+    {
+     "text": "특징: 최근 유행하는 버섯 모양(머쉬룸) 조명이나 패브릭 갓 형태의 클래식한 스탠드를 저렴하게 구매할 수 있습니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?",
+     "answer": 2
+    },
+    {
+     "text": "패브릭 갓의 포근한 느낌: 이케아 STORSEGEL 스토르세겔 — 19,900원, 원목 다리와 천 갓이라 침실 분위기에 무난해요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 3
+    },
+    {
+     "text": "특징: 클래식한 황동(브라스) 기둥과 따뜻한 화이트 패브릭 갓의 조합으로 어느 가구에나 무난하고 포근하게 어우러집니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "그림자",
+   "slug": "그림자",
+   "def": "조명 아래 생기는 어두운 그림자. 갓 구조와 각도에 따라 달라집니다",
+   "forms": [
+    "그림자"
+   ],
+   "template": "빛이 고르게 퍼져 책상 위에 진한 그림자가 생기지 않습니다.",
+   "answers": 6,
+   "mentions": 10,
+   "questions": 3,
+   "prev_answers": 7,
+   "prev_mentions": 8,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "책상에 그림자가 지지 않도록 스탠드를 눈높이보다 살짝 위쪽에 두고 빛이 문제집 쪽으로만 떨어지게 맞추는 것이 좋습니다.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "LED 크리스탈 무선 스탠드 터치 침실 수면등 인테리어 무드등: 투명한 크리스탈 컷팅을 통해 벽과 바닥에 은은한 빛 그림자를 만들어 호텔 같은 고급스러운 무드를 연출합니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "PostKrisi 얇은 갓과 섬세한 그림자, 네 가지 마감 선택 가능 아늑한 식탁 (50/51), 층고가 넉넉한 거실 (52)",
+     "question": "home-lighting-best-dining-light",
+     "qtext": "식탁 펜던트 조명 추천해 줘",
+     "answer": 6
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "slug": "home-lighting-best-ceiling-light",
+   "text": "LED 거실등 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9139,
+   "terms": [
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 6,
+     "mentions": 17
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 6,
+     "mentions": 10
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 5,
+     "mentions": 24
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 4,
+     "mentions": 22
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 4,
+     "mentions": 6
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "4000K",
+     "slug": "4000k",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "스마트",
+     "slug": "스마트",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "3000K",
+     "slug": "3000k",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "전구색·주광색·주백색 중에서 고를 수 있어, 따뜻한 분위기나 밝은 분위기 중 원하는 느낌에 맞춰 선택할 수 있습니다.",
+     "term": "전구색",
+     "slug": "전구색"
+    },
+    {
+     "text": "색온도 선택: 선명하고 화사한 느낌을 원하면 주광색(5700K~6500K), 눈의 피로를 줄이고 아늑한 분위기를 원하면 주백색(4000K)을 선택하는 것이 좋습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "가성비·무난한 선택: 비츠 스탠다드 LED 거실등 120W — 오스람/삼성 LED 칩 옵션, 플리커프리, 부분 점등이 가능하고 4000K(주백색)·6500K(주광색) 옵션이 있어요.",
+     "term": "플리커",
+     "slug": "플리커"
+    },
+    {
+     "text": "전구색 (2700 ~ 3000K): 노란빛으로 아늑한 분위기를 연출하며 침실이나 식탁에 적합합니다.",
+     "term": "전구색",
+     "slug": "전구색"
+    }
+   ],
+   "entities": [],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-lighting-best-dining-light",
+   "text": "식탁 펜던트 조명 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 10681,
+   "terms": [
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 5,
+     "mentions": 10
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 2,
+     "mentions": 7
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "3000K",
+     "slug": "3000k",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "각도",
+     "slug": "각도",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "4000K",
+     "slug": "4000k",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "패브릭",
+     "slug": "패브릭",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "그림자",
+     "slug": "그림자",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "두 제품 모두 전구색·주광색·주백색을 선택할 수 있습니다.",
+     "term": "전구색",
+     "slug": "전구색"
+    },
+    {
+     "text": "아늑하고 맛있는 분위기를 원한다면 전구색(3000K, 노란빛)을 추천하며, 주방에서 간단한 작업이나 요리 보조 역할을 겸해야 한다면 주백색(4000K, 자연광 느낌)이나 조광(밝기/색온도 조절) 기능이 있는 제품을 고르시는 것이 좋습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "실사용 후기와 조명 디자인 콘텐츠에서는 빛의 번짐과 눈부심 제어, 그리고 식탁 크기·재질과의 조화를 가장 중요하게 봅니다.",
+     "term": "눈부심",
+     "slug": "눈부심"
+    },
+    {
+     "text": "감성·인테리어 포인트: 루이즈 글로우는 전구색·주백색·주광색 선택이 가능한 E26 LED 제품으로 소개됩니다.",
+     "term": "전구색",
+     "slug": "전구색"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "louis-poulsen-ph-5-펜던트-조명",
+     "name": "Louis Poulsen PH 5 펜던트 조명"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-lighting-best-mood-light",
+   "text": "침실 무드등 괜찮은 거 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8006,
+   "terms": [
+    {
+     "term": "무선",
+     "slug": "무선",
+     "answers": 6,
+     "mentions": 29
+    },
+    {
+     "term": "수면",
+     "slug": "수면",
+     "answers": 5,
+     "mentions": 29
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 5,
+     "mentions": 15
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 5,
+     "mentions": 6
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 4,
+     "mentions": 6
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "독서",
+     "slug": "독서",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "스마트",
+     "slug": "스마트",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "패브릭",
+     "slug": "패브릭",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "3000K",
+     "slug": "3000k",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "간접조명",
+     "slug": "간접조명",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "그림자",
+     "slug": "그림자",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "각도",
+     "slug": "각도",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "침실용으로는 눈부심이 적고 수면을 방해하지 않는 2700~3000K(전구색·웜화이트) 색온도와 불투명한 갓 형태를 고르는 것이 좋습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "침실 무드등은 무선 여부, 따뜻한 전구색 지원, 밝기 조절을 먼저 보시면 실패가 적습니다.",
+     "term": "밝기 조절",
+     "slug": "밝기-조절"
+    },
+    {
+     "text": "침실 무드등은 예쁜 디자인도 중요하지만, ‘눈이 편안한 색온도(주황빛/전구색)’와 ‘사용 편의성(리모컨, 터치, 무선 등)’이 아주 중요합니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "전구색·주광색·주백색 중에서 고를 수 있고, 터치로 밝기를 조절할 수 있습니다.",
+     "term": "밝기 조절",
+     "slug": "밝기-조절"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "yopence-물결-무선-무드등",
+     "name": "YOPENCE 물결 무선 무드등"
+    },
+    {
+     "slug": "루메나-무드등-space-s",
+     "name": "루메나 무드등 SPACE S"
+    },
+    {
+     "slug": "아이리버-우주",
+     "name": "아이리버 우주"
+    },
+    {
+     "slug": "이케아-fado-테이블램프",
+     "name": "이케아 FADO 테이블램프"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "budget-friendly-home-lighting-options-ko",
+   "text": "가성비 좋은 조명은?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8368,
+   "terms": [
+    {
+     "term": "무선",
+     "slug": "무선",
+     "answers": 4,
+     "mentions": 17
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "스마트",
+     "slug": "스마트",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "간접조명",
+     "slug": "간접조명",
+     "answers": 2,
+     "mentions": 8
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "독서",
+     "slug": "독서",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "수면",
+     "slug": "수면",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "패브릭",
+     "slug": "패브릭",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "각도",
+     "slug": "각도",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "특징: 군더더기 없는 디자인에 각도 조절, 밝기 및 색온도(주광색/주백색/전구색) 조절 기능이 알차게 들어가 있습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "전구색·주광색·주백색 중 원하는 빛을 고를 수 있어, 기존 식탁등을 교체할 때 분위기를 바꾸기 좋습니다.",
+     "term": "전구색",
+     "slug": "전구색"
+    },
+    {
+     "text": "플리커프리(깜빡임 방지): 눈 피로가 걱정된다면 천장등은 이 기능이 있는 제품을 고르는 게 좋습니다.",
+     "term": "플리커",
+     "slug": "플리커"
+    },
+    {
+     "text": "한국 기준으로 실패 확률을 줄이려면 가격보다 색온도(2700K~3500K 전구색 위주)와 전구 별매 여부를 먼저 확인하는 편이 좋습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "루메나-무드등-space-s",
+     "name": "루메나 무드등 SPACE S"
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아"
+    },
+    {
+     "slug": "이케아-fado-테이블램프",
+     "name": "이케아 FADO 테이블램프"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-lighting-best-desk-lamp",
+   "text": "눈 안 아픈 공부용 스탠드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 10485,
+   "terms": [
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 6,
+     "mentions": 16
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 5,
+     "mentions": 27
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 5,
+     "mentions": 12
+    },
+    {
+     "term": "그림자",
+     "slug": "그림자",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "각도",
+     "slug": "각도",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "독서",
+     "slug": "독서",
+     "answers": 3,
+     "mentions": 25
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "스마트",
+     "slug": "스마트",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "4000K",
+     "slug": "4000k",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "무선",
+     "slug": "무선",
+     "answers": 1,
+     "mentions": 10
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "수면",
+     "slug": "수면",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "색온도는 4000K 안팎의 중간 색온도가 글자 대비와 편안함의 균형이 좋으며, 취침 전에는 따뜻한 색으로 낮추는 것이 좋습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "추천 이유: 4만 원대의 합리적인 가격에 깜빡임(플리커)과 눈부심을 줄이는 설계가 적용되어, 좁은 책상이나 독서실·기숙사 등에서 부담 없이 쓰기 좋습니다.",
+     "term": "눈부심",
+     "slug": "눈부심"
+    },
+    {
+     "text": "플리커프리(Flickering-free) 인증 확인: 스마트폰 카메라로 스탠드를 비췄을 때 가로 줄무늬(깜빡임)가 생기지 않는 제품이어야 눈의 피로와 두통을 막을 수 있습니다.",
+     "term": "플리커",
+     "slug": "플리커"
+    },
+    {
+     "text": "책상 넓게 비추고, 눈부심을 줄이는 구조에 플리커 기준 통과, 밝기·색온도 조절 기능까지 갖춰 공부용으로 무난한 편이에요.",
+     "term": "색온도",
+     "slug": "색온도"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "레토-블루라이트-차단-led-스탠드",
+     "name": "레토 블루라이트 차단 LED 스탠드"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-lighting-transactional-indirect-lighting",
+   "text": "가성비 좋은 T5 LED 간접조명 뭐 있어?",
+   "intent": "transactional",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 7906,
+   "terms": [
+    {
+     "term": "간접조명",
+     "slug": "간접조명",
+     "answers": 5,
+     "mentions": 41
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 5,
+     "mentions": 8
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 5,
+     "mentions": 7
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 4,
+     "mentions": 17
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 4,
+     "mentions": 5
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 3,
+     "mentions": 9
+    },
+    {
+     "term": "3000K",
+     "slug": "3000k",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 2,
+     "mentions": 5
+    },
+    {
+     "term": "4000K",
+     "slug": "4000k",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "더쎈 LED 에코 디밍 T5 간접조명: 서울반도체 칩 기반에 플리커프리·밝기 조절(디밍)을 지원해 가성비와 실용성의 균형이 좋습니다.",
+     "term": "밝기 조절",
+     "slug": "밝기-조절"
+    },
+    {
+     "text": "전구색 (노란빛, 약 3000K): 가장 아늑하고 카페 같은 분위기를 줍니다.",
+     "term": "전구색",
+     "slug": "전구색"
+    },
+    {
+     "text": "간접 조명은 빛을 벽이나 천장에 투사하여 반사되는 빛으로 공간을 밝히며, 부드럽고 따뜻한 분위기 연출에 적합합니다.",
+     "term": "간접조명",
+     "slug": "간접조명"
+    },
+    {
+     "text": "가격만 보지 말고 밝기(루멘)와 색온도를 꼭 확인하세요.",
+     "term": "색온도",
+     "slug": "색온도"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "닥터룩스",
+     "name": "닥터룩스"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-lighting-best-floor-lamp",
+   "text": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 10335,
+   "terms": [
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 5,
+     "mentions": 8
+    },
+    {
+     "term": "독서",
+     "slug": "독서",
+     "answers": 4,
+     "mentions": 11
+    },
+    {
+     "term": "각도",
+     "slug": "각도",
+     "answers": 3,
+     "mentions": 9
+    },
+    {
+     "term": "패브릭",
+     "slug": "패브릭",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "간접조명",
+     "slug": "간접조명",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "거실 전체의 주조명 대신 저녁 시간 간접조명(무드등) 용도로 쓰실 거라면 밝기 조절(디밍)이나 색온도 조절이 되는 제품인지 확인하시는 것을 추천합니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "지아띠(ziatti): 보르토 액시스 플로어 램프는 현대적이고 미니멀한 디자인에 360도 회전 기능과 디밍 기능이 특징입니다.",
+     "term": "밝기 조절",
+     "slug": "밝기-조절"
+    },
+    {
+     "text": "특징: 베르너 팬톤이 디자인한 둥근 버섯 형태의 오팔 아크릴 갓이 눈부심 없이 은은하고 포근한 빛을 전체적으로 퍼뜨립니다.",
+     "term": "눈부심",
+     "slug": "눈부심"
+    },
+    {
+     "text": "밝기 조절과 색온도: 리모컨이나 3색 모드가 있으면 분위기 연출이 쉽습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "flos-lighting-brand-2",
+     "name": "Flos"
+    },
+    {
+     "slug": "루이스폴센",
+     "name": "루이스폴센"
+    },
+    {
+     "slug": "마켓비",
+     "name": "마켓비"
+    },
+    {
+     "slug": "스피아노",
+     "name": "스피아노"
+    },
+    {
+     "slug": "아르테미데",
+     "name": "아르테미데"
+    },
+    {
+     "slug": "이케아",
+     "name": "이케아"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "smart-lighting-products-smart-home-ko",
+   "text": "스마트홈에 가장 좋은 스마트 조명은?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8485,
+   "terms": [
+    {
+     "term": "스마트",
+     "slug": "스마트",
+     "answers": 6,
+     "mentions": 68
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "간접조명",
+     "slug": "간접조명",
+     "answers": 1,
+     "mentions": 5
+    },
+    {
+     "term": "수면",
+     "slug": "수면",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "무선",
+     "slug": "무선",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "E26 소켓을 사용하는 LED 전구로, 전구색·주광색·주백색을 지원해요.",
+     "term": "전구색",
+     "slug": "전구색"
+    },
+    {
+     "text": "그런 경우엔 스마트 스위치나 리모컨을 함께 고려하는 게 좋아요.",
+     "term": "스마트",
+     "slug": "스마트"
+    },
+    {
+     "text": "필립스 휴는 1,600만 컬러와 부드러운 디밍, 정확한 색온도 제어가 강점이나 초기 진입 비용이 높습니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    },
+    {
+     "text": "연동 및 스펙: 1,600만 컬러와 2000K~6500K 색온도를 지원하며 애플 홈킷, 구글 홈, 삼성 스마트싱스 및 매터(Matter)와 호환됩니다.",
+     "term": "색온도",
+     "slug": "색온도"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "wiz",
+     "name": "WiZ"
+    },
+    {
+     "slug": "필립스-휴",
+     "name": "필립스 휴"
+    }
+   ],
+   "prev_measured": true
+  }
+ ],
+ "entities": [
+  {
+   "slug": "louis-poulsen-ph-5-펜던트-조명",
+   "name": "Louis Poulsen PH 5 펜던트 조명",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/louis-poulsen-ph-5-펜던트-조명",
+   "quotes": [
+    {
+     "text": "루이스폴센(Louis Poulsen) - PH5 또는 PH 루나",
+     "question": "home-lighting-best-dining-light",
+     "qtext": "식탁 펜던트 조명 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-dining-light"
+   ]
+  },
+  {
+   "slug": "루메나-무드등-space-s",
+   "name": "루메나 무드등 SPACE S",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/루메나-무드등-space-s",
+   "quotes": [
+    {
+     "text": "루메나 무드등 SPACE S는 세련된 디자인과 다양한 조명 모드로 감성적인 분위기를 연출할 수 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "선 없는 무선형: 루메나 SPACE S도 괜찮은데, 공식몰 페이지에는 현재 품절로 떠 있어요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "무드/선물용 루메나 SPACE S 무드등 3만 원대부터 시작하며, 무선으로 사용 가능하고 수유등으로도 활용 가능",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?"
+    }
+   ],
+   "named_questions": [
+    "budget-friendly-home-lighting-options-ko",
+    "home-lighting-best-mood-light"
+   ]
+  },
+  {
+   "slug": "루이스폴센",
+   "name": "루이스폴센",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/루이스폴센",
+   "quotes": [
+    {
+     "text": "거실 장스탠드 추천 브랜드로는 이케아, 아르테미데, 루이스폴센 등이 언급되며, 디자인과 실용성을 고려하여 다양한 제품을 선택할 수 있습니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "루이스폴센(Louis Poulsen) 판텔라 플로어: 거실의 필수 조명으로 평생 쓸 만한 조명을 모아 소개한 영상에 이 제품이 포함되어 있습니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "제일 무난하게 골라보자면: 합리적인 가격대는 스피아노, 디자인 포인트는 와드 오름, 오래 둘 클래식한 조명은 루이스폴센 PH 80을 먼저 추천해요.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-floor-lamp"
+   ]
+  },
+  {
+   "slug": "이케아",
+   "name": "이케아",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/이케아",
+   "quotes": [
+    {
+     "text": "거실 장스탠드 추천 브랜드로는 이케아, 아르테미데, 루이스폴센 등이 언급되며, 디자인과 실용성을 고려하여 다양한 제품을 선택할 수 있습니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "이케아 토카보, 이케아 솜말롱케: 유리·오팔 질감으로 가격 대비 오브제 느낌이 살아나는 편입니다.",
+     "question": "budget-friendly-home-lighting-options-ko",
+     "qtext": "가성비 좋은 조명은?"
+    },
+    {
+     "text": "이케아는 실용적인 디자인, 스피아노는 다양한 스타일, 아르떼미데는 고급스러운 디자인을 살펴보기 좋아요.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "budget-friendly-home-lighting-options-ko",
+    "home-lighting-best-floor-lamp"
+   ]
+  },
+  {
+   "slug": "필립스-휴",
+   "name": "필립스 휴",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/필립스-휴",
+   "quotes": [
+    {
+     "text": "최고 추천은 필립스 휴 스타터킷이며, 저렴하게 시작하려면 샤오미 미지아나 이케아 트로드프리가 좋다는 가이드가 있습니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?"
+    },
+    {
+     "text": "스마트홈에 가장 좋은 스마트 조명은 사용 목적과 예산에 따라 추천되는 브랜드가 다르며, 필립스 휴는 최고 수준의 성능을 제공하는 반면 가성비를 중시한다면 다른 대안을 고려할 수 있습니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?"
+    },
+    {
+     "text": "Wyze는 가격이 매우 저렴하고 허브가 필요 없으며 밝기도 뛰어나다는 평가를 받지만, 필립스 휴 생태계에는 미치지 못합니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?"
+    }
+   ],
+   "named_questions": [
+    "smart-lighting-products-smart-home-ko"
+   ]
+  },
+  {
+   "slug": "레토-블루라이트-차단-led-스탠드",
+   "name": "레토 블루라이트 차단 LED 스탠드",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/레토-블루라이트-차단-led-스탠드",
+   "quotes": [
+    {
+     "text": "공부용으로는 레토 블루라이트 차단 LED 스탠드, 인비오 LIGHT DUO, 레토 학습용 LED 스탠드를 추천해요.",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘"
+    },
+    {
+     "text": "레토 블루라이트 차단 LED 스탠드 LLS-01 7단계 밝기, 5가지 색상 조절, 플리커 프리, 안티 글레어 눈 피로 감소, 가성비가 좋음",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘"
+    },
+    {
+     "text": "레토 블루라이트 차단 LED 스탠드 학습용 책상 공부 조명 독서등 스텐드",
+     "question": "home-lighting-best-desk-lamp",
+     "qtext": "눈 안 아픈 공부용 스탠드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-desk-lamp"
+   ]
+  },
+  {
+   "slug": "마켓비",
+   "name": "마켓비",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/마켓비",
+   "quotes": [
+    {
+     "text": "마켓비: RUSTA 장스탠드는 심플하고 가격 부담이 적어 인테리어 시작에 좋으며, ROMBY 원목 트롤리 등도 함께 언급됩니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "마켓비 PAUSA 장스탠드: 2026년 가성비 순위에 포함되어 있고, 블랙 모던 디자인입니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-floor-lamp"
+   ]
+  },
+  {
+   "slug": "아르테미데",
+   "name": "아르테미데",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/아르테미데",
+   "quotes": [
+    {
+     "text": "아르테미데: 순위권에 속하며, 톨로메오(TOLOMEO)와 같은 제품은 고급스러운 디자인으로 거실 분위기를 연출하는 데 적합합니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "거실 장스탠드 추천 브랜드로는 이케아, 아르테미데, 루이스폴센 등이 언급되며, 디자인과 실용성을 고려하여 다양한 제품을 선택할 수 있습니다.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-floor-lamp"
+   ]
+  },
+  {
+   "slug": "이케아-fado-테이블램프",
+   "name": "이케아 FADO 테이블램프",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/이케아-fado-테이블램프",
+   "quotes": [
+    {
+     "text": "침대 옆에 두고 은은하게 분위기 내는 용도라면, 저는 이케아 FADO 파도 추천해요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "패브릭 갓의 포근한 느낌: 이케아 STORSEGEL 스토르세겔 — 19,900원, 원목 다리와 천 갓이라 침실 분위기에 무난해요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "더 작고 저렴한 쪽: 이케아 SPETSBOJ 스펫스보이 — 22cm, 전등갓을 돌려 밝기를 조절하는 방식이에요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "budget-friendly-home-lighting-options-ko",
+    "home-lighting-best-mood-light"
+   ]
+  },
+  {
+   "slug": "flos-lighting-brand-2",
+   "name": "Flos",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/flos-lighting-brand-2",
+   "quotes": [
+    {
+     "text": "플로스(FLOS) — 장스탠드 하나로 공간에 확실한 포인트를 주고 싶을 때.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-floor-lamp"
+   ]
+  },
+  {
+   "slug": "wiz",
+   "name": "WiZ",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/wiz",
+   "quotes": [
+    {
+     "text": "WiZ는 전구를 두세 개에서 열 개 정도 쓰고, 허브 없이 여러 음성 비서를 쓰면서 최대 밝기보다 가성비를 중시하는 경우에 맞습니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?"
+    },
+    {
+     "text": "특징: 필립스의 자회사인 위즈(WiZ)나 TP-Link의 타포(Tapo) 라인업은 별도의 고가 허브 없이 와이파이(Wi-Fi)로 직접 연결되는 스마트 조명입니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?"
+    },
+    {
+     "text": "가성비: Wyze Bulb Color나 WiZ가 대안입니다.",
+     "question": "smart-lighting-products-smart-home-ko",
+     "qtext": "스마트홈에 가장 좋은 스마트 조명은?"
+    }
+   ],
+   "named_questions": [
+    "smart-lighting-products-smart-home-ko"
+   ]
+  },
+  {
+   "slug": "yopence-물결-무선-무드등",
+   "name": "YOPENCE 물결 무선 무드등",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/yopence-물결-무선-무드등",
+   "quotes": [
+    {
+     "text": "YOPENCE 물결 무선 무드등은 16가지 색상 조절과 밝기 조절이 가능하며 무선이라 휴대성이 좋다는 장점이 있습니다.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "가성비 무선 무드등: YOPENCE 물결 무선 LED 16색",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-mood-light"
+   ]
+  },
+  {
+   "slug": "닥터룩스",
+   "name": "닥터룩스",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/닥터룩스",
+   "quotes": [
+    {
+     "text": "비츠온은 주광색, 닥터룩스는 주백색으로 표시돼 있어 원하는 빛 색에 맞춰 고르기 좋습니다.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?"
+    },
+    {
+     "text": "최근 나오는 가성비 제품(장수, 닥터룩스, 포라이트 등)은 대부분 플리커프리 기능을 지원하는 경우가 많으니 상세 페이지를 꼭 확인해 보세요.",
+     "question": "home-lighting-transactional-indirect-lighting",
+     "qtext": "가성비 좋은 T5 LED 간접조명 뭐 있어?"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-transactional-indirect-lighting"
+   ]
+  },
+  {
+   "slug": "스피아노",
+   "name": "스피아노",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/스피아노",
+   "quotes": [
+    {
+     "text": "이케아는 실용적인 디자인, 스피아노는 다양한 스타일, 아르떼미데는 고급스러운 디자인을 살펴보기 좋아요.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "제일 무난하게 골라보자면: 합리적인 가격대는 스피아노, 디자인 포인트는 와드 오름, 오래 둘 클래식한 조명은 루이스폴센 PH 80을 먼저 추천해요.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    },
+    {
+     "text": "거실 장스탠드는 이케아, 스피아노, 아르떼미데를 추천해요.",
+     "question": "home-lighting-best-floor-lamp",
+     "qtext": "거실 장스탠드 예쁜 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-floor-lamp"
+   ]
+  },
+  {
+   "slug": "아이리버-우주",
+   "name": "아이리버 우주",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/아이리버-우주",
+   "quotes": [
+    {
+     "text": "침실 무드등으로는 헤이홈 스마트 무드등, 아이리버 우주 무드등, 오아 이지탭 감성 무드등을 추천해요.",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "아이리버 우주 무드등 오로라 침실 수면등 4K 고화질 달 별 은하수 프로젝터 ISV-100",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    },
+    {
+     "text": "별빛·우주 연출을 원할 때: 아이리버 우주 무드등 ISV-100",
+     "question": "home-lighting-best-mood-light",
+     "qtext": "침실 무드등 괜찮은 거 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-lighting-best-mood-light"
+   ]
+  }
+ ],
+ "citations": {
+  "week_start": "2026-12-27",
+  "answers": 48,
+  "cited_answers": 47,
+  "types": [
+   {
+    "type": "other",
+    "label": "기타",
+    "answers": 31
+   },
+   {
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 20
+   },
+   {
+    "type": "portal",
+    "label": "포털",
+    "answers": 15
+   },
+   {
+    "type": "social",
+    "label": "소셜",
+    "answers": 13
+   },
+   {
+    "type": "media",
+    "label": "미디어",
+    "answers": 11
+   },
+   {
+    "type": "community",
+    "label": "커뮤니티",
+    "answers": 2
+   }
+  ],
+  "domains": [
+   {
+    "domain": "youtube.com",
+    "type": "social",
+    "label": "소셜",
+    "answers": 13,
+    "questions": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "portal",
+    "label": "포털",
+    "answers": 12,
+    "questions": 7
+   },
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 8,
+    "questions": 8
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "media",
+    "label": "미디어",
+    "answers": 7,
+    "questions": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 5,
+    "questions": 5
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 5,
+    "questions": 5
+   },
+   {
+    "domain": "ikea.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   },
+   {
+    "domain": "mucher81.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   },
+   {
+    "domain": "blog.signifykorea.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 2
+   },
+   {
+    "domain": "store.ohou.se",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 3,
+    "questions": 2
+   },
+   {
+    "domain": "vittz.co.kr",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 2
+   },
+   {
+    "domain": "9s.co.kr",
+    "type": "other",
+    "label": "기타",
+    "answers": 2,
+    "questions": 2
+   }
+  ]
+ },
+ "weekly": {
+  "risers": [
+   {
+    "term": "눈부심",
+    "slug": "눈부심",
+    "delta": 6,
+    "answers": 22,
+    "prev": 16
+   },
+   {
+    "term": "주백색",
+    "slug": "주백색",
+    "delta": 4,
+    "answers": 18,
+    "prev": 14
+   },
+   {
+    "term": "리모컨",
+    "slug": "리모컨",
+    "delta": 3,
+    "answers": 14,
+    "prev": 11
+   },
+   {
+    "term": "패브릭",
+    "slug": "패브릭",
+    "delta": 3,
+    "answers": 7,
+    "prev": 4
+   }
+  ],
+  "fallers": [
+   {
+    "term": "독서",
+    "slug": "독서",
+    "delta": -4,
+    "answers": 11,
+    "prev": 15
+   },
+   {
+    "term": "밝기 조절",
+    "slug": "밝기-조절",
+    "delta": -4,
+    "answers": 25,
+    "prev": 29
+   },
+   {
+    "term": "3000K",
+    "slug": "3000k",
+    "delta": -3,
+    "answers": 8,
+    "prev": 11
+   }
+  ],
+  "new_terms": []
+ },
+ "brand_stats": {
+  "named_brands": 210,
+  "single_question_brands": 205
+ }
+}

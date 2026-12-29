@@ -1,0 +1,231 @@
+{
+ "generated_at": "2026-12-29T10:09:18+09:00",
+ "week_start": "2026-12-27",
+ "prev_week_start": "2026-12-20",
+ "surface_count": 6,
+ "surfaces": [
+  {
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI"
+  },
+  {
+   "name": "Naver AI Briefing",
+   "provider": "Naver"
+  },
+  {
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic"
+  },
+  {
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google"
+  },
+  {
+   "name": "Google AI Overviews",
+   "provider": "Google"
+  },
+  {
+   "name": "Naver AI Tab",
+   "provider": "Naver"
+  }
+ ],
+ "api_version": "v2",
+ "methodology_version": null,
+ "source": "GenRank.com",
+ "categories": [
+  {
+   "key": "products-home-lighting",
+   "name": "조명",
+   "name_full": "조명",
+   "ancestors": [
+    {
+     "key": "products",
+     "name": "제품"
+    },
+    {
+     "key": "products-home",
+     "name": "홈 및 리빙"
+    }
+   ],
+   "question_count": 8,
+   "answer_count": 48,
+   "answer_chars": 73405,
+   "term_count": 20,
+   "term_answers_total": 286,
+   "top_terms": [
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 26
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 25
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 23
+    }
+   ],
+   "riser": {
+    "term": "눈부심",
+    "slug": "눈부심",
+    "delta": 6,
+    "answers": 22,
+    "prev": 16
+   },
+   "new_terms": [],
+   "entity_count": 15,
+   "week_start": "2026-12-27"
+  },
+  {
+   "key": "products-home-bedding",
+   "name": "침구·타월",
+   "name_full": "침구 및 타월",
+   "ancestors": [
+    {
+     "key": "products",
+     "name": "제품"
+    },
+    {
+     "key": "products-home",
+     "name": "홈 및 리빙"
+    }
+   ],
+   "question_count": 11,
+   "answer_count": 66,
+   "answer_chars": 97388,
+   "term_count": 20,
+   "term_answers_total": 479,
+   "top_terms": [
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 41
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 36
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 33
+    }
+   ],
+   "riser": {
+    "term": "세탁",
+    "slug": "세탁",
+    "delta": 18,
+    "answers": 41,
+    "prev": 23
+   },
+   "new_terms": [],
+   "entity_count": 15,
+   "week_start": "2026-12-27"
+  },
+  {
+   "key": "products-home-air",
+   "name": "공기청정기·냉난방",
+   "name_full": "공기청정기 및 냉난방 가전",
+   "ancestors": [
+    {
+     "key": "products",
+     "name": "제품"
+    },
+    {
+     "key": "products-home",
+     "name": "홈 및 리빙"
+    }
+   ],
+   "question_count": 8,
+   "answer_count": 48,
+   "answer_chars": 72184,
+   "term_count": 20,
+   "term_answers_total": 344,
+   "top_terms": [
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 33
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 31
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 27
+    }
+   ],
+   "riser": {
+    "term": "원룸",
+    "slug": "원룸",
+    "delta": 5,
+    "answers": 27,
+    "prev": 22
+   },
+   "new_terms": [],
+   "entity_count": 15,
+   "week_start": "2026-12-27"
+  },
+  {
+   "key": "products-beauty-suncare",
+   "name": "선케어·자외선 차단",
+   "name_full": "선케어 및 자외선 차단제",
+   "ancestors": [
+    {
+     "key": "products",
+     "name": "제품"
+    },
+    {
+     "key": "products-beauty",
+     "name": "뷰티 및 퍼스널케어"
+    }
+   ],
+   "question_count": 8,
+   "answer_count": 48,
+   "answer_chars": 69840,
+   "term_count": 21,
+   "term_answers_total": 555,
+   "top_terms": [
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 38
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 37
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 37
+    }
+   ],
+   "riser": {
+    "term": "유기자차",
+    "slug": "유기자차",
+    "delta": 5,
+    "answers": 25,
+    "prev": 20
+   },
+   "new_terms": [],
+   "entity_count": 15,
+   "week_start": "2026-12-27"
+  }
+ ],
+ "totals": {
+  "question_count": 35,
+  "answer_count": 210,
+  "answer_chars": 312817,
+  "term_count": 81
+ }
+}

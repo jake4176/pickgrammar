@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개와 데이터 출처 — 추천문법</title>
+<meta name="description" content="추천문법이 쓰는 GenRank.com API 경로, 기준어를 세는 방법, 하지 않는 것, 개인정보 처리. 2026-12-27 주 데이터.">
+<link rel="canonical" href="https://jake4176.github.io/pickgrammar/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="추천문법">
+<meta property="og:title" content="소개와 데이터 출처 — 추천문법">
+<meta property="og:description" content="추천문법이 쓰는 GenRank.com API 경로, 기준어를 세는 방법, 하지 않는 것, 개인정보 처리. 2026-12-27 주 데이터.">
+<meta property="og:url" content="https://jake4176.github.io/pickgrammar/about/">
+<meta property="og:image" content="https://jake4176.github.io/pickgrammar/og/about.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="masthead"><div class="wrap"><a class="brand" href="../">추천문법</a><p class="tagline">AI 답변에 자주 나온 추천 기준어 사전</p><nav class="nav" aria-label="주요 메뉴"><a href="../">사전</a><a href="../check/">문구 점검</a><a href="../about/" aria-current="page">소개</a></nav></div></header><main>
+
+<div class="wrap">
+<div class="crumb"><a href="../">사전</a> <span>›</span> 소개</div>
+<div class="page-head">
+<p class="kicker">소개</p>
+<h1>추천문법은 이렇게 만듭니다</h1>
+<p class="lede">AI가 상품을 추천할 때 실제로 반복해 쓰는 말은 정해져 있습니다. 그 말을 모아 사전으로 만들고, 셀러가 쓴 상품 문구에 그 말이 들어 있는지 점검해 주는 무료 도구입니다.</p>
+</div>
+<div class="about">
+<section>
+<h2>무엇을 보여 주나</h2>
+<p>‘AI는 조명을 이렇게 추천한다’는 질문에서 출발했습니다. 순위 사이트는 누가 1위인지만 알려 주지만, AI 답변에는 <b>색온도·플리커·눈부심·밝기 조절</b>처럼 추천의 이유가 된 말이 반복해서 나옵니다. 추천문법은 그 말을 카테고리별 기준어로 정리하고, 그 말이 나온 답변 수와 실제 문장을 보여 줍니다.</p>
+<p>이번 주 범위: 4개 카테고리 · 질문 35개 · AI 답변 210개(원문 312,817자) · 기준어 81개.</p>
+<ul><li><a href="../c/products-home-lighting/">조명</a> — 질문 8개, 답변 48개, 기준어 20개</li><li><a href="../c/products-home-bedding/">침구·타월</a> — 질문 11개, 답변 66개, 기준어 20개</li><li><a href="../c/products-home-air/">공기청정기·냉난방</a> — 질문 8개, 답변 48개, 기준어 20개</li><li><a href="../c/products-beauty-suncare/">선케어·자외선 차단</a> — 질문 8개, 답변 48개, 기준어 21개</li></ul>
+</section>
+<section>
+<h2>데이터는 어디서 오나</h2>
+<p>모든 데이터는 <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a> 공개 API v2에서 가져옵니다. 측정 주는 GenRank의 주(일요일 00:00 KST 시작)를 따르며, 화면마다 측정 주와 ‘출처: GenRank.com’, 원본 페이지 링크를 적었습니다.</p>
+<p>측정 AI 6곳: GPT-6 Luna(OpenAI) · Naver AI Briefing(Naver) · Claude Haiku 5.5(Anthropic) · Gemini 3.5 Flash-Lite(Google) · Google AI Overviews(Google) · Naver AI Tab(Naver). 이 서비스는 이 6곳의 답변을 하나로 합친 말뭉치만 다루고, AI 서비스별 비교는 하지 않습니다.</p>
+<p>쓰는 API 경로:</p>
+<ul>
+<li><code>GET /questions/results</code> — 활성 질문의 AI 답변 원문·이름·인용 (기준어와 문장의 유일한 출처)</li>
+<li><code>GET /questions/{slug}/results?week=</code> — 지난주 답변(주간 변화 비교)</li>
+<li><code>GET /categories/{key}/questions</code> — 카테고리별 활성 질문 목록</li>
+<li><code>GET /categories/{key}/citations</code> — 그 주 AI 답변이 인용한 출처 유형과 도메인</li>
+<li><code>GET /categories</code>, <code>GET /runs</code>, <code>GET /models</code> — 카테고리 이름·분류, 최신 완료 주, 측정 AI 패널</li>
+</ul>
+</section>
+<section>
+<h2>기준어는 어떻게 세나</h2>
+<p>카테고리마다 추천 기준어와 표기 변형을 정해 둡니다. 예를 들어 ‘밝기 조절’은 <code>밝기 조절</code>, <code>밝기조절</code>, <code>조광</code>, <code>디밍</code>을 함께 찾습니다. 각 말이 <b>몇 개 답변에서</b> 나왔는지(답변 수)와 <b>모두 몇 번</b> 나왔는지(횟수)를 원문에서 셉니다. 가성비·추천·제품·디자인·가격 같은 일반어는 기준어에서 뺐습니다.</p>
+<p>주간 변화는 지난주와 이번 주 모두 측정된 질문의 답변만 같은 조건으로 비교합니다. 이번 주에 새로 측정된 질문은 비교에서 빠집니다. 모든 답변은 사람이 아니라 위 API가 저장한 원문 그대로입니다.</p>
+</section>
+<section>
+<h2>하지 않는 것</h2>
+<ul>
+<li>브랜드 순위·점수·등락 같은 지표를 보여 주지 않습니다. 브랜드 페이지에는 그 이름이 나온 AI 문장만 있습니다.</li>
+<li>AI 서비스별 추천 일치·불일치·편견 비교를 하지 않습니다. 6곳 답변을 합산한 말뭉치만 씁니다.</li>
+<li>‘AI가 추천하는 OO’처럼 품질을 단정하지 않습니다. ‘AI 답변에 자주 나온 표현’이라고만 씁니다.</li>
+<li>API를 브라우저에서 부르지 않습니다. 데이터는 주 1회 빌드에서만 갱신하고, API 키는 저장소 비밀값에만 있습니다.</li>
+</ul>
+</section>
+<section>
+<h2>문구 점검은 내 브라우저 안에서</h2>
+<p>붙여넣은 상품 문구는 어떤 서버로도 보내지 않습니다. 브라우저에 내려받은 기준어 사전과 글자 그대로 비교합니다. 점검 기록은 내 브라우저의 localStorage에만 남고, 점검 페이지에서 지울 수 있습니다.</p>
+</section>
+<section>
+<h2>갱신</h2>
+<p>매주 월요일 아침에 새 주 답변으로 사전을 다시 세고 이 사이트를 갱신합니다. 측정 주 2026-12-27, 지난주 2026-12-20, 데이터 갱신 2026-12-29, 방법론 v. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
+</section>
+<section>
+<h2>출처와 라이선스</h2>
+<p>데이터 출처: <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a>. 이 사이트는 GenRank.com 개발 트랙 공모전(<a href="https://www.genrank.com/ko-kr/contest" target="_blank" rel="noopener">안내 페이지</a>) 출품작이며, GenRank와 별도로 운영되는 무료 도구입니다. 화면의 모든 데이터 옆에 측정 주와 원본 페이지 링크를 붙였습니다.</p>
+<p>이 서비스를 쓰면 알 수 있는 것: AI 답변에 자주 나온 말의 실제 빈도, 그 말이 쓰인 실제 문장, 카테고리별 출처 도메인, 주간 변화. 모두 GenRank가 저장한 답변 원문·인용 기록이 있어야만 나오는 사실입니다.</p>
+</section>
+</div>
+</div>
+
+</main>
+<footer><div class="wrap"><p class="src-line">출처: GenRank.com — AI 답변 원문과 인용 데이터</p><p>측정 주 2026-12-27(일요일 시작 주) · 지난주 2026-12-20 · 데이터 갱신 2026-12-29 · 방법론 v · AI 6곳 답변 합산 말뭉치</p><p>이 서비스는 브랜드 순위·점수를 다루지 않습니다. AI 답변에 자주 나온 표현과 그 말이 쓰인 문장만 보여 줍니다.</p><nav aria-label="바닥글 메뉴"><a href="../">기준어 사전</a><a href="../check/">문구 점검</a><a href="../about/">소개와 데이터 출처</a><a href="https://www.genrank.com/ko-kr/c/products-home-lighting" target="_blank" rel="noopener">GenRank.com</a><a href="https://www.genrank.com/ko-kr/contest" target="_blank" rel="noopener">GenRank 개발 트랙 공모전</a></nav></div></footer>
+</body>
+</html>

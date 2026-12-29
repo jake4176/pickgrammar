@@ -1,0 +1,2398 @@
+{
+ "meta": {
+  "source": "GenRank.com",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-air",
+  "week_start": "2026-12-27",
+  "prev_week_start": "2026-12-20",
+  "methodology_version": "7.3",
+  "fetched_at": "2026-12-29T10:08:55+09:00"
+ },
+ "category": {
+  "key": "products-home-air",
+  "name_ko": "공기청정기 및 냉난방 가전",
+  "label": "공기청정기·냉난방",
+  "level": 3,
+  "parent_key": null,
+  "ancestors": [
+   {
+    "key": "products",
+    "name": "제품"
+   },
+   {
+    "key": "products-home",
+    "name": "홈 및 리빙"
+   }
+  ]
+ },
+ "question_count": 8,
+ "answer_count": 48,
+ "answer_chars": 72184,
+ "prev_answer_count": 48,
+ "prev_question_count": 8,
+ "terms": [
+  {
+   "term": "소음",
+   "slug": "소음",
+   "def": "기기가 돌 때 나는 소리 크기. 침실·사무실 사용의 기준",
+   "forms": [
+    "소음",
+    "저소음",
+    "조용"
+   ],
+   "template": "저소음 설계라 밤에 틀어 두어도 수면에 방해되지 않습니다.",
+   "answers": 33,
+   "mentions": 131,
+   "questions": 8,
+   "prev_answers": 32,
+   "prev_mentions": 147,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "제품을 자주 이동해야 한다면 바퀴 유무를 확인하는 것이 편리하며, 저소음 환경을 원한다면 취침 모드 소음 수준을 확인해야 합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "장시간 켜두는 가전 특성상 인버터(1등급) 모델을 선택해야 전기요금과 소음 스트레스를 줄일 수 있습니다(클리앙 사용자 후기).",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 4
+    },
+    {
+     "text": "25~35만 원대로 여름 한철 사용에 충분하다는 의견이 있지만, 정속형이 많아 소음과 전기세에서는 불리하다는 평가가 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "면적",
+   "slug": "면적",
+   "def": "기기가 커버할 수 있는 평수·면적",
+   "forms": [
+    "면적",
+    "평수",
+    "평형"
+   ],
+   "template": "30평형 거실까지 커버하는 청정 면적이라 넓은 집도 부담 없습니다.",
+   "answers": 31,
+   "mentions": 147,
+   "questions": 6,
+   "prev_answers": 29,
+   "prev_mentions": 157,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "청정 면적은 제품에 표기된 실험실 최대 풍량 기준이므로, 실제 사용 시에는 실면적의 1.3배를 고려하여 선택하는 것이 좋습니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "참고 사항: 114㎡(약 34평형) 등 대형 평수 모델이 주력이며, 초기 구매 비용이나 필터 유지비 예산이 높게 형성되어 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "반면 쿠쿠 브릭2는 사용면적이 더 작지만, 알레르기 유발 물질 필터가 명시돼 있어 면적과 필터 기능을 함께 보는 편이 좋아요.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "필터",
+   "slug": "필터",
+   "def": "공기청정기·제습기 안에서 먼지와 냄새를 거르는 부품",
+   "forms": [
+    "필터"
+   ],
+   "template": "헤파 필터가 미세먼지와 냄새까지 걸러 주어 실내 공기가 깨끗해집니다.",
+   "answers": 27,
+   "mentions": 180,
+   "questions": 6,
+   "prev_answers": 23,
+   "prev_mentions": 160,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "H13 등급 헤파필터와 탈취필터를 갖췄지만, 일반 거실용으로 고르기보다는 넓은 작업 공간에 맞는 제품을 찾을 때 살펴볼 만합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "H13 등급의 고성능 필터를 탑재했으며, 벽면 밀착이 가능한 전면 흡입 구조라 원룸이나 침실 공간을 많이 차지하지 않습니다.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 2
+    },
+    {
+     "text": "참고 사항: 114㎡(약 34평형) 등 대형 평수 모델이 주력이며, 초기 구매 비용이나 필터 유지비 예산이 높게 형성되어 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "원룸",
+   "slug": "원룸",
+   "def": "작은 공간(원룸·소형 평수)에 맞는 크기·용량 기준",
+   "forms": [
+    "원룸",
+    "자취방",
+    "소형"
+   ],
+   "template": "원룸에도 놓을 수 있는 작은 크기라 공간을 많이 차지하지 않습니다.",
+   "answers": 27,
+   "mentions": 89,
+   "questions": 6,
+   "prev_answers": 22,
+   "prev_mentions": 65,
+   "delta": 5,
+   "quotes": [
+    {
+     "text": "H13 등급의 고성능 필터를 탑재했으며, 벽면 밀착이 가능한 전면 흡입 구조라 원룸이나 침실 공간을 많이 차지하지 않습니다.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 2
+    },
+    {
+     "text": "원룸과 같이 작은 공간에서는 제습량(L급)과 물통 크기를 고려하여 선택하는 것이 좋습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 6
+    },
+    {
+     "text": "원룸, 자취방, 아이 방 등 서브 공간에 놓기 좋습니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "앱 연동",
+   "slug": "앱-연동",
+   "def": "스마트폰 앱으로 켜고 끄거나 상태를 확인하는 기능",
+   "forms": [
+    "연동",
+    "ThinQ",
+    "SmartThings",
+    "스마트폰으로"
+   ],
+   "template": "앱 연동으로 집에 오기 전에 미리 켜 두고 공기 상태를 확인할 수 있습니다.",
+   "answers": 23,
+   "mentions": 43,
+   "questions": 8,
+   "prev_answers": 23,
+   "prev_mentions": 38,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "작동이 끝난 후 내부를 바짝 말려주는 자동 건조 기능이나 스마트폰 연동(ThinQ) 등 편의 기능이 가장 잘 되어 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 2
+    },
+    {
+     "text": "스마트폰 앱 연동 기능을 사용하면 외출 중에도 공기 상태를 확인하고 원격으로 기기를 제어할 수 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "삼성전자 블루스카이 3100 AP70F03102RTD: 청정면적 33.1㎡(약 10평)에 CA 인증과 가스센서, 앱 연동을 갖춰 대기업 AS까지 감안하면 입문용으로 균형이 좋습니다.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "모드",
+   "slug": "모드",
+   "def": "용도별 운전 방식(취침·터보·제습·자동 등)",
+   "forms": [
+    "모드"
+   ],
+   "template": "취침 모드에서는 불을 끄고 소음을 낮춰 조용하게 돌아갑니다.",
+   "answers": 21,
+   "mentions": 52,
+   "questions": 7,
+   "prev_answers": 18,
+   "prev_mentions": 49,
+   "delta": 3,
+   "quotes": [
+    {
+     "text": "제품을 자주 이동해야 한다면 바퀴 유무를 확인하는 것이 편리하며, 저소음 환경을 원한다면 취침 모드 소음 수준을 확인해야 합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "장점: 공간에 맞춰 디자인이나 개수를 조절할 수 있고, 펫 모드 작동 시 반려동물의 활동량이나 일상 패턴에 맞춰 똑똑하게 공기를 정화해 줍니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "다만 가격이 높고, 강모드에서는 소음이 다소 있다는 평가도 있습니다(높은 가격, 강모드 소음 다소 있음).",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "필터 교체",
+   "slug": "필터-교체",
+   "def": "필터를 새것으로 바꾸는 주기와 비용",
+   "forms": [
+    "필터 교체",
+    "교체 비용",
+    "교체 주기",
+    "교체 시기",
+    "유지비",
+    "교체"
+   ],
+   "template": "필터 교체 주기가 길고 교체 비용도 낮아 유지비 부담이 적습니다.",
+   "answers": 20,
+   "mentions": 45,
+   "questions": 6,
+   "prev_answers": 16,
+   "prev_mentions": 36,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "참고 사항: 114㎡(약 34평형) 등 대형 평수 모델이 주력이며, 초기 구매 비용이나 필터 유지비 예산이 높게 형성되어 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "필터 유지비: 본체가 싸도 교체 필터 값이 비싸면 총비용이 커지므로 정품 필터 가격과 교체 주기를 함께 확인하세요.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 4
+    },
+    {
+     "text": "필터 및 유지비: 필터 종류(먼지망, 교체용, 탈취 필터 등)와 교체 주기를 확인하고, 필터 비용이 월 렌탈료에 포함되어 있는지 점검해야 합니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "반려동물",
+   "slug": "반려동물",
+   "def": "강아지·고양이 털과 냄새를 잡는 성능 기준",
+   "forms": [
+    "반려동물",
+    "반려견",
+    "반려묘",
+    "펫",
+    "강아지",
+    "고양이"
+   ],
+   "template": "반려동물 털과 냄새까지 잡아 주는 전용 필터라 펫 가정에 맞습니다.",
+   "answers": 18,
+   "mentions": 154,
+   "questions": 6,
+   "prev_answers": 14,
+   "prev_mentions": 139,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "렌탈 시에는 여러 판매처의 조건을 비교해보고, 본인의 환경(반려동물 유무, 인테리어 선호도 등)에 맞춰 결정하는 것이 좋습니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?",
+     "answer": 6
+    },
+    {
+     "text": "주요 특징: 펫 전용 케어 필터로 털과 반려동물 특유의 냄새를 걸러주며, 무풍 청정 모드를 지원해 소음과 바람에 민감한 강아지에게 적합합니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 4
+    },
+    {
+     "text": "반려동물이나 털 날림: 털이 많이 날리는 집이라면 펫 모드가 있는 모델이 적합합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "에너지 효율",
+   "slug": "에너지-효율",
+   "def": "전기를 적게 쓰고 성능을 내는 정도(1등급~5등급)",
+   "forms": [
+    "에너지 효율",
+    "에너지효율",
+    "에너지 소비효율",
+    "1등급"
+   ],
+   "template": "에너지 효율 1등급이라 24시간 틀어 두어도 전기요금 부담이 적습니다.",
+   "answers": 17,
+   "mentions": 75,
+   "questions": 5,
+   "prev_answers": 15,
+   "prev_mentions": 52,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "캐리어는 에너지효율 1등급 제품을 비교적 낮은 가격에 찾을 수 있고, LG 휘센은 스마트폰 제어와 저소음 기능을 갖춘 제품이 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 5
+    },
+    {
+     "text": "전기요금 폭탄을 피하려면 반드시 ‘인버터’ 방식 및 ‘에너지 소비효율 1등급’ 제품인지 확인하는 것이 좋습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "주요 특징: 에너지 소비효율 1등급과 H13 등급 헤파 필터, 펫 모드를 지원하며, 교체용 펫 전용 전처리 필터가 저렴해 털이 많이 날리는 시기에 부담 없이 갈아 끼울 수 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "자동",
+   "slug": "자동",
+   "def": "센서가 공기 상태를 감지해 스스로 모드를 바꾸는 기능",
+   "forms": [
+    "자동",
+    "자동모드",
+    "자동 모드",
+    "자동건조",
+    "자동 건조"
+   ],
+   "template": "공기 상태를 감지해 자동으로 세기와 모드를 바꿔 줍니다.",
+   "answers": 16,
+   "mentions": 37,
+   "questions": 7,
+   "prev_answers": 14,
+   "prev_mentions": 29,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "작동이 끝난 후 내부를 바짝 말려주는 자동 건조 기능이나 스마트폰 연동(ThinQ) 등 편의 기능이 가장 잘 되어 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 2
+    },
+    {
+     "text": "다만 제품군이 다양하니 가격만 보지 말고 자동배수, 분리난방, 커버 세탁 가능 여부, 보증·A/S 조건을 모델별로 확인하는 편이 좋아요.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘",
+     "answer": 3
+    },
+    {
+     "text": "BLDC 모터에 풍속 16단, 좌우·상하 자동회전, 리모컨, 탁상형 겸용 기능까지 있어 에어컨 바람 순환부터 평소 선풍기 대용까지 두루 쓰기 좋습니다.",
+     "question": "home-air-best-fan",
+     "qtext": "서큘레이터 추천해 줘",
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "term": "공기 순환",
+   "slug": "공기-순환",
+   "def": "정화한 공기를 방 안 구석까지 돌게 하는 기능",
+   "forms": [
+    "공기 순환",
+    "공기순환",
+    "순환",
+    "서큘레이터"
+   ],
+   "template": "공기 순환 기능으로 거실 구석까지 깨끗한 바람이 닿습니다.",
+   "answers": 15,
+   "mentions": 77,
+   "questions": 5,
+   "prev_answers": 16,
+   "prev_mentions": 76,
+   "delta": -1,
+   "quotes": [
+    {
+     "text": "공기 순환 목적에 따라 BLDC 모터 탑재 여부, 바람 도달 거리, 회전 기능(3D 입체회전 등)을 확인하는 것이 중요합니다.",
+     "question": "home-air-best-fan",
+     "qtext": "서큘레이터 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "온수매트의 좋은 브랜드를 선택할 때는 사용 목적(1인/2인, 거실/침실), 선호하는 난방 방식(자연순환/모터순환), 그리고 관리 편의성 등을 고려하는 것이 중요합니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "공기 순환과 회전 기능이 있어 거실 공기를 돌리고 싶을 때 살펴볼 만합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "냄새",
+   "slug": "냄새",
+   "def": "요리·반려동물·담배 냄새를 없애는 탈취 성능 기준",
+   "forms": [
+    "냄새"
+   ],
+   "template": "요리 냄새와 반려동물 냄새를 빠르게 잡아 줍니다.",
+   "answers": 12,
+   "mentions": 49,
+   "questions": 5,
+   "prev_answers": 14,
+   "prev_mentions": 51,
+   "delta": -2,
+   "quotes": [
+    {
+     "text": "강아지 털이나 냄새 제거에 효과적인 펫 공기청정기를 선택할 때는 펫 전용 필터 구조, 흡입력, 그리고 소음 수준 등을 고려하는 것이 중요합니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "카본 소재라 초기 냄새가 잠시 날 수 있어 첫 사용 시 환기를 권하는 의견도 있습니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "센서 성능: 거실은 주방 요리 냄새나 외부 유입 먼지가 잦은 곳이므로, 미세한 입자를 정밀하게 잡아내는 PM1.0 센서(레이저 미세먼지 센서)나 가스·냄새 센서가 탑재된 모델이 유리합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "살균",
+   "slug": "살균",
+   "def": "세균·바이러스를 없애는 기능(UV 등)",
+   "forms": [
+    "살균",
+    "UV"
+   ],
+   "template": "UV 살균으로 필터에 남은 세균까지 없애 줍니다.",
+   "answers": 11,
+   "mentions": 47,
+   "questions": 6,
+   "prev_answers": 13,
+   "prev_mentions": 59,
+   "delta": -2,
+   "quotes": [
+    {
+     "text": "최근 출시되는 상위 모델들은 인버터 모터와 UV 팬 살균, 자동 건조 등 최신 기능도 빠짐없이 탑재하고 있어 가성비와 성능의 균형이 아주 좋습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 2
+    },
+    {
+     "text": "소비전력 0.72kW로 가장 낮고 UV 살균 기능을 갖췄다는 비교가 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "장점: 공기를 내보내는 팬을 UVnano 기술로 살균해 주어 위생적이며, 스마트폰 앱(LG ThinQ)을 통해 집안 공기 상태와 필터 교체 주기를 꼼꼼하게 모니터링할 수 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "인버터",
+   "slug": "인버터",
+   "def": "전동기 속도를 바꿔 전기 사용과 소음을 줄이는 방식",
+   "forms": [
+    "인버터"
+   ],
+   "template": "인버터 모터라 전기 사용이 적고 운전 소음도 작습니다.",
+   "answers": 11,
+   "mentions": 47,
+   "questions": 2,
+   "prev_answers": 9,
+   "prev_mentions": 47,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "장시간 켜두는 가전 특성상 인버터(1등급) 모델을 선택해야 전기요금과 소음 스트레스를 줄일 수 있습니다(클리앙 사용자 후기).",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 4
+    },
+    {
+     "text": "전기요금 폭탄을 피하려면 반드시 ‘인버터’ 방식 및 ‘에너지 소비효율 1등급’ 제품인지 확인하는 것이 좋습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "최근 출시되는 상위 모델들은 인버터 모터와 UV 팬 살균, 자동 건조 등 최신 기능도 빠짐없이 탑재하고 있어 가성비와 성능의 균형이 아주 좋습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "탈취",
+   "slug": "탈취",
+   "def": "냄새를 없애는 기능",
+   "forms": [
+    "탈취",
+    "냄새 제거"
+   ],
+   "template": "탈취 필터가 화장실 냄새까지 잡아 주어 방마다 두기 좋습니다.",
+   "answers": 11,
+   "mentions": 36,
+   "questions": 4,
+   "prev_answers": 10,
+   "prev_mentions": 34,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "H13 등급 헤파필터와 탈취필터를 갖췄지만, 일반 거실용으로 고르기보다는 넓은 작업 공간에 맞는 제품을 찾을 때 살펴볼 만합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "강아지 털이나 냄새 제거에 효과적인 펫 공기청정기를 선택할 때는 펫 전용 필터 구조, 흡입력, 그리고 소음 수준 등을 고려하는 것이 중요합니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "필터 및 유지비: 필터 종류(먼지망, 교체용, 탈취 필터 등)와 교체 주기를 확인하고, 필터 비용이 월 렌탈료에 포함되어 있는지 점검해야 합니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?",
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "term": "소비전력",
+   "slug": "소비전력",
+   "def": "기기가 쓰는 전기 사용량(W). 전기요금과 이어집니다",
+   "forms": [
+    "소비전력",
+    "전기요금",
+    "전기세",
+    "전기료",
+    "전력 소비"
+   ],
+   "template": "소비전력이 낮아 하루 종일 틀어 두어도 전기요금 부담이 적습니다.",
+   "answers": 11,
+   "mentions": 23,
+   "questions": 5,
+   "prev_answers": 10,
+   "prev_mentions": 20,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "장시간 켜두는 가전 특성상 인버터(1등급) 모델을 선택해야 전기요금과 소음 스트레스를 줄일 수 있습니다(클리앙 사용자 후기).",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?",
+     "answer": 4
+    },
+    {
+     "text": "25~35만 원대로 여름 한철 사용에 충분하다는 의견이 있지만, 정속형이 많아 소음과 전기세에서는 불리하다는 평가가 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+     "answer": 1
+    },
+    {
+     "text": "BLDC 모터: 가격은 조금 더 나가지만 소음이 적고(특히 저단에서 조용함), 전기요금이 절약되며 미세 풍속 조절이 가능함.",
+     "question": "home-air-best-fan",
+     "qtext": "서큘레이터 추천해 줘",
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "term": "렌탈",
+   "slug": "렌탈",
+   "def": "기기를 빌려 관리 서비스를 받는 방식",
+   "forms": [
+    "렌탈"
+   ],
+   "template": "렌탈로 쓰면 필터 교체와 방문 관리까지 포함되어 손이 덜 갑니다.",
+   "answers": 10,
+   "mentions": 61,
+   "questions": 3,
+   "prev_answers": 10,
+   "prev_mentions": 66,
+   "delta": 0,
+   "quotes": [
+    {
+     "text": "렌탈 시에는 여러 판매처의 조건을 비교해보고, 본인의 환경(반려동물 유무, 인테리어 선호도 등)에 맞춰 결정하는 것이 좋습니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?",
+     "answer": 6
+    },
+    {
+     "text": "관리 방식: 대형 모델은 필터 크기도 크고 가격도 나가므로, 필터 교체 주기와 비용, 혹은 방문 관리(렌탈) 서비스 여부도 함께 비교해 보고 결정하시는 것이 좋습니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 2
+    },
+    {
+     "text": "초기 구매비 없이 월 렌탈로 시작할 수 있다는 장점도 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "term": "필터 등급",
+   "slug": "필터-등급",
+   "def": "필터가 먼지를 걸러내는 등급(헤파 등)",
+   "forms": [
+    "필터 등급",
+    "헤파",
+    "HEPA",
+    "H13",
+    "H14"
+   ],
+   "template": "헤파(H13) 필터를 써서 미세먼지를 촘촘하게 걸러냅니다.",
+   "answers": 10,
+   "mentions": 39,
+   "questions": 4,
+   "prev_answers": 8,
+   "prev_mentions": 29,
+   "delta": 2,
+   "quotes": [
+    {
+     "text": "H13 등급 헤파필터와 탈취필터를 갖췄지만, 일반 거실용으로 고르기보다는 넓은 작업 공간에 맞는 제품을 찾을 때 살펴볼 만합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 5
+    },
+    {
+     "text": "H13 등급의 고성능 필터를 탑재했으며, 벽면 밀착이 가능한 전면 흡입 구조라 원룸이나 침실 공간을 많이 차지하지 않습니다.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 2
+    },
+    {
+     "text": "주요 특징: 에너지 소비효율 1등급과 H13 등급 헤파 필터, 펫 모드를 지원하며, 교체용 펫 전용 전처리 필터가 저렴해 털이 많이 날리는 시기에 부담 없이 갈아 끼울 수 있습니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "term": "미세먼지",
+   "slug": "미세먼지",
+   "def": "지름이 아주 작은 먼지. 공기청정기 성능의 기본 기준",
+   "forms": [
+    "미세먼지",
+    "초미세먼지",
+    "PM2.5",
+    "PM 2.5"
+   ],
+   "template": "미세먼지와 초미세먼지를 동시에 걸러 주어 환기하기 어려운 날에도 안심입니다.",
+   "answers": 10,
+   "mentions": 20,
+   "questions": 4,
+   "prev_answers": 9,
+   "prev_mentions": 12,
+   "delta": 1,
+   "quotes": [
+    {
+     "text": "공기청정기만으로는 모든 오염이 해결되지 않으므로, 미세먼지 제거와 더불어 이산화탄소 및 유해가스 관리를 위해 물리적 환기를 병행하는 것이 중요합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "특징: 가격이 매우 저렴하면서도 미세먼지 수치를 디지털 디스플레이로 정확히 보여줍니다.",
+     "question": "air-purifiers-offer-value-money-ko",
+     "qtext": "가성비 좋은 공기청정기는?",
+     "answer": 2
+    },
+    {
+     "text": "H13 등급은 미세먼지를 걸러내는 필터의 등급이에요.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?",
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "term": "취침",
+   "slug": "취침",
+   "def": "잠잘 때 쓰는 저소음·저광량 모드",
+   "forms": [
+    "취침"
+   ],
+   "template": "취침 모드에서는 표시등이 꺼지고 소음이 줄어 잠드는 데 방해가 없습니다.",
+   "answers": 10,
+   "mentions": 13,
+   "questions": 6,
+   "prev_answers": 6,
+   "prev_mentions": 6,
+   "delta": 4,
+   "quotes": [
+    {
+     "text": "제품을 자주 이동해야 한다면 바퀴 유무를 확인하는 것이 편리하며, 저소음 환경을 원한다면 취침 모드 소음 수준을 확인해야 합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "반려동물이 소음에 민감할 수 있으므로, 저소음 모드나 취침 모드 기능이 있는지 확인하는 것이 바람직합니다.",
+     "question": "home-air-best-pet",
+     "qtext": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+     "answer": 6
+    },
+    {
+     "text": "삼성은 직접 바람을 덜 맞고 싶을 때, 캐리어는 취침 모드를 자주 쓸 때, 위닉스는 휴대폰으로 제어하고 싶을 때 살펴볼 만해요.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+     "answer": 5
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "slug": "home-air-best-humidity",
+   "text": "제습기 어디 브랜드가 좋아?",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9749,
+   "terms": [
+    {
+     "term": "에너지 효율",
+     "slug": "에너지-효율",
+     "answers": 6,
+     "mentions": 30
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 6,
+     "mentions": 29
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 6,
+     "mentions": 25
+    },
+    {
+     "term": "인버터",
+     "slug": "인버터",
+     "answers": 5,
+     "mentions": 19
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 5,
+     "mentions": 11
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 3,
+     "mentions": 10
+    },
+    {
+     "term": "소비전력",
+     "slug": "소비전력",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 2,
+     "mentions": 5
+    }
+   ],
+   "highlights": [
+    {
+     "text": "장시간 켜두는 가전 특성상 인버터(1등급) 모델을 선택해야 전기요금과 소음 스트레스를 줄일 수 있습니다(클리앙 사용자 후기).",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "최근 출시되는 상위 모델들은 인버터 모터와 UV 팬 살균, 자동 건조 등 최신 기능도 빠짐없이 탑재하고 있어 가성비와 성능의 균형이 아주 좋습니다.",
+     "term": "자동",
+     "slug": "자동"
+    },
+    {
+     "text": "앱 연동·스마트 기능: 삼성 — 2026년형은 SmartThings와 저소음 모드 등을 지원해요.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "캐리어는 에너지효율 1등급 제품을 비교적 낮은 가격에 찾을 수 있고, LG 휘센은 스마트폰 제어와 저소음 기능을 갖춘 제품이 있습니다.",
+     "term": "소음",
+     "slug": "소음"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "lg-thinq-2",
+     "name": "LG ThinQ"
+    },
+    {
+     "slug": "lg-휘센",
+     "name": "LG 휘센"
+    },
+    {
+     "slug": "lg전자",
+     "name": "LG전자"
+    },
+    {
+     "slug": "smartthings-2",
+     "name": "SmartThings"
+    },
+    {
+     "slug": "신일",
+     "name": "신일"
+    },
+    {
+     "slug": "위닉스",
+     "name": "위닉스"
+    },
+    {
+     "slug": "위닉스-뽀송-제습기-제품군",
+     "name": "위닉스 뽀송 제습기 제품군"
+    },
+    {
+     "slug": "캐리어",
+     "name": "캐리어"
+    },
+    {
+     "slug": "쿠쿠",
+     "name": "쿠쿠"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "air-purifiers-offer-value-money-ko",
+   "text": "가성비 좋은 공기청정기는?",
+   "intent": null,
+   "weeks_measured": 13,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8079,
+   "terms": [
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 6,
+     "mentions": 37
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 6,
+     "mentions": 33
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 6,
+     "mentions": 24
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 6,
+     "mentions": 14
+    },
+    {
+     "term": "미세먼지",
+     "slug": "미세먼지",
+     "answers": 4,
+     "mentions": 4
+    },
+    {
+     "term": "필터 등급",
+     "slug": "필터-등급",
+     "answers": 3,
+     "mentions": 12
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "탈취",
+     "slug": "탈취",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "냄새",
+     "slug": "냄새",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "H13 등급의 고성능 필터를 탑재했으며, 벽면 밀착이 가능한 전면 흡입 구조라 원룸이나 침실 공간을 많이 차지하지 않습니다.",
+     "term": "필터",
+     "slug": "필터"
+    },
+    {
+     "text": "가격을 더 낮추고 싶다면 저소음 미니 규격의 저가 제품도 있지만, 필터 교체 비용과 실제 성능(CADR, 필터 등급)을 확인하는 것이 좋습니다.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "11만 8천 원에 H13 등급 헤파필터를 갖췄고, 사용면적은 48㎡로 안내돼 있습니다.",
+     "term": "면적",
+     "slug": "면적"
+    },
+    {
+     "text": "원하시는 사용 공간 평수나 예산대, 반려동물·냄새 탈취 같은 우선순위를 알려주시면 조건에 더 딱 맞는 모델과 유지비 차이를 좁혀드릴게요.",
+     "term": "면적",
+     "slug": "면적"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "lg-퓨리케어-360-hit",
+     "name": "LG 퓨리케어 360° Hit"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-air-best-fan",
+   "text": "서큘레이터 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9493,
+   "terms": [
+    {
+     "term": "공기 순환",
+     "slug": "공기-순환",
+     "answers": 6,
+     "mentions": 55
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 5,
+     "mentions": 34
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 5,
+     "mentions": 10
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "소비전력",
+     "slug": "소비전력",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "BLDC 모터에 풍속 16단, 좌우·상하 자동회전, 리모컨, 탁상형 겸용 기능까지 있어 에어컨 바람 순환부터 평소 선풍기 대용까지 두루 쓰기 좋습니다.",
+     "term": "자동",
+     "slug": "자동"
+    },
+    {
+     "text": "특히 최신형 BLDC 모터가 탑재된 제품은 미세한 풍속 조절이 가능하고, 소음이 적으며, 상하좌우 3D 입체 회전을 지원해 거실 사각지대 없이 공기를 순환시켜 줍니다.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "상하좌우 자동 입체 회전, 오토 리턴, 블루투스 앱 연동까지 지원해 거실·방 어디에 두어도 활용도가 높습니다.",
+     "term": "앱 연동",
+     "slug": "앱-연동"
+    },
+    {
+     "text": "듀플렉스 DPK-55CF는 AC 모터 제품으로, 겨울에는 난방기 주변의 공기를 순환시키는 데 활용할 수 있습니다.",
+     "term": "공기 순환",
+     "slug": "공기-순환"
+    }
+   ],
+   "entities": [],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-air-best-pet",
+   "text": "강아지 털이나 냄새 잘 잡아주는 펫 공기청정기 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9929,
+   "terms": [
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 6,
+     "mentions": 132
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 6,
+     "mentions": 80
+    },
+    {
+     "term": "냄새",
+     "slug": "냄새",
+     "answers": 6,
+     "mentions": 38
+    },
+    {
+     "term": "탈취",
+     "slug": "탈취",
+     "answers": 6,
+     "mentions": 27
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 6,
+     "mentions": 23
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 6,
+     "mentions": 22
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 5,
+     "mentions": 9
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 4,
+     "mentions": 19
+    },
+    {
+     "term": "필터 등급",
+     "slug": "필터-등급",
+     "answers": 4,
+     "mentions": 14
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 4,
+     "mentions": 10
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 3,
+     "mentions": 14
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 3,
+     "mentions": 4
+    },
+    {
+     "term": "에너지 효율",
+     "slug": "에너지-효율",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "렌탈",
+     "slug": "렌탈",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "미세먼지",
+     "slug": "미세먼지",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "공기 순환",
+     "slug": "공기-순환",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 2,
+     "mentions": 2
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "참고 사항: 114㎡(약 34평형) 등 대형 평수 모델이 주력이며, 초기 구매 비용이나 필터 유지비 예산이 높게 형성되어 있습니다.",
+     "term": "면적",
+     "slug": "면적"
+    },
+    {
+     "text": "털과 냄새 제거를 위해서는 펫 특화 필터 외에 활성탄 필터와 같은 탈취 기능의 유무를 확인하는 것이 좋습니다.",
+     "term": "필터",
+     "slug": "필터"
+    },
+    {
+     "text": "펫 모드가 있고 냄새 센서가 있어 공기 상태를 확인할 수 있습니다.",
+     "term": "모드",
+     "slug": "모드"
+    },
+    {
+     "text": "프리필터를 물세척할 수 있는지, 혹은 반려동물 전용 교체 필터를 탈부착하기 쉬운 구조인지 꼭 확인하세요.",
+     "term": "필터",
+     "slug": "필터"
+    }
+   ],
+   "entities": [],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-air-best-portable",
+   "text": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9686,
+   "terms": [
+    {
+     "term": "인버터",
+     "slug": "인버터",
+     "answers": 6,
+     "mentions": 28
+    },
+    {
+     "term": "에너지 효율",
+     "slug": "에너지-효율",
+     "answers": 5,
+     "mentions": 35
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 4,
+     "mentions": 32
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 4,
+     "mentions": 7
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 3,
+     "mentions": 8
+    },
+    {
+     "term": "소비전력",
+     "slug": "소비전력",
+     "answers": 3,
+     "mentions": 8
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 2,
+     "mentions": 7
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 1,
+     "mentions": 8
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 1,
+     "mentions": 2
+    }
+   ],
+   "highlights": [
+    {
+     "text": "전기요금 폭탄을 피하려면 반드시 ‘인버터’ 방식 및 ‘에너지 소비효율 1등급’ 제품인지 확인하는 것이 좋습니다.",
+     "term": "에너지 효율",
+     "slug": "에너지-효율"
+    },
+    {
+     "text": "콤프레서 방식 장시간 사용 시 전기요금과 소음을 줄이려면 정속형이 아닌 인버터(특히 듀얼 인버터) 및 에너지 1등급 모델을 선택하는 것이 좋습니다.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "삼성은 직접 바람을 덜 맞고 싶을 때, 캐리어는 취침 모드를 자주 쓸 때, 위닉스는 휴대폰으로 제어하고 싶을 때 살펴볼 만해요.",
+     "term": "모드",
+     "slug": "모드"
+    },
+    {
+     "text": "가격을 우선한다면: 쿠쿠 — 공식몰에 듀얼인버터 모델이 있어 가격 대비 기능을 비교해 볼 만해요.",
+     "term": "인버터",
+     "slug": "인버터"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "lg-thinq-2",
+     "name": "LG ThinQ"
+    },
+    {
+     "slug": "lg전자",
+     "name": "LG전자"
+    },
+    {
+     "slug": "smartthings-2",
+     "name": "SmartThings"
+    },
+    {
+     "slug": "신일",
+     "name": "신일"
+    },
+    {
+     "slug": "위닉스",
+     "name": "위닉스"
+    },
+    {
+     "slug": "캐리어",
+     "name": "캐리어"
+    },
+    {
+     "slug": "쿠쿠",
+     "name": "쿠쿠"
+    },
+    {
+     "slug": "파세코",
+     "name": "파세코"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-air-transactional-maintenance",
+   "text": "공기청정기 렌탈 어디가 좋아?",
+   "intent": "transactional",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 8351,
+   "terms": [
+    {
+     "term": "렌탈",
+     "slug": "렌탈",
+     "answers": 6,
+     "mentions": 51
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 6,
+     "mentions": 26
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 6,
+     "mentions": 23
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 5,
+     "mentions": 14
+    },
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 1,
+     "mentions": 5
+    },
+    {
+     "term": "필터 등급",
+     "slug": "필터-등급",
+     "answers": 1,
+     "mentions": 5
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 1,
+     "mentions": 3
+    },
+    {
+     "term": "에너지 효율",
+     "slug": "에너지-효율",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "공기 순환",
+     "slug": "공기-순환",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "냄새",
+     "slug": "냄새",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "탈취",
+     "slug": "탈취",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "미세먼지",
+     "slug": "미세먼지",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "필터 및 유지비: 필터 종류(먼지망, 교체용, 탈취 필터 등)와 교체 주기를 확인하고, 필터 비용이 월 렌탈료에 포함되어 있는지 점검해야 합니다.",
+     "term": "필터",
+     "slug": "필터"
+    },
+    {
+     "text": "실제 사용할 공간보다 1.3~1.5배 정도 넓은 평형을 선택해야 팬 소음을 줄이면서 빠르게 공기를 정화할 수 있습니다.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "예를 들어 공식몰의 스퀘어핏은 청정면적 38㎡·50㎡·66㎡ 등이 있고, 현재 일부 모델은 초반 렌탈료 프로모션을 안내하고 있어요.",
+     "term": "면적",
+     "slug": "면적"
+    },
+    {
+     "text": "반려동물 가정: 삼성 AX100DB900UDD(펫모드 포함, 100㎡)가 거실용 우선 후보로 소개됩니다.",
+     "term": "모드",
+     "slug": "모드"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "lg-퓨리케어-360-플러스-as305dwwa",
+     "name": "LG 퓨리케어 360° 플러스 AS305DWWA"
+    },
+    {
+     "slug": "lg전자",
+     "name": "LG전자"
+    },
+    {
+     "slug": "위닉스",
+     "name": "위닉스"
+    },
+    {
+     "slug": "캐리어",
+     "name": "캐리어"
+    },
+    {
+     "slug": "쿠쿠",
+     "name": "쿠쿠"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-air-best-large-space",
+   "text": "거실용 대형 공기청정기 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 9104,
+   "terms": [
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 6,
+     "mentions": 52
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 5,
+     "mentions": 27
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 4,
+     "mentions": 8
+    },
+    {
+     "term": "미세먼지",
+     "slug": "미세먼지",
+     "answers": 3,
+     "mentions": 11
+    },
+    {
+     "term": "공기 순환",
+     "slug": "공기-순환",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "냄새",
+     "slug": "냄새",
+     "answers": 3,
+     "mentions": 7
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "에너지 효율",
+     "slug": "에너지-효율",
+     "answers": 3,
+     "mentions": 5
+    },
+    {
+     "term": "필터 등급",
+     "slug": "필터-등급",
+     "answers": 2,
+     "mentions": 8
+    },
+    {
+     "term": "탈취",
+     "slug": "탈취",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "렌탈",
+     "slug": "렌탈",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 1,
+     "mentions": 10
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "소비전력",
+     "slug": "소비전력",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "H13 등급 헤파필터와 탈취필터를 갖췄지만, 일반 거실용으로 고르기보다는 넓은 작업 공간에 맞는 제품을 찾을 때 살펴볼 만합니다.",
+     "term": "필터",
+     "slug": "필터"
+    },
+    {
+     "text": "제품을 자주 이동해야 한다면 바퀴 유무를 확인하는 것이 편리하며, 저소음 환경을 원한다면 취침 모드 소음 수준을 확인해야 합니다.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "반려동물이나 털 날림: 털이 많이 날리는 집이라면 펫 모드가 있는 모델이 적합합니다.",
+     "term": "모드",
+     "slug": "모드"
+    },
+    {
+     "text": "청정면적 116.3㎡(35평형)에 에너지효율 1등급이고, 공식몰 표시가는 정가 55만9천 원·회원 할인가 49만9천 원입니다.",
+     "term": "면적",
+     "slug": "면적"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "lg-퓨리케어-360-hit",
+     "name": "LG 퓨리케어 360° Hit"
+    },
+    {
+     "slug": "lg-퓨리케어-360-플러스-as305dwwa",
+     "name": "LG 퓨리케어 360° 플러스 AS305DWWA"
+    }
+   ],
+   "prev_measured": true
+  },
+  {
+   "slug": "home-air-best-heating",
+   "text": "온수매트 좋은 브랜드 추천해 줘",
+   "intent": "best",
+   "weeks_measured": 10,
+   "measured": true,
+   "answer_count": 6,
+   "chars": 7793,
+   "terms": [
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 4,
+     "mentions": 11
+    },
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 4,
+     "mentions": 9
+    },
+    {
+     "term": "공기 순환",
+     "slug": "공기-순환",
+     "answers": 3,
+     "mentions": 11
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 3,
+     "mentions": 6
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 3,
+     "mentions": 3
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 2,
+     "mentions": 6
+    },
+    {
+     "term": "소비전력",
+     "slug": "소비전력",
+     "answers": 2,
+     "mentions": 4
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 2,
+     "mentions": 3
+    },
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 1,
+     "mentions": 2
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "냄새",
+     "slug": "냄새",
+     "answers": 1,
+     "mentions": 1
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 1,
+     "mentions": 1
+    }
+   ],
+   "highlights": [
+    {
+     "text": "주요 기능: 저소음 BLDC 모터 적용, 보일러 내부 안심 클린 필터, 살균 모드, 좌우 개별 난방, 다중 안전 시스템.",
+     "term": "소음",
+     "slug": "소음"
+    },
+    {
+     "text": "다만 제품군이 다양하니 가격만 보지 말고 자동배수, 분리난방, 커버 세탁 가능 여부, 보증·A/S 조건을 모델별로 확인하는 편이 좋아요.",
+     "term": "자동",
+     "slug": "자동"
+    },
+    {
+     "text": "카본 소재라 초기 냄새가 잠시 날 수 있어 첫 사용 시 환기를 권하는 의견도 있습니다.",
+     "term": "냄새",
+     "slug": "냄새"
+    },
+    {
+     "text": "온수매트의 좋은 브랜드를 선택할 때는 사용 목적(1인/2인, 거실/침실), 선호하는 난방 방식(자연순환/모터순환), 그리고 관리 편의성 등을 고려하는 것이 중요합니다.",
+     "term": "공기 순환",
+     "slug": "공기-순환"
+    }
+   ],
+   "entities": [
+    {
+     "slug": "경동나비엔",
+     "name": "경동나비엔"
+    },
+    {
+     "slug": "스팀보이",
+     "name": "스팀보이"
+    },
+    {
+     "slug": "일월",
+     "name": "일월"
+    }
+   ],
+   "prev_measured": true
+  }
+ ],
+ "entities": [
+  {
+   "slug": "lg전자",
+   "name": "LG전자",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/lg전자",
+   "quotes": [
+    {
+     "text": "제습기 브랜드 선택은 사용 목적과 환경에 따라 선호도가 다르며, LG전자, 위닉스, 삼성전자 등이 주요하게 언급되고 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "공기청정기 렌탈은 가전 성능과 원격 제어를 중시한다면 LG전자, 꼼꼼한 방문 케어와 필터 관리를 원한다면 코웨이 를 선택하는 것을 가장 추천합니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?"
+    },
+    {
+     "text": "창문형 에어컨은 삼성전자, LG전자, 파세코, 위닉스 가 가장 대표적이고 만족도가 높은 브랜드입니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable",
+    "home-air-transactional-maintenance"
+   ]
+  },
+  {
+   "slug": "위닉스",
+   "name": "위닉스",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/위닉스",
+   "quotes": [
+    {
+     "text": "제습기 브랜드 선택은 사용 목적과 환경에 따라 선호도가 다르며, LG전자, 위닉스, 삼성전자 등이 주요하게 언급되고 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "창이 낮으면 파세코나 캐리어, 창이 넓으면 삼성·위닉스도 고려할 수 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    },
+    {
+     "text": "쿠쿠 / SK매직 / 위닉스 등 (가성비 라인)",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable",
+    "home-air-transactional-maintenance"
+   ]
+  },
+  {
+   "slug": "캐리어",
+   "name": "캐리어",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/캐리어",
+   "quotes": [
+    {
+     "text": "캐리어는 에너지효율 1등급 제품을 비교적 낮은 가격에 찾을 수 있고, LG 휘센은 스마트폰 제어와 저소음 기능을 갖춘 제품이 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "창이 낮으면 파세코나 캐리어, 창이 넓으면 삼성·위닉스도 고려할 수 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    },
+    {
+     "text": "캐리어 공기청정기 단기렌탈 단기임대 무약정 16평 19평 입주청소 관공서 공공기관 3개월",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable",
+    "home-air-transactional-maintenance"
+   ]
+  },
+  {
+   "slug": "경동나비엔",
+   "name": "경동나비엔",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/경동나비엔",
+   "quotes": [
+    {
+     "text": "침대 위에서 쓸 예정이라면 호스가 배기지 않는 초슬림 매트(경동나비엔 등)나 쿠션형 매트(스팀보이 등)가 좋습니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "한 비교에서는 AS와 부품 수급이 안정적인 대기업 브랜드로 경동나비엔을 꼽았지만, 일월은 가격 대비 구성이 좋다는 평가가 많습니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "온수매트는 경동나비엔이 가장 많이 추천되고, 가성비는 일월, 카본 발열을 원하면 스팀보이가 자주 언급됩니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-heating"
+   ]
+  },
+  {
+   "slug": "일월",
+   "name": "일월",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/일월",
+   "quotes": [
+    {
+     "text": "다만 같은 비교 테스트에서 일월은 입구에 따로 실링처리가 없고 뚜껑도 한겹이라 물이 많이 새는 편이라는 지적도 있었습니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "한 비교에서는 AS와 부품 수급이 안정적인 대기업 브랜드로 경동나비엔을 꼽았지만, 일월은 가격 대비 구성이 좋다는 평가가 많습니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "온수매트는 경동나비엔이 가장 많이 추천되고, 가성비는 일월, 카본 발열을 원하면 스팀보이가 자주 언급됩니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-heating"
+   ]
+  },
+  {
+   "slug": "쿠쿠",
+   "name": "쿠쿠",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/쿠쿠",
+   "quotes": [
+    {
+     "text": "장점: LG, 코웨이, 쿠쿠 등 여러 브랜드의 월 렌탈료와 약정 기간을 한눈에 비교할 수 있습니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?"
+    },
+    {
+     "text": "캐리어·쿠쿠·신일 등 중저가: 예산을 줄이고 싶을 때 고려할 만합니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "한국에서 창문형 에어컨은 LG·파세코·쿠쿠부터 비교해 보시면 좋아요.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable",
+    "home-air-transactional-maintenance"
+   ]
+  },
+  {
+   "slug": "lg-휘센",
+   "name": "LG 휘센",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/lg-휘센",
+   "quotes": [
+    {
+     "text": "캐리어는 에너지효율 1등급 제품을 비교적 낮은 가격에 찾을 수 있고, LG 휘센은 스마트폰 제어와 저소음 기능을 갖춘 제품이 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "옷장·신발 건조 기능까지 원하면: LG 휘센 — 집중건조 같은 부가기능을 비교해 보세요.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "한 리뷰는 대규모 리뷰에서도 높은 긍정 평가를 유지한다고 봤습니다(LG 휘센은 492개의 대규모 리뷰에서도 97% 긍정 평가를 유지해 신뢰도 높은 2위로 올라섰습니다).",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity"
+   ]
+  },
+  {
+   "slug": "스팀보이",
+   "name": "스팀보이",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/스팀보이",
+   "quotes": [
+    {
+     "text": "침대 위에서 쓸 예정이라면 호스가 배기지 않는 초슬림 매트(경동나비엔 등)나 쿠션형 매트(스팀보이 등)가 좋습니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "스팀보이 — 세탁·관리 편의성을 중시한다면 후보로 좋아요.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    },
+    {
+     "text": "온수매트는 경동나비엔이 가장 많이 추천되고, 가성비는 일월, 카본 발열을 원하면 스팀보이가 자주 언급됩니다.",
+     "question": "home-air-best-heating",
+     "qtext": "온수매트 좋은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-heating"
+   ]
+  },
+  {
+   "slug": "파세코",
+   "name": "파세코",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/파세코",
+   "quotes": [
+    {
+     "text": "파세코는 창문형 에어컨을 오랫동안 출시해 온 브랜드로, 듀얼 인버터 모델은 일반 에어컨과 유사한 성능을 보이며 에너지 소비효율 1등급 제품이 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    },
+    {
+     "text": "창이 낮으면 파세코나 캐리어, 창이 넓으면 삼성·위닉스도 고려할 수 있습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    },
+    {
+     "text": "한국에서 창문형 에어컨은 LG·파세코·쿠쿠부터 비교해 보시면 좋아요.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-portable"
+   ]
+  },
+  {
+   "slug": "lg-퓨리케어-360-hit",
+   "name": "LG 퓨리케어 360° Hit",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/lg-퓨리케어-360-hit",
+   "quotes": [
+    {
+     "text": "LG 퓨리케어 360° Hit AS186HWWA: 30만 원대 가격에 청정 면적과 부가 기능, 품질을 고루 갖춘 제품으로 평가됩니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘"
+    },
+    {
+     "text": "20평대 거실이면 LG 퓨리케어 360° Hit가 무난합니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "air-purifiers-offer-value-money-ko",
+    "home-air-best-large-space"
+   ]
+  },
+  {
+   "slug": "smartthings-2",
+   "name": "SmartThings",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/smartthings-2",
+   "quotes": [
+    {
+     "text": "특징: 와이드 스윙 블레이드 등으로 넓은 공간에 바람을 고루 보내주는 제습 능력이 탁월하며, 삼성 스마트스싱스(SmartThings) 앱으로 집밖에서도 제어하기 좋습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "SmartThings(스마트싱스) 앱 연동성 우수",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    },
+    {
+     "text": "넓은 공간에 고르게 바람을 보내고 싶거나 삼성 스마트싱스(SmartThings) 생태계를 활용하는 경우.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable"
+   ]
+  },
+  {
+   "slug": "신일",
+   "name": "신일",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/신일",
+   "quotes": [
+    {
+     "text": "캐리어·쿠쿠·신일 등 중저가: 예산을 줄이고 싶을 때 고려할 만합니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "다만 신일은 냉방면적이 13.2㎡로 다른 후보보다 작고, LG는 가격이 가장 높지만 스마트 진단과 자동 건조 기능을 갖췄습니다.",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    },
+    {
+     "text": "욕실이나 드레스룸처럼 작은 공간에 쓸 제품을 찾는다면 신일 슬림 13L가 후보예요.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable"
+   ]
+  },
+  {
+   "slug": "위닉스-뽀송-제습기-제품군",
+   "name": "위닉스 뽀송 제습기 제품군",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/위닉스-뽀송-제습기-제품군",
+   "quotes": [
+    {
+     "text": "결론부터 말하면 LG(휘센)와 위닉스(뽀송)가 여러 리뷰에서 공통으로 상위에 올라 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "위닉스 12L급이나 소형 모델이 적합하다는 평가가 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "위닉스 뽀송: 대용량과 가성비 측면에서 강점이 있습니다.",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity"
+   ]
+  },
+  {
+   "slug": "lg-thinq-2",
+   "name": "LG ThinQ",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/lg-thinq-2",
+   "quotes": [
+    {
+     "text": "내부 자동 건조 및 UV 살균 기능, LG ThinQ 앱 제어 지원(LG전자 공식몰).",
+     "question": "home-air-best-humidity",
+     "qtext": "제습기 어디 브랜드가 좋아?"
+    },
+    {
+     "text": "LG ThinQ 앱을 통한 세밀한 에너지 관리 및 맞춤 건조 기능",
+     "question": "home-air-best-portable",
+     "qtext": "창문형 에어컨 괜찮은 브랜드 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-humidity",
+    "home-air-best-portable"
+   ]
+  },
+  {
+   "slug": "lg-퓨리케어-360-플러스-as305dwwa",
+   "name": "LG 퓨리케어 360° 플러스 AS305DWWA",
+   "genrank_url": "https://www.genrank.com/ko-kr/e/lg-퓨리케어-360-플러스-as305dwwa",
+   "quotes": [
+    {
+     "text": "LG 퓨리케어 360° 플러스 AS305DWWA: 여러 리뷰에서 거실용 1순위로 꼽힙니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘"
+    },
+    {
+     "text": "쿠쿠는 소모품 배송과 케어서비스 중심이라 LG와 같은 월요금으로 단순 비교하면 안 된다는 지적이 있습니다.",
+     "question": "home-air-transactional-maintenance",
+     "qtext": "공기청정기 렌탈 어디가 좋아?"
+    },
+    {
+     "text": "LG 공식몰 페이지에는 89만9천 원으로 표시돼 있습니다.",
+     "question": "home-air-best-large-space",
+     "qtext": "거실용 대형 공기청정기 추천해 줘"
+    }
+   ],
+   "named_questions": [
+    "home-air-best-large-space",
+    "home-air-transactional-maintenance"
+   ]
+  }
+ ],
+ "citations": {
+  "week_start": "2026-12-27",
+  "answers": 48,
+  "cited_answers": 45,
+  "types": [
+   {
+    "type": "other",
+    "label": "기타",
+    "answers": 37
+   },
+   {
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 12
+   },
+   {
+    "type": "social",
+    "label": "소셜",
+    "answers": 10
+   },
+   {
+    "type": "portal",
+    "label": "포털",
+    "answers": 10
+   },
+   {
+    "type": "media",
+    "label": "미디어",
+    "answers": 4
+   },
+   {
+    "type": "community",
+    "label": "커뮤니티",
+    "answers": 2
+   },
+   {
+    "type": "public",
+    "label": "공공",
+    "answers": 1
+   }
+  ],
+  "domains": [
+   {
+    "domain": "nosearch.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 15,
+    "questions": 6
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "portal",
+    "label": "포털",
+    "answers": 10,
+    "questions": 8
+   },
+   {
+    "domain": "youtube.com",
+    "type": "social",
+    "label": "소셜",
+    "answers": 10,
+    "questions": 7
+   },
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "shopping",
+    "label": "쇼핑",
+    "answers": 8,
+    "questions": 8
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "other",
+    "label": "기타",
+    "answers": 6,
+    "questions": 4
+   },
+   {
+    "domain": "choicemon.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 5,
+    "questions": 5
+   },
+   {
+    "domain": "lge.co.kr",
+    "type": "other",
+    "label": "기타",
+    "answers": 5,
+    "questions": 5
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "media",
+    "label": "미디어",
+    "answers": 4,
+    "questions": 3
+   },
+   {
+    "domain": "rentre.kr",
+    "type": "other",
+    "label": "기타",
+    "answers": 4,
+    "questions": 3
+   },
+   {
+    "domain": "fandit.net",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   },
+   {
+    "domain": "samsung.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   },
+   {
+    "domain": "winix.com",
+    "type": "other",
+    "label": "기타",
+    "answers": 3,
+    "questions": 3
+   }
+  ]
+ },
+ "weekly": {
+  "risers": [
+   {
+    "term": "원룸",
+    "slug": "원룸",
+    "delta": 5,
+    "answers": 27,
+    "prev": 22
+   },
+   {
+    "term": "반려동물",
+    "slug": "반려동물",
+    "delta": 4,
+    "answers": 18,
+    "prev": 14
+   },
+   {
+    "term": "취침",
+    "slug": "취침",
+    "delta": 4,
+    "answers": 10,
+    "prev": 6
+   },
+   {
+    "term": "필터",
+    "slug": "필터",
+    "delta": 4,
+    "answers": 27,
+    "prev": 23
+   }
+  ],
+  "fallers": [
+   {
+    "term": "냄새",
+    "slug": "냄새",
+    "delta": -2,
+    "answers": 12,
+    "prev": 14
+   },
+   {
+    "term": "살균",
+    "slug": "살균",
+    "delta": -2,
+    "answers": 11,
+    "prev": 13
+   },
+   {
+    "term": "공기 순환",
+    "slug": "공기-순환",
+    "delta": -1,
+    "answers": 15,
+    "prev": 16
+   }
+  ],
+  "new_terms": []
+ },
+ "brand_stats": {
+  "named_brands": 166,
+  "single_question_brands": 153
+ }
+}
