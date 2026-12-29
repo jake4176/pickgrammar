@@ -1,0 +1,8 @@
+{
+ "categories": [
+  {"key": "products-home-lighting", "label": "조명"},
+  {"key": "products-home-bedding", "label": "침구·타월"},
+  {"key": "products-home-air", "label": "공기청정기·냉난방"},
+  {"key": "products-beauty-suncare", "label": "선케어·자외선 차단"}
+ ]
+}
