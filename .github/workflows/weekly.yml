@@ -1,0 +1,57 @@
+name: weekly-update
+
+on:
+schedule:
+cron: "0 18 * * 0"
+workflow_dispatch:
+
+permissions:
+contents: write
+
+concurrency:
+group: weekly-update
+cancel-in-progress: false
+
+jobs:
+update:
+runs-on: ubuntu-latest
+steps:
+name: Checkout
+uses: actions/checkout@v4
+
+name: Python
+uses: actions/setup-python@v5
+with:
+python-version: "3.12"
+cache: pip
+
+name: Install dependencies
+run: |
+pip install -r requirements.txt
+sudo apt-get update -qq || true
+sudo apt-get install -y -qq fonts-noto-cjk || true
+
+name: Collect GenRank answers -> data/snapshot
+env:
+GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+run: python lib/collect.py
+
+name: Build static site -> docs/
+env:
+SITE_URL: https://jake4176.github.io/pickgrammar/
+run: python lib/build_site.py
+
+name: Self check
+run: python scripts/check_links.py
+
+name: Commit snapshot and site
+run: |
+git config user.name "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+git add data/snapshot docs
+if git diff --cached --quiet; then
+echo "No changes this week."
+exit 0
+fi
+git commit -m "weekly update $(date -u +%F): snapshot and site"
+git push
