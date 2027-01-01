@@ -1,0 +1,2857 @@
+{
+ "source": "GenRank.com",
+ "week_start": "2026-12-27",
+ "prev_week_start": "2026-12-20",
+ "surface_count": 6,
+ "surfaces": [
+  {
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI"
+  },
+  {
+   "name": "Naver AI Briefing",
+   "provider": "Naver"
+  },
+  {
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic"
+  },
+  {
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google"
+  },
+  {
+   "name": "Google AI Overviews",
+   "provider": "Google"
+  },
+  {
+   "name": "Naver AI Tab",
+   "provider": "Naver"
+  }
+ ],
+ "totals": {
+  "questions": 35,
+  "answers": 210,
+  "categories": 4,
+  "unique_entities": 789,
+  "question_entity_pairs": 914,
+  "all6_pairs": 3,
+  "single_pairs": 757,
+  "entities_all6_anywhere": 6,
+  "entities_single_anywhere": 643
+ },
+ "overall_models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "answers": 35,
+   "avg_chars": 969,
+   "median_chars": 1031,
+   "min_chars": 91,
+   "max_chars": 1412,
+   "avg_citations": 3.3,
+   "answers_with_citations": 34,
+   "avg_entities": 3.2,
+   "table_answers": 0
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "answers": 35,
+   "avg_chars": 754,
+   "median_chars": 734,
+   "min_chars": 525,
+   "max_chars": 1069,
+   "avg_citations": 5.5,
+   "answers_with_citations": 35,
+   "avg_entities": 3.8,
+   "table_answers": 29
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "answers": 35,
+   "avg_chars": 1186,
+   "median_chars": 1158,
+   "min_chars": 909,
+   "max_chars": 1531,
+   "avg_citations": 5.1,
+   "answers_with_citations": 35,
+   "avg_entities": 7.1,
+   "table_answers": 0
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "answers": 35,
+   "avg_chars": 1517,
+   "median_chars": 1511,
+   "min_chars": 1095,
+   "max_chars": 2030,
+   "avg_citations": 5.3,
+   "answers_with_citations": 35,
+   "avg_entities": 7.5,
+   "table_answers": 0
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "answers": 35,
+   "avg_chars": 1191,
+   "median_chars": 1133,
+   "min_chars": 733,
+   "max_chars": 1695,
+   "avg_citations": 7.0,
+   "answers_with_citations": 32,
+   "avg_entities": 5.0,
+   "table_answers": 9
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "answers": 35,
+   "avg_chars": 3321,
+   "median_chars": 3362,
+   "min_chars": 2003,
+   "max_chars": 4320,
+   "avg_citations": 8.2,
+   "answers_with_citations": 35,
+   "avg_entities": 7.2,
+   "table_answers": 11
+  }
+ ],
+ "overall_consensus": {
+  "pairs_total": 914,
+  "by_models": [
+   {
+    "models": 1,
+    "pairs": 757,
+    "pct": 82.8
+   },
+   {
+    "models": 2,
+    "pairs": 95,
+    "pct": 10.4
+   },
+   {
+    "models": 3,
+    "pairs": 34,
+    "pct": 3.7
+   },
+   {
+    "models": 4,
+    "pairs": 14,
+    "pct": 1.5
+   },
+   {
+    "models": 5,
+    "pairs": 11,
+    "pct": 1.2
+   },
+   {
+    "models": 6,
+    "pairs": 3,
+    "pct": 0.3
+   }
+  ],
+  "dist": {
+   "1": 757,
+   "2": 95,
+   "3": 34,
+   "4": 14,
+   "5": 11,
+   "6": 3
+  },
+  "single_pairs": 757,
+  "single_pct": 82.8,
+  "all6_pairs": 3,
+  "all6_pct": 0.33,
+  "all6": [
+   {
+    "question_slug": "home-air-best-portable",
+    "question_text": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+    "entity_name": "LG전자",
+    "models": 6
+   },
+   {
+    "question_slug": "home-air-best-heating",
+    "question_text": "온수매트 좋은 브랜드 추천해 줘",
+    "entity_name": "경동나비엔",
+    "models": 6
+   },
+   {
+    "question_slug": "home-air-best-heating",
+    "question_text": "온수매트 좋은 브랜드 추천해 줘",
+    "entity_name": "일월",
+    "models": 6
+   }
+  ],
+  "most_shared_question": {
+   "slug": "home-air-best-humidity",
+   "text": "제습기 어디 브랜드가 좋아?",
+   "union": 16,
+   "shared_all": 0,
+   "shared_3plus": 6,
+   "single": 6
+  },
+  "zero_shared_questions": 11,
+  "question_count": 35
+ },
+ "categories": [
+  {
+   "key": "products-home-lighting",
+   "label": "조명",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-lighting",
+   "answer_count": 48,
+   "question_count": 8,
+   "model_stats": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "answers": 8,
+     "avg_chars": 986,
+     "median_chars": 1098,
+     "min_chars": 91,
+     "max_chars": 1412,
+     "avg_citations": 3.1,
+     "answers_with_citations": 7,
+     "avg_entities": 2.8,
+     "table_answers": 0,
+     "category_key": "products-home-lighting",
+     "category_label": "조명"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "answers": 8,
+     "avg_chars": 792,
+     "median_chars": 740,
+     "min_chars": 636,
+     "max_chars": 1069,
+     "avg_citations": 5.4,
+     "answers_with_citations": 8,
+     "avg_entities": 4.5,
+     "table_answers": 5,
+     "category_key": "products-home-lighting",
+     "category_label": "조명"
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "answers": 8,
+     "avg_chars": 1162,
+     "median_chars": 1174,
+     "min_chars": 909,
+     "max_chars": 1346,
+     "avg_citations": 5.9,
+     "answers_with_citations": 8,
+     "avg_entities": 5.6,
+     "table_answers": 0,
+     "category_key": "products-home-lighting",
+     "category_label": "조명"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "answers": 8,
+     "avg_chars": 1601,
+     "median_chars": 1560,
+     "min_chars": 1313,
+     "max_chars": 2030,
+     "avg_citations": 4.6,
+     "answers_with_citations": 8,
+     "avg_entities": 7.8,
+     "table_answers": 0,
+     "category_key": "products-home-lighting",
+     "category_label": "조명"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "answers": 8,
+     "avg_chars": 1242,
+     "median_chars": 1179,
+     "min_chars": 918,
+     "max_chars": 1632,
+     "avg_citations": 9.1,
+     "answers_with_citations": 8,
+     "avg_entities": 4.1,
+     "table_answers": 1,
+     "category_key": "products-home-lighting",
+     "category_label": "조명"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "answers": 8,
+     "avg_chars": 3393,
+     "median_chars": 3630,
+     "min_chars": 2027,
+     "max_chars": 4263,
+     "avg_citations": 8.8,
+     "answers_with_citations": 8,
+     "avg_entities": 6.2,
+     "table_answers": 1,
+     "category_key": "products-home-lighting",
+     "category_label": "조명"
+    }
+   ],
+   "top_terms": [
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 26,
+     "mentions": 42,
+     "delta": 1,
+     "prev_answers": 25,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 25,
+     "mentions": 55,
+     "delta": -4,
+     "prev_answers": 29,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 23,
+     "mentions": 39,
+     "delta": 1,
+     "prev_answers": 22,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 22,
+     "mentions": 41,
+     "delta": 6,
+     "prev_answers": 16,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 19,
+     "mentions": 79,
+     "delta": -1,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 18,
+     "mentions": 28,
+     "delta": 4,
+     "prev_answers": 14,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 1
+    }
+   ],
+   "all_terms": [
+    {
+     "term": "색온도",
+     "slug": "색온도",
+     "answers": 26,
+     "mentions": 42,
+     "delta": 1,
+     "prev_answers": 25,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "밝기 조절",
+     "slug": "밝기-조절",
+     "answers": 25,
+     "mentions": 55,
+     "delta": -4,
+     "prev_answers": 29,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "전구색",
+     "slug": "전구색",
+     "answers": 23,
+     "mentions": 39,
+     "delta": 1,
+     "prev_answers": 22,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "눈부심",
+     "slug": "눈부심",
+     "answers": 22,
+     "mentions": 41,
+     "delta": 6,
+     "prev_answers": 16,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "플리커",
+     "slug": "플리커",
+     "answers": 19,
+     "mentions": 79,
+     "delta": -1,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "주백색",
+     "slug": "주백색",
+     "answers": 18,
+     "mentions": 28,
+     "delta": 4,
+     "prev_answers": 14,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "주광색",
+     "slug": "주광색",
+     "answers": 16,
+     "mentions": 39,
+     "delta": 1,
+     "prev_answers": 15,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "스마트",
+     "slug": "스마트",
+     "answers": 15,
+     "mentions": 86,
+     "delta": -1,
+     "prev_answers": 16,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "리모컨",
+     "slug": "리모컨",
+     "answers": 14,
+     "mentions": 37,
+     "delta": 3,
+     "prev_answers": 11,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 0,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "은은",
+     "slug": "은은",
+     "answers": 14,
+     "mentions": 20,
+     "delta": 2,
+     "prev_answers": 12,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 0,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "무선",
+     "slug": "무선",
+     "answers": 12,
+     "mentions": 58,
+     "delta": -3,
+     "prev_answers": 15,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "아늑",
+     "slug": "아늑",
+     "answers": 12,
+     "mentions": 14,
+     "delta": 2,
+     "prev_answers": 10,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "간접조명",
+     "slug": "간접조명",
+     "answers": 11,
+     "mentions": 59,
+     "delta": -2,
+     "prev_answers": 13,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "독서",
+     "slug": "독서",
+     "answers": 11,
+     "mentions": 44,
+     "delta": -4,
+     "prev_answers": 15,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "각도",
+     "slug": "각도",
+     "answers": 11,
+     "mentions": 21,
+     "delta": 1,
+     "prev_answers": 10,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "수면",
+     "slug": "수면",
+     "answers": 8,
+     "mentions": 34,
+     "delta": 0,
+     "prev_answers": 8,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "4000K",
+     "slug": "4000k",
+     "answers": 8,
+     "mentions": 11,
+     "delta": 0,
+     "prev_answers": 8,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 0,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "3000K",
+     "slug": "3000k",
+     "answers": 8,
+     "mentions": 10,
+     "delta": -3,
+     "prev_answers": 11,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "패브릭",
+     "slug": "패브릭",
+     "answers": 7,
+     "mentions": 12,
+     "delta": 3,
+     "prev_answers": 4,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 0,
+      "Claude Haiku 5.5": 0,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "그림자",
+     "slug": "그림자",
+     "answers": 6,
+     "mentions": 10,
+     "delta": -1,
+     "prev_answers": 7,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    }
+   ],
+   "consensus": {
+    "pairs_total": 215,
+    "by_models": [
+     {
+      "models": 1,
+      "pairs": 192,
+      "pct": 89.3
+     },
+     {
+      "models": 2,
+      "pairs": 16,
+      "pct": 7.4
+     },
+     {
+      "models": 3,
+      "pairs": 4,
+      "pct": 1.9
+     },
+     {
+      "models": 4,
+      "pairs": 3,
+      "pct": 1.4
+     },
+     {
+      "models": 5,
+      "pairs": 0,
+      "pct": 0.0
+     },
+     {
+      "models": 6,
+      "pairs": 0,
+      "pct": 0.0
+     }
+    ],
+    "dist": {
+     "1": 192,
+     "2": 16,
+     "3": 4,
+     "4": 3,
+     "5": 0,
+     "6": 0
+    },
+    "single_pairs": 192,
+    "single_pct": 89.3,
+    "all6_pairs": 0,
+    "all6_pct": 0.0,
+    "all6": [],
+    "most_shared_question": {
+     "slug": "home-lighting-best-floor-lamp",
+     "text": "거실 장스탠드 예쁜 브랜드 추천해 줘",
+     "union": 13,
+     "shared_all": 0,
+     "shared_3plus": 4,
+     "single": 7
+    },
+    "zero_shared_questions": 4,
+    "question_count": 8
+   },
+   "special": {
+    "lumen_answers": 4,
+    "lumen_mentions": 9,
+    "jodo_answers": 4,
+    "bright_any_answers": 37,
+    "answer_count": 48
+   }
+  },
+  {
+   "key": "products-home-bedding",
+   "label": "침구·타월",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-bedding",
+   "answer_count": 66,
+   "question_count": 11,
+   "model_stats": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "answers": 11,
+     "avg_chars": 997,
+     "median_chars": 1116,
+     "min_chars": 540,
+     "max_chars": 1340,
+     "avg_citations": 3.4,
+     "answers_with_citations": 11,
+     "avg_entities": 3.6,
+     "table_answers": 0,
+     "category_key": "products-home-bedding",
+     "category_label": "침구·타월"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "answers": 11,
+     "avg_chars": 691,
+     "median_chars": 684,
+     "min_chars": 525,
+     "max_chars": 871,
+     "avg_citations": 5.7,
+     "answers_with_citations": 11,
+     "avg_entities": 3.3,
+     "table_answers": 8,
+     "category_key": "products-home-bedding",
+     "category_label": "침구·타월"
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "answers": 11,
+     "avg_chars": 1179,
+     "median_chars": 1099,
+     "min_chars": 935,
+     "max_chars": 1531,
+     "avg_citations": 4.3,
+     "answers_with_citations": 11,
+     "avg_entities": 7.5,
+     "table_answers": 0,
+     "category_key": "products-home-bedding",
+     "category_label": "침구·타월"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "answers": 11,
+     "avg_chars": 1517,
+     "median_chars": 1520,
+     "min_chars": 1372,
+     "max_chars": 1668,
+     "avg_citations": 4.9,
+     "answers_with_citations": 11,
+     "avg_entities": 8.2,
+     "table_answers": 0,
+     "category_key": "products-home-bedding",
+     "category_label": "침구·타월"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "answers": 11,
+     "avg_chars": 1233,
+     "median_chars": 1295,
+     "min_chars": 837,
+     "max_chars": 1695,
+     "avg_citations": 8.5,
+     "answers_with_citations": 11,
+     "avg_entities": 5.8,
+     "table_answers": 4,
+     "category_key": "products-home-bedding",
+     "category_label": "침구·타월"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "answers": 11,
+     "avg_chars": 3235,
+     "median_chars": 3272,
+     "min_chars": 2032,
+     "max_chars": 4279,
+     "avg_citations": 8.4,
+     "answers_with_citations": 11,
+     "avg_entities": 7.5,
+     "table_answers": 4,
+     "category_key": "products-home-bedding",
+     "category_label": "침구·타월"
+    }
+   ],
+   "top_terms": [
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 41,
+     "mentions": 99,
+     "delta": 18,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 6,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 11,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 5
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 36,
+     "mentions": 70,
+     "delta": 15,
+     "prev_answers": 21,
+     "by_model": {
+      "GPT-6 Luna": 7,
+      "Naver AI Briefing": 8,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 33,
+     "mentions": 188,
+     "delta": 2,
+     "prev_answers": 31,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 32,
+     "mentions": 90,
+     "delta": 13,
+     "prev_answers": 19,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 9,
+      "Google AI Overviews": 9,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 32,
+     "mentions": 48,
+     "delta": 12,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 8,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 9,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 31,
+     "mentions": 148,
+     "delta": 8,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 3
+    }
+   ],
+   "all_terms": [
+    {
+     "term": "세탁",
+     "slug": "세탁",
+     "answers": 41,
+     "mentions": 99,
+     "delta": 18,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 6,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 11,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 5
+    },
+    {
+     "term": "촉감",
+     "slug": "촉감",
+     "answers": 36,
+     "mentions": 70,
+     "delta": 15,
+     "prev_answers": 21,
+     "by_model": {
+      "GPT-6 Luna": 7,
+      "Naver AI Briefing": 8,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "호텔",
+     "slug": "호텔",
+     "answers": 33,
+     "mentions": 188,
+     "delta": 2,
+     "prev_answers": 31,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "먼지",
+     "slug": "먼지",
+     "answers": 32,
+     "mentions": 90,
+     "delta": 13,
+     "prev_answers": 19,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 9,
+      "Google AI Overviews": 9,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "부드러운",
+     "slug": "부드러운",
+     "answers": 32,
+     "mentions": 48,
+     "delta": 12,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 8,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 9,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "알러지케어",
+     "slug": "알러지케어",
+     "answers": 31,
+     "mentions": 148,
+     "delta": 8,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "순면",
+     "slug": "순면",
+     "answers": 29,
+     "mentions": 75,
+     "delta": 8,
+     "prev_answers": 21,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "고밀도",
+     "slug": "고밀도",
+     "answers": 27,
+     "mentions": 73,
+     "delta": 6,
+     "prev_answers": 21,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "사계절",
+     "slug": "사계절",
+     "answers": 26,
+     "mentions": 106,
+     "delta": 5,
+     "prev_answers": 21,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "모달",
+     "slug": "모달",
+     "answers": 25,
+     "mentions": 100,
+     "delta": 11,
+     "prev_answers": 14,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "차렵이불",
+     "slug": "차렵이불",
+     "answers": 22,
+     "mentions": 136,
+     "delta": 2,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "극세사",
+     "slug": "극세사",
+     "answers": 20,
+     "mentions": 119,
+     "delta": 11,
+     "prev_answers": 9,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "양면",
+     "slug": "양면",
+     "answers": 18,
+     "mentions": 39,
+     "delta": 10,
+     "prev_answers": 8,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 9
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "진드기",
+     "slug": "진드기",
+     "answers": 17,
+     "mentions": 45,
+     "delta": 5,
+     "prev_answers": 12,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "포근",
+     "slug": "포근",
+     "answers": 17,
+     "mentions": 26,
+     "delta": 5,
+     "prev_answers": 12,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "통기성",
+     "slug": "통기성",
+     "answers": 16,
+     "mentions": 24,
+     "delta": 4,
+     "prev_answers": 12,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "구스",
+     "slug": "구스",
+     "answers": 15,
+     "mentions": 142,
+     "delta": -5,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "60수",
+     "slug": "60수",
+     "answers": 15,
+     "mentions": 33,
+     "delta": 4,
+     "prev_answers": 11,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "도톰",
+     "slug": "도톰",
+     "answers": 15,
+     "mentions": 16,
+     "delta": 10,
+     "prev_answers": 5,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "텐셀",
+     "slug": "텐셀",
+     "answers": 12,
+     "mentions": 23,
+     "delta": 6,
+     "prev_answers": 6,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    }
+   ],
+   "consensus": {
+    "pairs_total": 311,
+    "by_models": [
+     {
+      "models": 1,
+      "pairs": 260,
+      "pct": 83.6
+     },
+     {
+      "models": 2,
+      "pairs": 32,
+      "pct": 10.3
+     },
+     {
+      "models": 3,
+      "pairs": 11,
+      "pct": 3.5
+     },
+     {
+      "models": 4,
+      "pairs": 3,
+      "pct": 1.0
+     },
+     {
+      "models": 5,
+      "pairs": 5,
+      "pct": 1.6
+     },
+     {
+      "models": 6,
+      "pairs": 0,
+      "pct": 0.0
+     }
+    ],
+    "dist": {
+     "1": 260,
+     "2": 32,
+     "3": 11,
+     "4": 3,
+     "5": 5,
+     "6": 0
+    },
+    "single_pairs": 260,
+    "single_pct": 83.6,
+    "all6_pairs": 0,
+    "all6_pct": 0.0,
+    "all6": [],
+    "most_shared_question": {
+     "slug": "baby-blanket-bedding-brands",
+     "text": "아기 이불 좋은 브랜드 추천해 줘",
+     "union": 23,
+     "shared_all": 0,
+     "shared_3plus": 5,
+     "single": 13
+    },
+    "zero_shared_questions": 3,
+    "question_count": 11
+   },
+   "special": {}
+  },
+  {
+   "key": "products-home-air",
+   "label": "공기청정기·냉난방",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-air",
+   "answer_count": 48,
+   "question_count": 8,
+   "model_stats": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "answers": 8,
+     "avg_chars": 917,
+     "median_chars": 924,
+     "min_chars": 753,
+     "max_chars": 1078,
+     "avg_citations": 3.5,
+     "answers_with_citations": 8,
+     "avg_entities": 3.5,
+     "table_answers": 0,
+     "category_key": "products-home-air",
+     "category_label": "공기청정기·냉난방"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "answers": 8,
+     "avg_chars": 791,
+     "median_chars": 809,
+     "min_chars": 558,
+     "max_chars": 925,
+     "avg_citations": 5.9,
+     "answers_with_citations": 8,
+     "avg_entities": 3.6,
+     "table_answers": 8,
+     "category_key": "products-home-air",
+     "category_label": "공기청정기·냉난방"
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "answers": 8,
+     "avg_chars": 1251,
+     "median_chars": 1218,
+     "min_chars": 1085,
+     "max_chars": 1501,
+     "avg_citations": 5.1,
+     "answers_with_citations": 8,
+     "avg_entities": 7.5,
+     "table_answers": 0,
+     "category_key": "products-home-air",
+     "category_label": "공기청정기·냉난방"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "answers": 8,
+     "avg_chars": 1561,
+     "median_chars": 1550,
+     "min_chars": 1402,
+     "max_chars": 1739,
+     "avg_citations": 5.9,
+     "answers_with_citations": 8,
+     "avg_entities": 7.2,
+     "table_answers": 0,
+     "category_key": "products-home-air",
+     "category_label": "공기청정기·냉난방"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "answers": 8,
+     "avg_chars": 1244,
+     "median_chars": 1168,
+     "min_chars": 1047,
+     "max_chars": 1626,
+     "avg_citations": 3.1,
+     "answers_with_citations": 5,
+     "avg_entities": 4.8,
+     "table_answers": 4,
+     "category_key": "products-home-air",
+     "category_label": "공기청정기·냉난방"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "answers": 8,
+     "avg_chars": 3259,
+     "median_chars": 3246,
+     "min_chars": 2003,
+     "max_chars": 4320,
+     "avg_citations": 7.4,
+     "answers_with_citations": 8,
+     "avg_entities": 6.9,
+     "table_answers": 4,
+     "category_key": "products-home-air",
+     "category_label": "공기청정기·냉난방"
+    }
+   ],
+   "top_terms": [
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 33,
+     "mentions": 131,
+     "delta": 1,
+     "prev_answers": 32,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 7,
+      "Claude Haiku 5.5": 7,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 8,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 31,
+     "mentions": 147,
+     "delta": 2,
+     "prev_answers": 29,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 4
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 27,
+     "mentions": 180,
+     "delta": 4,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 27,
+     "mentions": 89,
+     "delta": 5,
+     "prev_answers": 22,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 23,
+     "mentions": 43,
+     "delta": 0,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 21,
+     "mentions": 52,
+     "delta": 3,
+     "prev_answers": 18,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 2
+    }
+   ],
+   "all_terms": [
+    {
+     "term": "소음",
+     "slug": "소음",
+     "answers": 33,
+     "mentions": 131,
+     "delta": 1,
+     "prev_answers": 32,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 7,
+      "Claude Haiku 5.5": 7,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 8,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "면적",
+     "slug": "면적",
+     "answers": 31,
+     "mentions": 147,
+     "delta": 2,
+     "prev_answers": 29,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 4
+    },
+    {
+     "term": "필터",
+     "slug": "필터",
+     "answers": 27,
+     "mentions": 180,
+     "delta": 4,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "원룸",
+     "slug": "원룸",
+     "answers": 27,
+     "mentions": 89,
+     "delta": 5,
+     "prev_answers": 22,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "앱 연동",
+     "slug": "앱-연동",
+     "answers": 23,
+     "mentions": 43,
+     "delta": 0,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "모드",
+     "slug": "모드",
+     "answers": 21,
+     "mentions": 52,
+     "delta": 3,
+     "prev_answers": 18,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "필터 교체",
+     "slug": "필터-교체",
+     "answers": 20,
+     "mentions": 45,
+     "delta": 4,
+     "prev_answers": 16,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "반려동물",
+     "slug": "반려동물",
+     "answers": 18,
+     "mentions": 154,
+     "delta": 4,
+     "prev_answers": 14,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "에너지 효율",
+     "slug": "에너지-효율",
+     "answers": 17,
+     "mentions": 75,
+     "delta": 2,
+     "prev_answers": 15,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "자동",
+     "slug": "자동",
+     "answers": 16,
+     "mentions": 37,
+     "delta": 2,
+     "prev_answers": 14,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "공기 순환",
+     "slug": "공기-순환",
+     "answers": 15,
+     "mentions": 77,
+     "delta": -1,
+     "prev_answers": 16,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "냄새",
+     "slug": "냄새",
+     "answers": 12,
+     "mentions": 49,
+     "delta": -2,
+     "prev_answers": 14,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "살균",
+     "slug": "살균",
+     "answers": 11,
+     "mentions": 47,
+     "delta": -2,
+     "prev_answers": 13,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "인버터",
+     "slug": "인버터",
+     "answers": 11,
+     "mentions": 47,
+     "delta": 2,
+     "prev_answers": 9,
+     "by_model": {
+      "GPT-6 Luna": 2,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "탈취",
+     "slug": "탈취",
+     "answers": 11,
+     "mentions": 36,
+     "delta": 1,
+     "prev_answers": 10,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "소비전력",
+     "slug": "소비전력",
+     "answers": 11,
+     "mentions": 23,
+     "delta": 1,
+     "prev_answers": 10,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 0,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 0
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "렌탈",
+     "slug": "렌탈",
+     "answers": 10,
+     "mentions": 61,
+     "delta": 0,
+     "prev_answers": 10,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "필터 등급",
+     "slug": "필터-등급",
+     "answers": 10,
+     "mentions": 39,
+     "delta": 2,
+     "prev_answers": 8,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "미세먼지",
+     "slug": "미세먼지",
+     "answers": 10,
+     "mentions": 20,
+     "delta": 1,
+     "prev_answers": 9,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 0,
+      "Gemini 3.5 Flash-Lite": 3,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "취침",
+     "slug": "취침",
+     "answers": 10,
+     "mentions": 13,
+     "delta": 4,
+     "prev_answers": 6,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 1,
+      "Google AI Overviews": 1,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 0
+    }
+   ],
+   "consensus": {
+    "pairs_total": 184,
+    "by_models": [
+     {
+      "models": 1,
+      "pairs": 141,
+      "pct": 76.6
+     },
+     {
+      "models": 2,
+      "pairs": 22,
+      "pct": 12.0
+     },
+     {
+      "models": 3,
+      "pairs": 11,
+      "pct": 6.0
+     },
+     {
+      "models": 4,
+      "pairs": 3,
+      "pct": 1.6
+     },
+     {
+      "models": 5,
+      "pairs": 4,
+      "pct": 2.2
+     },
+     {
+      "models": 6,
+      "pairs": 3,
+      "pct": 1.6
+     }
+    ],
+    "dist": {
+     "1": 141,
+     "2": 22,
+     "3": 11,
+     "4": 3,
+     "5": 4,
+     "6": 3
+    },
+    "single_pairs": 141,
+    "single_pct": 76.6,
+    "all6_pairs": 3,
+    "all6_pct": 1.63,
+    "all6": [
+     {
+      "question_slug": "home-air-best-portable",
+      "question_text": "창문형 에어컨 괜찮은 브랜드 추천해 줘",
+      "entity_name": "LG전자",
+      "models": 6
+     },
+     {
+      "question_slug": "home-air-best-heating",
+      "question_text": "온수매트 좋은 브랜드 추천해 줘",
+      "entity_name": "경동나비엔",
+      "models": 6
+     },
+     {
+      "question_slug": "home-air-best-heating",
+      "question_text": "온수매트 좋은 브랜드 추천해 줘",
+      "entity_name": "일월",
+      "models": 6
+     }
+    ],
+    "most_shared_question": {
+     "slug": "home-air-best-humidity",
+     "text": "제습기 어디 브랜드가 좋아?",
+     "union": 16,
+     "shared_all": 0,
+     "shared_3plus": 6,
+     "single": 6
+    },
+    "zero_shared_questions": 3,
+    "question_count": 8
+   },
+   "special": {}
+  },
+  {
+   "key": "products-beauty-suncare",
+   "label": "선케어·자외선 차단",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/products-beauty-suncare",
+   "answer_count": 48,
+   "question_count": 8,
+   "model_stats": [
+    {
+     "model_id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "provider": "OpenAI",
+     "answers": 8,
+     "avg_chars": 966,
+     "median_chars": 1012,
+     "min_chars": 689,
+     "max_chars": 1221,
+     "avg_citations": 3.4,
+     "answers_with_citations": 8,
+     "avg_entities": 2.6,
+     "table_answers": 0,
+     "category_key": "products-beauty-suncare",
+     "category_label": "선케어·자외선 차단"
+    },
+    {
+     "model_id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing",
+     "provider": "Naver",
+     "answers": 8,
+     "avg_chars": 765,
+     "median_chars": 768,
+     "min_chars": 656,
+     "max_chars": 868,
+     "avg_citations": 4.8,
+     "answers_with_citations": 8,
+     "avg_entities": 3.9,
+     "table_answers": 8,
+     "category_key": "products-beauty-suncare",
+     "category_label": "선케어·자외선 차단"
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5",
+     "provider": "Anthropic",
+     "answers": 8,
+     "avg_chars": 1156,
+     "median_chars": 1161,
+     "min_chars": 1010,
+     "max_chars": 1372,
+     "avg_citations": 5.4,
+     "answers_with_citations": 8,
+     "avg_entities": 7.5,
+     "table_answers": 0,
+     "category_key": "products-beauty-suncare",
+     "category_label": "선케어·자외선 차단"
+    },
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite",
+     "provider": "Google",
+     "answers": 8,
+     "avg_chars": 1388,
+     "median_chars": 1390,
+     "min_chars": 1095,
+     "max_chars": 1624,
+     "avg_citations": 6.1,
+     "answers_with_citations": 8,
+     "avg_entities": 6.5,
+     "table_answers": 0,
+     "category_key": "products-beauty-suncare",
+     "category_label": "선케어·자외선 차단"
+    },
+    {
+     "model_id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews",
+     "provider": "Google",
+     "answers": 8,
+     "avg_chars": 1027,
+     "median_chars": 1014,
+     "min_chars": 733,
+     "max_chars": 1415,
+     "avg_citations": 6.6,
+     "answers_with_citations": 8,
+     "avg_entities": 4.9,
+     "table_answers": 0,
+     "category_key": "products-beauty-suncare",
+     "category_label": "선케어·자외선 차단"
+    },
+    {
+     "model_id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab",
+     "provider": "Naver",
+     "answers": 8,
+     "avg_chars": 3429,
+     "median_chars": 3525,
+     "min_chars": 2298,
+     "max_chars": 4228,
+     "avg_citations": 8.2,
+     "answers_with_citations": 8,
+     "avg_entities": 8.1,
+     "table_answers": 2,
+     "category_key": "products-beauty-suncare",
+     "category_label": "선케어·자외선 차단"
+    }
+   ],
+   "top_terms": [
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 38,
+     "mentions": 125,
+     "delta": 2,
+     "prev_answers": 36,
+     "by_model": {
+      "GPT-6 Luna": 5,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 7,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 5
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 37,
+     "mentions": 186,
+     "delta": 0,
+     "prev_answers": 37,
+     "by_model": {
+      "GPT-6 Luna": 5,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 5
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 37,
+     "mentions": 131,
+     "delta": 0,
+     "prev_answers": 37,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 8,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 4
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 36,
+     "mentions": 95,
+     "delta": 2,
+     "prev_answers": 34,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 33,
+     "mentions": 101,
+     "delta": 0,
+     "prev_answers": 33,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 33,
+     "mentions": 66,
+     "delta": -1,
+     "prev_answers": 34,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 4
+    }
+   ],
+   "all_terms": [
+    {
+     "term": "백탁",
+     "slug": "백탁",
+     "answers": 38,
+     "mentions": 125,
+     "delta": 2,
+     "prev_answers": 36,
+     "by_model": {
+      "GPT-6 Luna": 5,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 7,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 5
+    },
+    {
+     "term": "무기자차",
+     "slug": "무기자차",
+     "answers": 37,
+     "mentions": 186,
+     "delta": 0,
+     "prev_answers": 37,
+     "by_model": {
+      "GPT-6 Luna": 5,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 5
+    },
+    {
+     "term": "수분",
+     "slug": "수분",
+     "answers": 37,
+     "mentions": 131,
+     "delta": 0,
+     "prev_answers": 37,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 8,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 4
+    },
+    {
+     "term": "지성",
+     "slug": "지성",
+     "answers": 36,
+     "mentions": 95,
+     "delta": 2,
+     "prev_answers": 34,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 7,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "민감성",
+     "slug": "민감성",
+     "answers": 33,
+     "mentions": 101,
+     "delta": 0,
+     "prev_answers": 33,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 8,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 3
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "발림",
+     "slug": "발림",
+     "answers": 33,
+     "mentions": 66,
+     "delta": -1,
+     "prev_answers": 34,
+     "by_model": {
+      "GPT-6 Luna": 4,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 4
+    },
+    {
+     "term": "건성",
+     "slug": "건성",
+     "answers": 30,
+     "mentions": 42,
+     "delta": 2,
+     "prev_answers": 28,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 6,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "마무리감",
+     "slug": "마무리감",
+     "answers": 29,
+     "mentions": 62,
+     "delta": 3,
+     "prev_answers": 26,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 3
+    },
+    {
+     "term": "촉촉",
+     "slug": "촉촉",
+     "answers": 28,
+     "mentions": 88,
+     "delta": -2,
+     "prev_answers": 30,
+     "by_model": {
+      "GPT-6 Luna": 5,
+      "Naver AI Briefing": 5,
+      "Claude Haiku 5.5": 0,
+      "Gemini 3.5 Flash-Lite": 8,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "SPF50",
+     "slug": "spf50",
+     "answers": 27,
+     "mentions": 134,
+     "delta": -8,
+     "prev_answers": 35,
+     "by_model": {
+      "GPT-6 Luna": 6,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "PA",
+     "slug": "pa",
+     "answers": 25,
+     "mentions": 105,
+     "delta": -9,
+     "prev_answers": 34,
+     "by_model": {
+      "GPT-6 Luna": 6,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 8
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "유기자차",
+     "slug": "유기자차",
+     "answers": 25,
+     "mentions": 49,
+     "delta": 5,
+     "prev_answers": 20,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 6,
+      "Claude Haiku 5.5": 5,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 6
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "보송",
+     "slug": "보송",
+     "answers": 23,
+     "mentions": 63,
+     "delta": 0,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "산뜻",
+     "slug": "산뜻",
+     "answers": 22,
+     "mentions": 41,
+     "delta": 3,
+     "prev_answers": 19,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 8,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "가벼운",
+     "slug": "가벼운",
+     "answers": 22,
+     "mentions": 40,
+     "delta": 0,
+     "prev_answers": 22,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 3,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 7,
+      "Google AI Overviews": 6,
+      "Naver AI Tab": 1
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "워터프루프",
+     "slug": "워터프루프",
+     "answers": 21,
+     "mentions": 87,
+     "delta": -1,
+     "prev_answers": 22,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 7
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "톤업",
+     "slug": "톤업",
+     "answers": 20,
+     "mentions": 132,
+     "delta": -7,
+     "prev_answers": 27,
+     "by_model": {
+      "GPT-6 Luna": 3,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 2,
+      "Gemini 3.5 Flash-Lite": 4,
+      "Google AI Overviews": 4,
+      "Naver AI Tab": 5
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "끈적임",
+     "slug": "끈적임",
+     "answers": 20,
+     "mentions": 35,
+     "delta": -3,
+     "prev_answers": 23,
+     "by_model": {
+      "GPT-6 Luna": 1,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 6,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 1
+    },
+    {
+     "term": "덧바르기",
+     "slug": "덧바르기",
+     "answers": 19,
+     "mentions": 45,
+     "delta": 4,
+     "prev_answers": 15,
+     "by_model": {
+      "GPT-6 Luna": 5,
+      "Naver AI Briefing": 4,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 3,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 2
+    },
+    {
+     "term": "진정",
+     "slug": "진정",
+     "answers": 18,
+     "mentions": 36,
+     "delta": -6,
+     "prev_answers": 24,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 2,
+      "Claude Haiku 5.5": 4,
+      "Gemini 3.5 Flash-Lite": 5,
+      "Google AI Overviews": 5,
+      "Naver AI Tab": 2
+     },
+     "min_model_answers": 0
+    },
+    {
+     "term": "저자극",
+     "slug": "저자극",
+     "answers": 12,
+     "mentions": 20,
+     "delta": -1,
+     "prev_answers": 13,
+     "by_model": {
+      "GPT-6 Luna": 0,
+      "Naver AI Briefing": 1,
+      "Claude Haiku 5.5": 3,
+      "Gemini 3.5 Flash-Lite": 2,
+      "Google AI Overviews": 2,
+      "Naver AI Tab": 4
+     },
+     "min_model_answers": 0
+    }
+   ],
+   "consensus": {
+    "pairs_total": 204,
+    "by_models": [
+     {
+      "models": 1,
+      "pairs": 164,
+      "pct": 80.4
+     },
+     {
+      "models": 2,
+      "pairs": 25,
+      "pct": 12.3
+     },
+     {
+      "models": 3,
+      "pairs": 8,
+      "pct": 3.9
+     },
+     {
+      "models": 4,
+      "pairs": 5,
+      "pct": 2.5
+     },
+     {
+      "models": 5,
+      "pairs": 2,
+      "pct": 1.0
+     },
+     {
+      "models": 6,
+      "pairs": 0,
+      "pct": 0.0
+     }
+    ],
+    "dist": {
+     "1": 164,
+     "2": 25,
+     "3": 8,
+     "4": 5,
+     "5": 2,
+     "6": 0
+    },
+    "single_pairs": 164,
+    "single_pct": 80.4,
+    "all6_pairs": 0,
+    "all6_pct": 0.0,
+    "all6": [],
+    "most_shared_question": {
+     "slug": "sunscreens-offer-value-money-ko",
+     "text": "가성비 좋은 선크림은?",
+     "union": 31,
+     "shared_all": 0,
+     "shared_3plus": 3,
+     "single": 27
+    },
+    "zero_shared_questions": 1,
+    "question_count": 8
+   },
+   "special": {}
+  }
+ ],
+ "findings": [
+  {
+   "id": "suncare-baektak",
+   "rank": 1,
+   "kicker": "의외의 발견 1 · 선케어·자외선 차단",
+   "big": "38 / 48",
+   "big_label": "선크림 AI 답변 중 ‘백탁’을 말한 답변",
+   "headline": "선크림 답변 48개 중 38개가 ‘백탁’을 말했다 — SPF50(27개)보다 11개 많다",
+   "body": "선크림 질문 8개에 AI 6곳이 답한 원문 48개를 세면, 가장 많이 쓰인 기준어는 SPF 수치가 아니라 ‘백탁’입니다. ‘백탁’은 답변 38개(79.2%)에서 125번 쓰였고, AI 6곳 모두 5~7개 답변에서 언급했습니다. 반면 ‘SPF50’은 27개 답변, ‘PA’는 25개 답변에 그쳤습니다.",
+   "facts": [
+    "‘백탁’ 38/48개 답변 · ‘무기자차’ 37개 · ‘수분’ 37개 · ‘SPF50’ 27개 · ‘PA’ 25개",
+    "AI 6곳 모두 ‘백탁’을 5~7개 답변(각 8개 중)에서 사용",
+    "쓸 때: 상세페이지 첫 문장에 SPF 숫자만 쓰지 말고 ‘백탁 없음·발림·무기자차’를 함께 적습니다."
+   ],
+   "calc": "선케어 원문 48개 집계 · 백탁 38(79.2%) · 무기자차 37 · 수분 37 · 지성 36 · SPF50 27 · PA 25",
+   "links": [
+    {
+     "label": "GenRank.com 선케어·자외선 차단 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-beauty-suncare"
+    },
+    {
+     "label": "GenRank.com ‘백탁 적은 무기자차 선크림 추천해 줘’ 질문 원문",
+     "url": "https://www.genrank.com/ko-kr/q/beauty-suncare-best-physical-chemical"
+    }
+   ],
+   "word": {
+    "term": "백탁",
+    "slug": "백탁"
+   },
+   "cat": {
+    "key": "products-beauty-suncare",
+    "label": "선케어·자외선 차단"
+   }
+  },
+  {
+   "id": "bedding-wash",
+   "rank": 2,
+   "kicker": "의외의 발견 2 · 침구·타월",
+   "big": "41 / 66",
+   "big_label": "침구 AI 답변 중 ‘세탁’을 말한 답변",
+   "headline": "침구 답변 66개 중 41개가 ‘세탁’을 말했다 — 촉감(36개)·호텔(33개)보다 많고, 지난주보다 +18",
+   "body": "침구 질문 11개에 대한 AI 답변 66개에서 가장 많이 쓰인 말은 ‘세탁’입니다. 지난주 23개 답변에서 이번 주 41개로 +18 늘어 이번 주 4개 카테고리 기준어 중 가장 큰 상승폭입니다. AI 6곳 모두 5~11개 답변(각 11개 중)에서 ‘세탁’을 썼습니다. ‘호텔’은 188번 쓰였지만 답변 수로는 33개로 ‘세탁’보다 적습니다.",
+   "facts": [
+    "‘세탁’ 41/66개(62.1%) · 촉감 36개 · 호텔 33개 · 먼지 32개",
+    "지난주 23개 → 이번 주 41개 (+18) · AI 6곳 모두 5~11개 답변에서 사용",
+    "쓸 때: 「호텔급 촉감」만 쓰지 말고 ‘세탁 가능·통째로 빨아도 되는’ 관리 문구를 첫 문장에 넣습니다."
+   ],
+   "calc": "침구 원문 66개 집계 · 세탁 41 vs 지난주 23 (Δ +18) · 촉감 36 · 호텔 33 · 먼지 32 · 알러지케어 31",
+   "links": [
+    {
+     "label": "GenRank.com 침구·타월 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-bedding"
+    },
+    {
+     "label": "GenRank.com ‘가장 좋은 침구 브랜드는?’ 질문 원문",
+     "url": "https://www.genrank.com/ko-kr/q/bedding-bed-sheet-brands-ko"
+    }
+   ],
+   "word": {
+    "term": "세탁",
+    "slug": "세탁"
+   },
+   "cat": {
+    "key": "products-home-bedding",
+    "label": "침구·타월"
+   }
+  },
+  {
+   "id": "consensus-3-of-914",
+   "rank": 3,
+   "kicker": "의외의 발견 3 · AI 6곳 비교",
+   "big": "3 / 914",
+   "big_label": "같은 질문에서 AI 6곳이 모두 같은 이름을 댄 (질문×이름) 쌍",
+   "headline": "AI 6곳이 같은 질문에 모두 같은 제품·브랜드를 댄 경우는 914쌍 중 3쌍(0.33%)뿐 — 82.8%는 한 곳에서만 나왔다",
+   "body": "질문 35개에 대한 AI 답변 210개에서 AI가 이름을 댄 (질문×제품·브랜드) 쌍은 914쌍입니다. 그중 757쌍(82.8%)은 AI 6곳 중 단 1곳에서만 나왔고, 6곳 모두가 같은 질문에서 같은 이름을 댄 것은 3쌍뿐입니다 — LG전자(창문형 에어컨 괜찮은 브랜드 추천해 줘), 경동나비엔(온수매트 좋은 브랜드 추천해 줘), 일월(온수매트 좋은 브랜드 추천해 줘). 조명, 침구·타월, 선케어·자외선 차단 3개 카테고리에는 6곳 공통 이름이 하나도 없습니다.",
+   "facts": [
+    "LG전자(창문형 에어컨 괜찮은 브랜드 추천해 줘), 경동나비엔(온수매트 좋은 브랜드 추천해 줘), 일월(온수매트 좋은 브랜드 추천해 줘)",
+    "(질문×이름) 쌍 914개 중 1곳만 757(82.8%) · 2곳 95 · 3곳 34 · 4곳 14 · 5곳 11 · 6곳 3",
+    "가장 많이 겹친 질문은 ‘제습기 어디 브랜드가 좋아?’ — 16개 이름 중 6개를 3곳 이상이 언급",
+    "이름이 한 번이라도 나온 고유 제품·브랜드 789개 중 6곳 모두가 어디서든 이름을 댄 곳은 6개(알레르망, 위닉스, LG전자, 경동나비엔, 일월, 에스트라 더마 UV365 장벽수분 무기자차 선크림)",
+    "쓸 때: 특정 AI 한 곳의 추천 이름을 쫓기보다, 6곳 모두가 반복해 쓰는 ‘기준어’로 문구를 쓰는 편이 낫습니다."
+   ],
+   "calc": "질문 35 × AI 6 = 210답변 · 질문×이름 쌍 914 · 6곳 모두 3(0.33%) · 1곳만 757(82.8%) · 고유 이름 789",
+   "links": [
+    {
+     "label": "GenRank.com 공기청정기·냉난방 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-air"
+    },
+    {
+     "label": "GenRank.com ‘창문형 에어컨 괜찮은 브랜드 추천해 줘’ 질문 원문",
+     "url": "https://www.genrank.com/ko-kr/q/home-air-best-portable"
+    },
+    {
+     "label": "GenRank.com ‘온수매트 좋은 브랜드 추천해 줘’ 질문 원문",
+     "url": "https://www.genrank.com/ko-kr/q/home-air-best-heating"
+    }
+   ],
+   "word": null,
+   "cat": {
+    "key": "products-home-air",
+    "label": "공기청정기·냉난방"
+   }
+  },
+  {
+   "id": "six-answer-styles",
+   "rank": 4,
+   "kicker": "의외의 발견 4 · AI 6곳 답변 스타일",
+   "big": "4.4배",
+   "big_label": "가장 긴 AI 답변(3,321자) ÷ 가장 짧은 AI 답변(754자)",
+   "headline": "같은 질문인데 가장 긴 AI 답변(3,321자)은 가장 짧은 답변(754자)의 4.4배 — Naver AI Tab vs Naver AI Briefing",
+   "body": "AI 6곳이 같은 35개 질문에 답한 210개 답변의 분량을 비교했습니다. 가장 긴 AI는 Naver AI Tab(답변 평균 3,321자), 가장 짧은 AI는 Naver AI Briefing(평균 754자)로 4.4배 차이가 납니다. 인용 수도 답변당 평균 Naver AI Tab 8.2개에서 GPT-6 Luna 3.3개까지 차이가 나고, 표(|) 형식의 답변은 Naver AI Briefing 29/35, Naver AI Tab 11/35, Google AI Overviews 9/35에서만 나왔습니다 (GPT-6 Luna, Claude Haiku 5.5, Gemini 3.5 Flash-Lite: 0개).",
+   "facts": [
+    "답변 평균 길이: Naver AI Tab 3,321자 · Gemini 3.5 Flash-Lite 1,517자 · Google AI Overviews 1,191자 · Claude Haiku 5.5 1,186자 · GPT-6 Luna 969자 · Naver AI Briefing 754자",
+    "답변당 인용 수: Naver AI Tab 8.2 · Google AI Overviews 7.0 · Naver AI Briefing 5.5 · Gemini 3.5 Flash-Lite 5.3 · Claude Haiku 5.5 5.1 · GPT-6 Luna 3.3",
+    "답변당 이름 수: Gemini 3.5 Flash-Lite 7.5 · Naver AI Tab 7.2 · Claude Haiku 5.5 7.1 · Google AI Overviews 5.0 · Naver AI Briefing 3.8 · GPT-6 Luna 3.2",
+    "가장 긴 답변 4,320자(Naver AI Tab · ‘제습기 어디 브랜드가 좋아?’) · 가장 짧은 답변 91자(GPT-6 Luna · ‘가성비 좋은 조명은?’ — 추천 대신 조건을 되물은 답변)"
+   ],
+   "calc": "210답변 집계(6곳 각 35답변) · 평균 길이 3,321 ÷ 754 = 4.40 · 인용 평균 8.2~3.3 · 표 답변 Naver AI Briefing 29/35",
+   "links": [
+    {
+     "label": "GenRank.com 조명 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-lighting"
+    },
+    {
+     "label": "GenRank.com 침구·타월 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-bedding"
+    },
+    {
+     "label": "GenRank.com 공기청정기·냉난방 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-air"
+    },
+    {
+     "label": "GenRank.com 선케어·자외선 차단 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-beauty-suncare"
+    }
+   ],
+   "word": null,
+   "cat": null
+  }
+ ],
+ "extras": [
+  {
+   "id": "lighting-lumen",
+   "label": "조명 · ‘루멘’보다 ‘색온도’",
+   "headline": "조명 답변 48개 중 ‘루멘’(밝기 단위)을 말한 답변은 4개(8%)뿐 — ‘색온도’ 26개 · ‘눈부심’ 22개 · ‘플리커’ 19개",
+   "detail": "‘밝기·밝게·밝은·조도·루멘’ 같은 밝기 표현이 나온 답변은 37/48개지만, 단위(루멘·lm)까지 적은 답변은 4개, ‘조도’를 쓴 답변도 4개입니다. ‘눈부심’은 지난주 16개에서 이번 주 22개로 +6 늘었습니다.",
+   "links": [
+    {
+     "label": "GenRank.com 조명 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-lighting"
+    }
+   ]
+  },
+  {
+   "id": "air-noise",
+   "label": "공기청정기·냉난방 · ‘소음’이 ‘에너지 효율’의 두 배",
+   "headline": "‘소음’ 33/48개 답변 vs ‘에너지 효율’ 17/48개 — 성능 수치보다 소리가 먼저",
+   "detail": "‘소음’은 AI 6곳 중 5곳이 각 8개 답변 중 4개 이상에서 썼고, 가장 적은 곳은 GPT-6 Luna(1개)입니다. ‘소음’ 언급은 모두 131회로 ‘에너지 효율’(75회)보다 자주 나왔습니다.",
+   "links": [
+    {
+     "label": "GenRank.com 공기청정기·냉난방 카테고리 원문",
+     "url": "https://www.genrank.com/ko-kr/c/products-home-air"
+    }
+   ]
+  }
+ ],
+ "generated_at": "2026-12-30T23:56:16+09:00"
+}

@@ -29,6 +29,26 @@ SITE_URL = (os.environ.get("SITE_URL") or "https://jake4176.github.io/pickgramma
 SITE_NAME = "추천문법"
 GENRANK = "https://www.genrank.com/ko-kr"
 CONTEST_URL = "https://www.genrank.com/ko-kr/contest"
+REPO_URL = "https://github.com/jake4176/pickgrammar"
+ACTIONS_URL = f"{REPO_URL}/actions"
+WEEKLY_WORKFLOW_URL = f"{REPO_URL}/actions/workflows/weekly.yml"
+WEEKLY_RUN_URL = f"{REPO_URL}/actions/runs/52422448737"
+WEEKLY_RUN_LABEL = "2026-12-29 10:07 KST · weekly-update run #52422448737 (workflow_dispatch)"
+WEEKLY_BADGE_URL = f"{REPO_URL}/actions/workflows/weekly.yml/badge.svg"
+SCHEDULE_TEXT = "매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`)"
+CHECK_SAMPLE_URL = "check/?sample=1"
+
+
+def sample_check_url(depth: int) -> str:
+    return rel(depth, "check/") + "?sample=1"
+
+
+def genrank_q_url(slug: str) -> str:
+    return f"{GENRANK}/q/{urllib.parse.quote(str(slug))}"
+
+
+def genrank_e_url(slug: str) -> str:
+    return f"{GENRANK}/e/{urllib.parse.quote(str(slug))}"
 
 esc = html.escape
 
@@ -98,6 +118,13 @@ class Site:
         self.mv = self.manifest.get("methodology_version") or ""
         self.og_jobs = []   # (relpath, title, subtitle, mark)
         self.pages = []     # (relpath, priority)
+        ip = SNAP_DIR / "insights.json"
+        self.insights = json.loads(ip.read_text(encoding="utf-8")) if ip.exists() else None
+        self.entity_url = {}
+        for c in self.cats:
+            for e in c.get("entities", []):
+                if e.get("genrank_url"):
+                    self.entity_url[e["slug"]] = e["genrank_url"]
 
     # ---------- shared chrome ----------
     def nav(self, depth: int, active: str) -> str:
@@ -107,6 +134,7 @@ class Site:
         return (
             '<nav class="nav" aria-label="주요 메뉴">'
             + a(rel(depth, ""), "사전", "home")
+            + a(rel(depth, "insights/"), "인사이트", "insights")
             + a(rel(depth, "check/"), "문구 점검", "check")
             + a(rel(depth, "about/"), "소개", "about")
             + "</nav>"
@@ -122,18 +150,28 @@ class Site:
         )
 
     def footer(self, depth: int) -> str:
+        genrank_links = " · ".join(
+            f'<a href="{esc(c["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank {esc(c["category"]["label"])}</a>'
+            for c in self.cats
+        )
         return (
             '<footer><div class="wrap">'
             '<p class="src-line">출처: GenRank.com — AI 답변 원문과 인용 데이터</p>'
             f'<p>측정 주 {esc(self.week)}(일요일 시작 주) · 지난주 {esc(self.prev_week)} · 데이터 갱신 {esc(self.gen_date)} · '
             f'방법론 v{esc(str(self.mv))} · AI {self.surface_count}곳 답변 합산 말뭉치</p>'
+            f'<p class="auto-line">자동 갱신: {esc(SCHEDULE_TEXT)} · '
+            f'<a href="{WEEKLY_WORKFLOW_URL}" target="_blank" rel="noopener">weekly.yml</a> · '
+            f'<a href="{WEEKLY_RUN_URL}" target="_blank" rel="noopener">최근 성공 실행</a> · '
+            f'<a href="{ACTIONS_URL}" target="_blank" rel="noopener">Actions 기록</a></p>'
+            f'<p class="gr-links">GenRank.com 원문: {genrank_links}</p>'
             '<p>이 서비스는 브랜드 순위·점수를 다루지 않습니다. AI 답변에 자주 나온 표현과 그 말이 쓰인 문장만 보여 줍니다.</p>'
             '<nav aria-label="바닥글 메뉴">'
             f'<a href="{rel(depth, "")}">기준어 사전</a>'
+            f'<a href="{rel(depth, "insights/")}">의외의 발견</a>'
             f'<a href="{rel(depth, "check/")}">문구 점검</a>'
             f'<a href="{rel(depth, "about/")}">소개와 데이터 출처</a>'
-            f'<a href="{GENRANK}/c/products-home-lighting" target="_blank" rel="noopener">GenRank.com</a>'
-            '<a href="' + CONTEST_URL + '" target="_blank" rel="noopener">GenRank 개발 트랙 공모전</a>'
+            f'<a href="{CONTEST_URL}" target="_blank" rel="noopener">GenRank 개발 트랙 공모전</a>'
+            f'<a href="{REPO_URL}" target="_blank" rel="noopener">GitHub 저장소</a>'
             "</nav></div></footer>"
         )
 
@@ -181,7 +219,7 @@ class Site:
     # ---------- shared snippets ----------
     def scripts(self, depth: int) -> str:
         return (
-            f'\n<script src="{rel(depth, "assets/check-data.js")}"></script>'
+            f'\n<script src="{rel(depth, "assets/check-data.js")}" onerror="window.__pgDataError=true"></script>'
             f'\n<script src="{rel(depth, "assets/app.js")}"></script>'
         )
 
@@ -192,16 +230,78 @@ class Site:
             sel = " selected" if default_cat == k else ""
             opts.append(f'<option value="{esc(k)}"{sel}>{esc(c["category"]["label"])} — 기준어 {len(c["terms"])}개</option>')
         root = "../" * depth
+        sample_href = sample_check_url(depth)
         return (
-            f'<form id="chk-form" class="checker" data-base="{root}" novalidate>'
+            f'<form id="chk-form" class="checker" data-base="{root}" data-max="30000" novalidate>'
             '<label class="hidden" for="chk-text">상품 문구</label>'
-            '<textarea id="chk-text" name="text" rows="5" placeholder="예: 침실 무드등 추천 — 3000K 전구색으로 은은하게, 플리커프리 설계로 눈이 편안합니다."></textarea>'
+            '<textarea id="chk-text" name="text" rows="5" maxlength="30000" aria-describedby="chk-count" '
+            'placeholder="예: 침실 무드등 추천 — 3000K 전구색으로 은은하게, 플리커프리 설계로 눈이 편안합니다."></textarea>'
+            '<p class="charcount" id="chk-count" aria-live="polite">0 / 30,000자</p>'
             '<div class="checker-row">'
             f'<select id="chk-cat" name="cat" aria-label="카테고리">{"".join(opts)}</select>'
-            '<button class="btn" type="submit">기준어 점검</button>'
+            '<button class="btn" id="chk-submit" type="submit">기준어 점검</button>'
+            f'<a class="sample-link" href="{sample_href}">데모 결과 바로 보기 →</a>'
             "</div></form>"
-            '<div id="chk-result" class="result" hidden></div>'
-            '<p class="note">붙여넣은 문구는 서버로 보내지 않습니다. 브라우저 안에서만 비교하고, 점검 기록은 이 브라우저(localStorage)에만 남습니다.</p>'
+            '<div id="chk-error" class="error" role="alert" hidden></div>'
+            '<div id="chk-result" class="result" aria-live="polite" hidden></div>'
+            '<noscript><p class="error">이 점검기는 자바스크립트로 브라우저 안에서만 동작합니다. 브라우저 설정에서 자바스크립트를 허용한 뒤 새로고침해 주세요. 기준어 사전은 자바스크립트 없이도 볼 수 있습니다.</p></noscript>'
+            '<p class="note">붙여넣은 문구는 서버로 보내지 않습니다. 브라우저 안에서만 비교하고, 점검 기록은 이 브라우저(localStorage)에만 남습니다. '
+            '점검은 내려받은 기준어 데이터로 글자 비교만 하므로 네트워크 요청을 기다리지 않습니다. '
+            f'빈 입력·30,000자 초과·오류·저장소 차단은 화면에 안내가 나옵니다.</p>'
+            '<p class="note\" id="storage-note" hidden></p>'
+        )
+
+    def findings_html(self, depth: int, full: bool = False) -> str:
+        if not self.insights or not self.insights.get("findings"):
+            return '<p class="empty">이번 주 인사이트 데이터가 아직 없습니다.</p>'
+        items = []
+        for f in self.insights["findings"]:
+            facts = "".join(f"<li>{esc(x)}</li>" for x in f.get("facts", []))
+            links = []
+            for i, ln in enumerate(f.get("links", [])):
+                if not full and i >= 2:
+                    break
+                links.append(
+                    f'<a href="{esc(ln["url"])}" target="_blank" rel="noopener">{esc(ln["label"])} →</a>'
+                )
+            link_html = " <span class=\"sep\">·</span> ".join(links)
+            word_link = ""
+            if f.get("word"):
+                word_link = (
+                    f'<a href="{rel(depth, word_url(f["word"]["slug"]))}">‘{esc(f["word"]["term"])}’ 기준어 문서 →</a>'
+                    ' <span class="sep">·</span> '
+                )
+            more = (
+                f'<p class="finding-links">{word_link}'
+                f'<a href="{rel(depth, "insights/")}#{esc(f["id"])}">인사이트 자세히 보기 →</a> '
+                f'<span class="sep">·</span> {link_html}</p>'
+            )
+            items.append(
+                f'<li class="finding" id="{esc(f["id"])}">'
+                f'<p class="finding-kicker">{esc(f["kicker"])}</p>'
+                f'<p class="finding-big">{esc(f["big"])} <span>{esc(f["big_label"])}</span></p>'
+                f'<h3>{esc(f["headline"])}</h3>'
+                f'<p class="finding-body">{esc(f["body"])}</p>'
+                f'<ul class="plain finding-facts">{facts}</ul>'
+                f'<p class="calc">검산: {esc(f["calc"])}</p>'
+                + more
+                + "</li>"
+            )
+        return '<ol class="findings">' + "".join(items) + "</ol>"
+
+    def automation_block(self, depth: int) -> str:
+        return (
+            '<div class="automation">'
+            '<p class="auto-badge"><span class="stamp">AUTO</span> GitHub Actions · <code>.github/workflows/weekly.yml</code></p>'
+            f'<p>자동 갱신 일정: <b>{esc(SCHEDULE_TEXT)}</b>. 정기 실행 때마다 GenRank API v2에서 새 주의 답변을 받아 '
+            f'기준어 사전과 이 사이트(정적 HTML)를 자동으로 다시 만듭니다.</p>'
+            f'<p>최근 성공 실행: <b>{esc(WEEKLY_RUN_LABEL)}</b> '
+            f'<a href="{WEEKLY_RUN_URL}" target="_blank" rel="noopener">실행 로그 보기 →</a> · '
+            f'<a href="{ACTIONS_URL}" target="_blank" rel="noopener">Actions 전체 기록 →</a> · '
+            f'<a href="{WEEKLY_WORKFLOW_URL}" target="_blank" rel="noopener">workflow 파일 →</a></p>'
+            f'<p>새 주가 되면 홈의 <a href="{rel(depth, "")}#weekly-diff">이번 주 변화(Weekly Diff)</a>와 '
+            f'<a href="{rel(depth, "check/")}">문구 점검</a>의 이전 점검 비교(Before → After)가 달라집니다.</p>'
+            "</div>"
         )
 
     # ======================================================================
@@ -243,7 +343,8 @@ class Site:
                 "<li>"
                 f'<p class="cat-head"><h3><a href="{rel(0, cat_url(key))}">{esc(label)}</a></h3>'
                 f'<span class="meta">질문 {c["question_count"]}개 · AI 답변 {c["answer_count"]}개 · 기준어 {len(c["terms"])}개</span></p>'
-                f'<p class="words">{words}<a href="{rel(0, cat_url(key))}">사전 전체 →</a></p>'
+                f'<p class="words">{words}<a href="{rel(0, cat_url(key))}">사전 전체 →</a>'
+                f' <span class="sep">·</span> <a href="{esc(c["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank.com 원문 카테고리 →</a></p>'
                 "</li>"
             )
 
@@ -276,34 +377,58 @@ class Site:
 <div class="page-head">
 <p class="kicker">기준어 사전 · 문구 점검</p>
 <h1>AI는 상품을 이렇게 추천한다.</h1>
-<p class="lede">AI {self.surface_count}곳이 실제 답변에서 반복해 쓰는 ‘추천 이유 표현’을 카테고리별 사전으로 모았습니다. 내 상품 문구를 붙여넣으면 그 말을 담았는지 3초 만에 확인합니다.</p>
-<p class="dateline">{esc(self.week)} 주 측정 · 출처: GenRank.com · 카테고리 {len(self.cats)}개 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · <a href="{rel(0, "about/")}">데이터와 방법</a></p>
-<p id="week-note" class="dateline hidden"></p>
+<p class="lede">AI {self.surface_count}곳이 실제 답변에서 반복해 쓰는 ‘추천 이유 표현’을 카테고리별 사전으로 모았습니다. <b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b>, <b>광고 집행 전 썸네일 문구 최종 점검</b>에 내 상품 문구를 붙여넣으면 그 말을 담았는지 바로 확인합니다.</p>
+<p class="dateline">{esc(self.week)} 주 측정 · 출처: GenRank.com · 카테고리 {len(self.cats)}개 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · <a href="{rel(0, "about/")}">데이터와 방법</a> · <a href="{ACTIONS_URL}" target="_blank" rel="noopener">자동 갱신 기록</a></p>
+<p id="week-note" class="week-note hidden" data-text="지난 방문 이후 새 주({self.week} 주)의 사전이 갱신됐습니다. 아래 ‘이번 주 변화(Weekly Diff)’부터 확인하세요."></p>
 </div>
+
+<section id="moments">
+<h2>이럴 때 엽니다</h2>
+<ul class="moments">
+<li><b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b> — 첫 문장이나 상품명을 붙여넣고 카테고리를 고른 뒤 ‘기준어 점검’을 누릅니다.</li>
+<li><b>광고 집행 전 썸네일 문구 최종 점검</b> — 빠진 기준어와 AI가 실제로 쓴 문장, 바로 쓸 문장 틀을 확인합니다.</li>
+<li><b>매주 월요일 03:00 KST 사전 갱신</b> — 이번 주 변화(Weekly Diff)와 지난 점검 대비 Before → After 점수 변화를 봅니다.</li>
+</ul>
+</section>
 
 <section id="check">
 <h2>내 상품 문구 점검</h2>
 <p class="sechint">상세페이지 첫 문장, 상품명, 블로그 원고, 쇼츠 대본을 그대로 붙여넣으세요. 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 바로 쓸 수 있는 문장 틀로 이어 드립니다.</p>
 {self.check_form(0)}
-<p class="sec-foot"><a class="more-link" href="{rel(0, "check/")}">점검 전용 페이지와 내 점검 기록 보기 →</a></p>
+<p class="sec-foot"><a class="more-link" href="{rel(0, "check/")}">점검 전용 페이지와 내 점검 기록 보기 →</a>
+ · <a class="more-link" href="{sample_check_url(0)}">샘플 문구로 점검 결과 바로 보기 (?sample=1) →</a></p>
+</section>
+
+<section id="insights">
+<h2>의외의 발견 — AI 6곳을 비교해야 보이는 것</h2>
+<p class="sechint">GenRank.com API v2로 받은 AI 답변 원문 {tot["answer_count"]}개를 6곳별로 나눠 다시 센 값입니다. 모든 숫자는 실제 응답에서 계산했고 검산 줄을 달았습니다. 브랜드 순위·점수는 다루지 않습니다.</p>
+{self.findings_html(0)}
+<p class="sec-foot"><a class="more-link" href="{rel(0, "insights/")}">의외의 발견 4가지와 AI 6곳 답변 스타일 표 전체 보기 →</a></p>
 </section>
 
 <section>
 <h2>이번 주 기준어 사전</h2>
-<p class="sechint">{esc(self.week)} 주 AI 답변 {tot["answer_count"]}개 원문에서 다시 센 결과입니다. 카테고리를 고르면 기준어 전체와 그 말이 쓰인 AI 문장을 볼 수 있습니다.</p>
+<p class="sechint">{esc(self.week)} 주 AI 답변 {tot["answer_count"]}개 원문에서 다시 센 결과입니다. 카테고리를 고르면 기준어 전체와 그 말이 쓰인 AI 문장을 볼 수 있습니다. 카테고리마다 GenRank.com 원문 카테고리 페이지로 이어지는 링크를 붙였습니다.</p>
 <ul class="catlist">{"".join(cats_html)}</ul>
 </section>
 
-<section>
-<h2>이번 주에 늘고 준 말</h2>
-<p class="sechint">지난주({esc(self.prev_week)}) 같은 질문의 답변과 비교 · 이번 주에 새로 측정한 질문은 비교에서 제외</p>
+<section id="weekly-diff">
+<h2>이번 주 변화 (Weekly Diff) — 새로 늘고 준 말</h2>
+<p class="sechint">지난주({esc(self.prev_week)}) 같은 질문의 답변과 비교 · 이번 주에 새로 측정한 질문은 비교에서 제외 · 매주 월요일 03:00 KST에 다시 계산됩니다.</p>
 <ul class="changes">{"".join(changes)}</ul>
+<p class="sec-foot"><a class="more-link" href="{rel(0, "check/")}#weekly-diff">점검 페이지에서 이번 주 새로 늘어난 말 보기 →</a></p>
+</section>
+
+<section id="automation">
+<h2>자동 갱신 — 매주 월요일 03:00 KST</h2>
+{self.automation_block(0)}
 </section>
 
 <section>
 <h2>이번 주 데이터에서</h2>
-<p class="sechint">GenRank가 저장한 AI 답변 원문과 인용 기록에서만 확인할 수 있는 사실입니다.</p>
+<p class="sechint">GenRank.com이 저장한 AI 답변 원문과 인용 기록에서만 확인할 수 있는 사실입니다.</p>
 <ul class="plain">{"".join(f"<li>{f}</li>" for f in facts)}</ul>
+<p class="sec-foot"><a class="more-link" href="{rel(0, "insights/")}">6곳별로 나눠 본 의외의 발견 더 보기 →</a></p>
 </section>
 
 <section>
@@ -316,14 +441,14 @@ class Site:
         self.og_jobs.append(("og/home.png", "AI는 상품을 이렇게 추천한다.", f"기준어 사전 + 상품 문구 점검 · {self.week} 주 · 출처: GenRank.com", "추천문법"))
         page = self.layout(
             title=f"추천문법 — AI 답변에 자주 나온 추천 기준어 사전과 상품 문구 점검",
-            desc=f"AI {self.surface_count}곳이 실제 답변에서 반복해 쓴 추천 기준어를 카테고리별 사전으로 모았습니다. 상품 문구를 붙여넣으면 그 말을 담았는지 3초 만에 점검합니다. {self.week} 주 측정, 출처: GenRank.com",
+            desc=f"스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, AI {self.surface_count}곳이 실제 답변에서 반복해 쓴 추천 기준어를 카테고리별 사전으로 확인하고 내 상품 문구를 3초 만에 점검합니다. {self.week} 주 측정, 출처: GenRank.com",
             path="", og="og/home.png", depth=0, active="home", body=body,
             jsonld=[{
                 "@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
                 "url": SITE_URL, "description": "AI 답변에 자주 나온 추천 기준어 사전과 상품 문구 점검",
                 "inLanguage": "ko",
             }],
-            scripts='\n<script src="assets/check-data.js"></script>\n<script src="assets/app.js"></script>',
+            scripts=self.scripts(0),
         )
         self.write("index.html", page, "1.0")
 
@@ -352,19 +477,25 @@ class Site:
                 else:
                     delta_html = f' · 지난주 {t["prev_answers"]}개 (같음)'
             quote_html = ""
+            gq = ""
             if t["quotes"]:
                 q0 = t["quotes"][0]
                 quote_html = (
                     f'<blockquote>{mark_pattern(q0["text"], pat)}'
-                    f'<cite>— ‘{esc(q0["qtext"])}’ AI 답변 · {esc(self.week)} 주</cite></blockquote>'
+                    f'<cite>— ‘{esc(q0["qtext"])}’ AI 답변 · {esc(self.week)} 주 · '
+                    f'<a href="{esc(genrank_q_url(q0["question"]))}" target="_blank" rel="noopener">GenRank.com 원문 질문 →</a></cite></blockquote>'
                 )
+                gq = genrank_q_url(q0["question"])
+            else:
+                gq = c["meta"]["genrank_url"]
             entries.append(
                 '<li class="entry">'
                 f'<p class="entry-head"><a class="word" href="{rel(depth, word_url(t["slug"]))}">{esc(t["term"])}</a><span class="pos">기준어</span></p>'
                 f'<p class="def">{esc(t["def"])}</p>'
                 f'<p class="use"><b>{c["answer_count"]}개 답변 중 {t["answers"]}개</b>에서 사용 · 모두 {t["mentions"]}회{delta_html}</p>'
                 + quote_html
-                + f'<a class="more" href="{rel(depth, word_url(t["slug"]))}">이 말이 쓰인 문장 {len(t["quotes"])}개 보기 →</a>'
+                + f'<p class="entry-links"><a class="more" href="{rel(depth, word_url(t["slug"]))}">이 말이 쓰인 문장 {len(t["quotes"])}개 보기 →</a>'
+                + f' <span class="sep">·</span> <a class="srclink" href="{esc(gq)}" target="_blank" rel="noopener">GenRank.com 원문 →</a></p>'
                 "</li>"
             )
 
@@ -399,7 +530,8 @@ class Site:
             q_items.append(
                 f'<li><a class="q" href="{rel(depth, q_url(q["slug"]))}">{esc(q["text"])}</a>'
                 f'<span class="num">답변 {q["answer_count"]}개 · 원문 {n(q["chars"])}자</span>'
-                f'<span class="sub">이 질문의 기준어 {len(q["terms"])}개</span></li>'
+                f'<span class="sub">이 질문의 기준어 {len(q["terms"])}개 · '
+                f'<a href="{esc(genrank_q_url(q["slug"]))}" target="_blank" rel="noopener">GenRank.com 원문 질문 →</a></span></li>'
             )
 
         brands = sorted(c["entities"], key=lambda e: e["name"])
@@ -409,7 +541,8 @@ class Site:
         bs = c["brand_stats"]
         brand_note = (
             f'이번 주 이 카테고리 답변에서 이름이 나온 브랜드 {bs["named_brands"]}개 중 {bs["single_question_brands"]}개는 '
-            f'한 질문에서만 나왔습니다. 아래 {len(brands)}개는 AI 문장이 확인된 브랜드만 가나다순으로 모은 것입니다.'
+            f'한 질문에서만 나왔습니다. 아래 {len(brands)}개는 AI 문장이 확인된 브랜드만 가나다순으로 모은 것입니다. '
+            '각 브랜드 페이지 아래에 GenRank.com 원문 브랜드 페이지 링크가 있습니다.'
         )
 
         body = f"""
@@ -436,14 +569,14 @@ class Site:
 
 <section>
 <h2>AI가 인용한 출처</h2>
-<p class="sechint">{esc(cit.get("week_start") or self.week)} 주 · 이 카테고리 AI 답변 {cit["answers"]}개 중 {cit["cited_answers"]}개가 최소 한 곳의 출처를 인용했습니다.</p>
+<p class="sechint">{esc(cit.get("week_start") or self.week)} 주 · 이 카테고리 AI 답변 {cit["answers"]}개 중 {cit["cited_answers"]}개가 최소 한 곳의 출처를 인용했습니다. · <a href="{esc(c["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank.com 원문 카테고리 →</a></p>
 <p class="cit-types"><span class="lbl">출처 유형</span> {types_line}</p>
 <ul class="plain">{dom_items}</ul>
 </section>
 
 <section>
 <h2>이 카테고리의 질문</h2>
-<p class="sechint">질문마다 주소가 따로 있습니다. 질문을 열면 그 질문에서 AI가 쓴 기준어와 답변 문장을 볼 수 있습니다.</p>
+<p class="sechint">질문마다 주소가 따로 있습니다. 질문을 열면 그 질문에서 AI가 쓴 기준어와 답변 문장을 볼 수 있고, 옆의 GenRank.com 원문 질문 링크로 원본 페이지를 열 수 있습니다.</p>
 <ul class="plain">{"".join(q_items)}</ul>
 </section>
 
@@ -515,7 +648,8 @@ class Site:
                 for qd in t["quotes"]:
                     quotes.append(
                         f'<li><p>{mark_pattern(qd["text"], pat)}</p>'
-                        f'<p class="src">— <a href="{rel(depth, q_url(qd["question"]))}">‘{esc(qd["qtext"])}’</a> AI 답변 · {esc(self.week)} 주</p></li>'
+                        f'<p class="src">— <a href="{rel(depth, q_url(qd["question"]))}">‘{esc(qd["qtext"])}’</a> AI 답변 · {esc(self.week)} 주 · '
+                        f'<a href="{esc(genrank_q_url(qd["question"]))}" target="_blank" rel="noopener">GenRank.com 원문 →</a></p></li>'
                     )
                 qs_with = [q for q in c["questions"] if any(x["slug"] == slug for x in q["terms"])]
                 q_items = []
@@ -523,7 +657,8 @@ class Site:
                     hit = next(x for x in q["terms"] if x["slug"] == slug)
                     q_items.append(
                         f'<li><a class="q" href="{rel(depth, q_url(q["slug"]))}">{esc(q["text"])}</a>'
-                        f'<span class="num">답변 {q["answer_count"]}개 중 {hit["answers"]}개 · {hit["mentions"]}회</span></li>'
+                        f'<span class="num">답변 {q["answer_count"]}개 중 {hit["answers"]}개 · {hit["mentions"]}회 · '
+                        f'<a href="{esc(genrank_q_url(q["slug"]))}" target="_blank" rel="noopener">GenRank.com 원문 →</a></span></li>'
                     )
                 forms_line = ""
                 others = [f for f in t["forms"] if f.lower() != t["term"].lower()]
@@ -536,7 +671,7 @@ class Site:
 <p class="kicker">{esc(label)} 기준어</p>
 <h2 style="font-size:1.6rem">{esc(t["term"])}</h2>
 <p class="lede">{esc(t["def"])}</p>
-<p class="dateline">{esc(self.week)} 주 · {esc(label)} AI 답변 {c["answer_count"]}개 중 <b>{t["answers"]}개</b>에서 사용({t["mentions"]}회){delta_html} · 출처: GenRank.com</p>
+<p class="dateline">{esc(self.week)} 주 · {esc(label)} AI 답변 {c["answer_count"]}개 중 <b>{t["answers"]}개</b>에서 사용({t["mentions"]}회){delta_html} · 출처: GenRank.com · <a href="{esc(c["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank.com {esc(label)} 카테고리 원문 →</a></p>
 {forms_line}
 </div>
 <h2 class="after-head">AI 답변이 이 말을 쓴 문장</h2>
@@ -598,7 +733,8 @@ class Site:
                 pats = {t["term"]: _term_pattern(t["forms"]) for t in c["terms"]}
                 term_items = "".join(
                     f'<li><a class="q" href="{rel(depth, word_url(x["slug"]))}"><span class="term">{esc(x["term"])}</span></a>'
-                    f'<span class="num">답변 {q["answer_count"]}개 중 {x["answers"]}개에서 사용 · {x["mentions"]}회</span></li>'
+                    f'<span class="num">답변 {q["answer_count"]}개 중 {x["answers"]}개에서 사용 · {x["mentions"]}회 · '
+                    f'<a href="{esc(genrank_q_url(q["slug"]))}" target="_blank" rel="noopener">GenRank.com 원문 →</a></span></li>'
                     for x in q["terms"]
                 )
                 hl = []
@@ -607,7 +743,8 @@ class Site:
                     txt = mark_pattern(h["text"], pat) if pat else esc(h["text"])
                     hl.append(
                         f'<li><p>{txt}</p>'
-                        f'<p class="src">— <a href="{rel(depth, word_url(h["slug"]))}">{esc(h["term"])}</a> 기준어 · 이 질문 AI 답변 · {esc(self.week)} 주</p></li>'
+                        f'<p class="src">— <a href="{rel(depth, word_url(h["slug"]))}">{esc(h["term"])}</a> 기준어 · 이 질문 AI 답변 · {esc(self.week)} 주 · '
+                        f'<a href="{esc(genrank_q_url(q["slug"]))}" target="_blank" rel="noopener">GenRank.com 원문 →</a></p></li>'
                     )
                 others = [x for j, x in enumerate(qs) if j != i][:6]
                 other_items = "".join(
@@ -644,7 +781,7 @@ class Site:
 </div>
 <section>
 <h2>AI가 이 질문에 쓴 기준어</h2>
-<p class="sechint">이 질문의 답변 {q["answer_count"]}개 중 몇 개에서 그 말이 나왔는지 셉니다.</p>
+<p class="sechint">이 질문의 답변 {q["answer_count"]}개 중 몇 개에서 그 말이 나왔는지 셉니다. 각 기준어 옆의 링크로 같은 질문의 GenRank.com 원문 페이지를 열 수 있습니다.</p>
 <ul class="plain">{term_items if term_items else "<li>이번 주 답변에서 기준어를 찾지 못했습니다.</li>"}</ul>
 </section>
 <section>
@@ -703,7 +840,8 @@ class Site:
                 pat = _entity_pattern(e["name"])
                 quotes = "".join(
                     f'<li><p>{mark_pattern(qd["text"], pat)}</p>'
-                    f'<p class="src">— <a href="{rel(depth, q_url(qd["question"]))}">‘{esc(qd["qtext"])}’</a> AI 답변 · {esc(self.week)} 주</p></li>'
+                    f'<p class="src">— <a href="{rel(depth, q_url(qd["question"]))}">‘{esc(qd["qtext"])}’</a> AI 답변 · {esc(self.week)} 주 · '
+                    f'<a href="{esc(genrank_q_url(qd["question"]))}" target="_blank" rel="noopener">GenRank.com 원문 질문 →</a></p></li>'
                     for qd in e["quotes"]
                 )
                 others = sorted([x for x in c["entities"] if x["slug"] != slug], key=lambda x: x["name"])
@@ -762,31 +900,42 @@ class Site:
 <div class="wrap">
 <div class="crumb"><a href="{rel(depth, "")}">사전</a> <span>›</span> 문구 점검</div>
 <div class="page-head">
-<p class="kicker">문구 점검</p>
+<p class="kicker">문구 점검 · 스마트스토어·쿠팡 신상품 올리기 직전 10초</p>
 <h1>상품 문구 점검</h1>
-<p class="lede">상세페이지 첫 문장, 상품명, 블로그 원고, 쇼츠 대본을 그대로 붙여넣으세요. 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 복사용 문장 틀로 이어 드립니다.</p>
-<p class="dateline">{esc(self.week)} 주 기준어 사전 · 출처: GenRank.com</p>
+<p class="lede">스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구를 최종 점검하세요. 상세페이지 첫 문장·상품명·블로그 원고·쇼츠 대본을 그대로 붙여넣으면 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 복사용 문장 틀로 이어 드립니다.</p>
+<p class="dateline">{esc(self.week)} 주 기준어 사전 · 출처: GenRank.com · <a href="{rel(depth, "")}#weekly-diff">이번 주 변화(Weekly Diff) 보기 →</a> · <a href="{rel(depth, "")}">카테고리별 기준어 사전</a></p>
 </div>
 <section>
-{self.check_form(1)}
+{self.check_form(depth)}
 </section>
-<section>
-<h2>내 점검 기록</h2>
-<p class="sechint">이 브라우저에만 저장됩니다(localStorage). 다른 기기나 서버로 보내지 않습니다.</p>
+<section id="history">
+<h2>내 점검 기록 — 이전 점검과 비교 (Before → After)</h2>
+<p class="sechint">이 브라우저에만 저장됩니다(localStorage). 다른 기기나 서버로 보내지 않습니다. 같은 카테고리로 다시 점검하면 이전 점수(Before)와 이번 점수(After)를 나란히 보여 드리고, 얼마나 달라졌는지 표시합니다. 이 기록은 같은 브라우저에서 재방문했을 때 이유가 됩니다.</p>
 <div id="chk-history" data-limit="12"></div>
 </section>
-<section>
-<h2>이번 주 새로 늘어난 말</h2>
-<p class="sechint">지난주({esc(self.prev_week)})와 비교해 답변 수가 가장 많이 늘어난 기준어입니다.</p>
+<section id="weekly-diff">
+<h2>이번 주 변화 (Weekly Diff) — 새로 늘어난 말</h2>
+<p class="sechint">지난주({esc(self.prev_week)})와 비교해 답변 수가 가장 많이 늘어난 기준어입니다. 매주 월요일 03:00 KST에 다시 계산됩니다. · <a href="{rel(depth, "")}#weekly-diff">홈의 이번 주 변화 전체 보기 →</a></p>
 <ul class="changes">{"".join(week_terms) if week_terms else "<li>지난주 비교 데이터가 없습니다.</li>"}</ul>
 </section>
-<div class="sec-foot"><a class="more-link" href="{rel(depth, "")}">카테고리별 기준어 사전 보기 →</a></div>
+<section>
+<h2>점검기가 안내하는 상태</h2>
+<ul class="plain">
+<li><b>빈 입력</b> — “점검할 상품 문구를 먼저 붙여넣어 주세요” 안내와 입력 칸 포커스 이동</li>
+<li><b>30,000자 초과</b> — 입력은 30,000자로 제한하고, 넘으면 알린 뒤 앞부분만 점검</li>
+<li><b>점검 중</b> — 버튼을 ‘점검 중…’으로 바꾸고 결과 영역에 로딩 문구 표시</li>
+<li><b>오류</b> — try/catch로 오류를 잡아 화면에 안내(새로고침 안내 문구 포함)</li>
+<li><b>기준어 데이터 로딩 실패</b> — <code>check-data.js</code> 로드 실패·지연 시 “기준어 데이터를 불러오지 못했습니다” 안내</li>
+<li><b>localStorage 차단</b> — 기록 저장이 막힌 브라우저에서는 대신 화면 안내를 보여 주고 이번 방문 동안만 기록 유지</li>
+</ul>
+</section>
+<div class="sec-foot"><a class="more-link" href="{rel(depth, "")}">카테고리별 기준어 사전 보기 →</a> · <a class="more-link" href="{rel(depth, "insights/")}">의외의 발견 보기 →</a></div>
 </div>
 """
-        self.og_jobs.append(("og/check.png", "상품 문구 점검", f"AI 답변에 자주 나온 기준어를 담았는지 3초 점검 · {self.week} 주 · 출처: GenRank.com", "문구 점검"))
+        self.og_jobs.append(("og/check.png", "상품 문구 점검", f"스마트스토어·쿠팡 신상품 올리기 직전 10초 · AI 기준어 3초 점검 · {self.week} 주 · 출처: GenRank.com", "문구 점검"))
         page = self.layout(
-            title=f"상품 문구 점검 — AI 추천 기준어를 담았는지 3초 확인 | {SITE_NAME}",
-            desc="상품 문구를 붙여넣으면 카테고리별 AI 추천 기준어를 담았는지 표시하고, 빠진 말은 실제 AI 문장과 문장 틀로 제안합니다. 브라우저 안에서만 처리, 출처: GenRank.com.",
+            title=f"상품 문구 점검 — AI 추천 기준어를 담았는지 3초 확인 (스마트스토어·쿠팡 신상품 올리기 직전) | {SITE_NAME}",
+            desc="스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구 최종 점검. 상품 문구를 붙여넣으면 카테고리별 AI 추천 기준어를 담았는지 표시하고, 빠진 말은 실제 AI 문장과 문장 틀로 제안합니다. 이전 점검과 Before → After 비교, 브라우저 안에서만 처리, 출처: GenRank.com.",
             path="check/", og="og/check.png", depth=depth, active="check", body=body,
             scripts=self.scripts(depth),
         )
@@ -813,15 +962,34 @@ class Site:
 </div>
 <div class="about">
 <section>
+<h2>이럴 때 엽니다 — 쓰는 순간</h2>
+<ul>
+<li><b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b> — 첫 문장이나 상품명을 붙여넣고 ‘기준어 점검’을 누르면 끝납니다.</li>
+<li><b>광고 집행 전 썸네일 문구 최종 점검</b> — 빠진 기준어와 AI가 실제로 쓴 문장, 바로 쓸 문장 틀을 확인합니다.</li>
+<li><b>매주 월요일 03:00 KST 사전 갱신</b> — 이번 주 변화(Weekly Diff)와 지난 점검 대비 Before → After 점수 변화를 봅니다.</li>
+</ul>
+</section>
+<section>
 <h2>무엇을 보여 주나</h2>
 <p>‘AI는 조명을 이렇게 추천한다’는 질문에서 출발했습니다. 순위 사이트는 누가 1위인지만 알려 주지만, AI 답변에는 <b>색온도·플리커·눈부심·밝기 조절</b>처럼 추천의 이유가 된 말이 반복해서 나옵니다. 추천문법은 그 말을 카테고리별 기준어로 정리하고, 그 말이 나온 답변 수와 실제 문장을 보여 줍니다.</p>
 <p>이번 주 범위: {len(self.cats)}개 카테고리 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · 기준어 {tot["term_count"]}개.</p>
 <ul>{cats_rows}</ul>
+<p>6곳의 답변을 나눠 세면 단어 사전만으로는 보이지 않는 사실이 나옵니다. <a href="{rel(depth, "insights/")}">의외의 발견 — AI 6곳을 비교해야 보이는 것</a>에서 4가지 숫자와 6곳 답변 스타일 표를 볼 수 있습니다.</p>
+</section>
+<section>
+<h2>GenRank.com 원문 연결</h2>
+<p>모든 카테고리·질문·기준어·브랜드 화면 옆에 GenRank.com 원문 페이지 링크를 붙였습니다. 쓰는 주소는 GenRank.com이 실제로 제공하는 아래 패턴만 사용하며, 데이터 스냅샷에 저장된 URL과 slug에서 만들었습니다.</p>
+<ul>
+<li>카테고리: <code>https://www.genrank.com/ko-kr/c/{{key}}</code> — 카테고리 페이지 첫 줄과 홈 카테고리 목록에 링크</li>
+<li>질문: <code>https://www.genrank.com/ko-kr/q/{{slug}}</code> — 질문 페이지 첫 줄, 기준어 카드의 예문 출처, 답변 문장 출처에 링크</li>
+<li>브랜드: <code>https://www.genrank.com/ko-kr/e/{{slug}}</code> — 브랜드 페이지 하단과 기준어 페이지에 링크</li>
+</ul>
+<p>예시: <a href="{esc(self.cats[0]["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank.com 조명 카테고리</a> · <a href="{esc(genrank_q_url("home-lighting-best-desk-lamp"))}" target="_blank" rel="noopener">‘눈 안 아픈 공부용 스탠드 추천해 줘’ 질문</a></p>
 </section>
 <section>
 <h2>데이터는 어디서 오나</h2>
 <p>모든 데이터는 <a href="{GENRANK}" target="_blank" rel="noopener">GenRank.com</a> 공개 API v2에서 가져옵니다. 측정 주는 GenRank의 주(일요일 00:00 KST 시작)를 따르며, 화면마다 측정 주와 ‘출처: GenRank.com’, 원본 페이지 링크를 적었습니다.</p>
-<p>측정 AI {self.surface_count}곳: {surf_line}. 이 서비스는 이 {self.surface_count}곳의 답변을 하나로 합친 말뭉치만 다루고, AI 서비스별 비교는 하지 않습니다.</p>
+<p>측정 AI {self.surface_count}곳: {surf_line}. 기준어 사전은 이 {self.surface_count}곳의 답변을 합친 말뭉치로 세고, 인사이트 페이지에서는 답변 길이·형식·같은 질문에서 6곳이 공통으로 쓴 기준어처럼 말과 스타일만 6곳별로 나눠 비교합니다. 브랜드 추천 순위·언급 비율 같은 점수는 만들지 않습니다.</p>
 <p>쓰는 API 경로:</p>
 <ul>
 <li><code>GET /questions/results</code> — 활성 질문의 AI 답변 원문·이름·인용 (기준어와 문장의 유일한 출처)</li>
@@ -840,7 +1008,7 @@ class Site:
 <h2>하지 않는 것</h2>
 <ul>
 <li>브랜드 순위·점수·등락 같은 지표를 보여 주지 않습니다. 브랜드 페이지에는 그 이름이 나온 AI 문장만 있습니다.</li>
-<li>AI 서비스별 추천 일치·불일치·편견 비교를 하지 않습니다. {self.surface_count}곳 답변을 합산한 말뭉치만 씁니다.</li>
+<li>AI 서비스별 브랜드 추천 일치·불일치 순위를 매기지 않습니다. 인사이트에서 6곳을 나눠 비교하는 것은 답변 길이·형식·같은 질문에 공통으로 나온 이름·기준어 사용 같은 말과 스타일뿐이며, 브랜드 언급 비율 같은 점수는 만들지 않습니다.</li>
 <li>‘AI가 추천하는 OO’처럼 품질을 단정하지 않습니다. ‘AI 답변에 자주 나온 표현’이라고만 씁니다.</li>
 <li>API를 브라우저에서 부르지 않습니다. 데이터는 주 1회 빌드에서만 갱신하고, API 키는 저장소 비밀값에만 있습니다.</li>
 </ul>
@@ -848,15 +1016,27 @@ class Site:
 <section>
 <h2>문구 점검은 내 브라우저 안에서</h2>
 <p>붙여넣은 상품 문구는 어떤 서버로도 보내지 않습니다. 브라우저에 내려받은 기준어 사전과 글자 그대로 비교합니다. 점검 기록은 내 브라우저의 localStorage에만 남고, 점검 페이지에서 지울 수 있습니다.</p>
+<p>빈 입력·30,000자 초과·점검 중·오류·기준어 데이터 로딩 실패·localStorage 차단을 화면에서 다룹니다. 데모 결과는 <a href="{sample_check_url(depth)}">/check/?sample=1</a>로 바로 열어볼 수 있습니다.</p>
 </section>
 <section>
-<h2>갱신</h2>
-<p>매주 월요일 아침에 새 주 답변으로 사전을 다시 세고 이 사이트를 갱신합니다. 측정 주 {esc(self.week)}, 지난주 {esc(self.prev_week)}, 데이터 갱신 {esc(self.gen_date)}, 방법론 v{esc(str(self.mv))}. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
+<h2>갱신 — 매주 월요일 03:00 KST</h2>
+{self.automation_block(depth)}
+<p>측정 주 {esc(self.week)}, 지난주 {esc(self.prev_week)}, 데이터 갱신 {esc(self.gen_date)}, 방법론 v{esc(str(self.mv))}. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
+</section>
+<section id="screens">
+<h2>화면 미리보기</h2>
+<p>패치 후 실제 사이트를 모바일 390×844 뷰포트로 캡처한 화면입니다. 문구 점검 결과는 <a href="{sample_check_url(depth)}">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
+<div class="shots">
+<figure><img src="{rel(depth, "screenshots/mobile-home.png")}" alt="390×844 모바일 홈 화면 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 홈 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-lighting.png")}" alt="390×844 모바일 조명 기준어 사전 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 조명 사전 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/check-result-mobile.png")}" alt="390×844 모바일 문구 점검 결과 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 문구 점검 결과 (390×844)</figcaption></figure>
+</div>
+<figure class="shot-wide"><img src="{rel(depth, "screenshots/check-result-desktop.png")}" alt="1440×900 데스크톱 문구 점검 결과 캡처" loading="lazy" width="1440" height="900"><figcaption>데스크톱 문구 점검 결과 (1440×900, /check/?sample=1)</figcaption></figure>
 </section>
 <section>
 <h2>출처와 라이선스</h2>
 <p>데이터 출처: <a href="{GENRANK}" target="_blank" rel="noopener">GenRank.com</a>. 이 사이트는 GenRank.com 개발 트랙 공모전(<a href="{CONTEST_URL}" target="_blank" rel="noopener">안내 페이지</a>) 출품작이며, GenRank와 별도로 운영되는 무료 도구입니다. 화면의 모든 데이터 옆에 측정 주와 원본 페이지 링크를 붙였습니다.</p>
-<p>이 서비스를 쓰면 알 수 있는 것: AI 답변에 자주 나온 말의 실제 빈도, 그 말이 쓰인 실제 문장, 카테고리별 출처 도메인, 주간 변화. 모두 GenRank가 저장한 답변 원문·인용 기록이 있어야만 나오는 사실입니다.</p>
+<p>이 서비스를 쓰면 알 수 있는 것: AI 답변에 자주 나온 말의 실제 빈도, 그 말이 쓰인 실제 문장, 카테고리별 출처 도메인, 주간 변화, 6곳 답변 스타일과 공통 이름 같은 의외의 발견. 모두 GenRank가 저장한 답변 원문·인용 기록이 있어야만 나오는 사실입니다.</p>
 </section>
 </div>
 </div>
@@ -864,10 +1044,182 @@ class Site:
         self.og_jobs.append(("og/about.png", "추천문법은 이렇게 만듭니다", f"데이터와 방법 · 출처: GenRank.com · {self.week} 주", "소개"))
         page = self.layout(
             title=f"소개와 데이터 출처 — {SITE_NAME}",
-            desc=f"추천문법이 쓰는 GenRank.com API 경로, 기준어를 세는 방법, 하지 않는 것, 개인정보 처리. {self.week} 주 데이터.",
+            desc=f"추천문법이 쓰는 GenRank.com API 경로, 기준어를 세는 방법, 하지 않는 것, 개인정보 처리, 화면 미리보기. {self.week} 주 데이터.",
             path="about/", og="og/about.png", depth=depth, active="about", body=body,
+            scripts=self.scripts(depth),
         )
         self.write("about/", page, "0.5")
+
+    # ======================================================================
+    # INSIGHTS page — 의외의 발견 (AI 6곳을 비교해야 보이는 것)
+    # ======================================================================
+    def build_insights_page(self):
+        depth = 1
+        ins = self.insights
+        if not ins:
+            body = '<div class="wrap"><div class="page-head"><h1>의외의 발견</h1><p class="lede">이번 주 인사이트 데이터가 아직 없습니다.</p></div></div>'
+            page = self.layout(title=f"의외의 발견 — {SITE_NAME}", desc="AI 6곳을 비교해야 보이는 것.",
+                               path="insights/", og="og/home.png", depth=depth, active="insights", body=body,
+                               scripts=self.scripts(depth))
+            self.write("insights/", page, "0.8")
+            return
+        tot = ins["totals"]
+        surf = " · ".join(
+            f'{esc(s["name"])}({esc(s.get("provider") or "")})' for s in ins.get("surfaces", [])
+        )
+        cat_links = " · ".join(
+            f'<a href="{esc(c["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank.com {esc(c["category"]["label"])} →</a>'
+            for c in self.cats
+        )
+        # top term per category
+        top_rows = []
+        for c in self.cats:
+            if not c["terms"]:
+                continue
+            t0 = c["terms"][0]
+            top_rows.append(
+                f'<li><a href="{rel(depth, cat_url(c["category"]["key"]))}">{esc(c["category"]["label"])}</a> — '
+                f'<a href="{rel(depth, word_url(t0["slug"]))}"><b>‘{esc(t0["term"])}’</b></a> '
+                f'{t0["answers"]}/{c["answer_count"]}개 답변 · 모두 {t0["mentions"]}회 · '
+                f'<a href="{esc(c["meta"]["genrank_url"])}" target="_blank" rel="noopener">GenRank.com 원문 →</a></li>'
+            )
+
+        # extras
+        extras_html = []
+        for e in ins.get("extras", []):
+            links = " · ".join(
+                f'<a href="{esc(l["url"])}" target="_blank" rel="noopener">{esc(l["label"])} →</a>'
+                for l in e.get("links", [])
+            )
+            extras_html.append(
+                f'<div class="extra"><h3>{esc(e["label"])}</h3>'
+                f'<p class="extra-head">{esc(e["headline"])}</p>'
+                f'<p>{esc(e["detail"])}</p>'
+                f'<p class="finding-links">{links}</p></div>'
+            )
+
+        # overall model style table
+        models = sorted(ins.get("overall_models", []), key=lambda x: -x["avg_chars"])
+        model_head = "".join(
+            f'<th scope="col">{esc(m["name"])}<span class="th-sub">{esc(m.get("provider") or "")}</span></th>'
+            for m in models
+        )
+        def row(label, key, fmt=str):
+            cells = "".join(f'<td>{esc(fmt(m.get(key)))}</td>' for m in models)
+            return f'<tr><th scope="row">{esc(label)}</th>{cells}</tr>'
+        style_table = (
+            '<div class="table-wrap"><table class="data-table">'
+            f'<thead><tr><th scope="col">AI 6곳</th>{model_head}</tr></thead><tbody>'
+            + row("답변 수", "answers")
+            + row("평균 길이(자)", "avg_chars", lambda v: f"{int(v):,}")
+            + row("중앙값(자)", "median_chars", lambda v: f"{int(v):,}")
+            + row("최단~최장(자)", "min_chars", lambda v: "")  # replaced below
+            + row("답변당 인용 수", "avg_citations", lambda v: f"{v}")
+            + row("표(|) 답변 수", "table_answers", lambda v: f"{v} / 35")
+            + row("답변당 이름 수", "avg_entities", lambda v: f"{v}")
+            + '</tbody></table></div>'
+        )
+        # build the min~max row manually (needs two keys)
+        minmax_cells = "".join(f'<td>{int(m["min_chars"]):,}~{int(m["max_chars"]):,}</td>' for m in models)
+        style_table = style_table.replace(
+            '<tr><th scope="row">최단~최장(자)</th>' + '<td></td>' * len(models) + '</tr>',
+            '<tr><th scope="row">최단~최장(자)</th>' + minmax_cells + '</tr>',
+        )
+
+        # per-category top terms × 6 models
+        percat = []
+        for ci in ins.get("categories", []):
+            terms = ci.get("top_terms", [])[:6]
+            if not terms:
+                continue
+            mnames = [m["name"] for m in (ins.get("overall_models", []))]
+            head = "".join(f'<th scope="col">{esc(nm)}</th>' for nm in mnames)
+            rows = []
+            for t in terms:
+                cells = "".join(f'<td>{t["by_model"].get(nm, 0)}</td>' for nm in mnames)
+                rows.append(
+                    f'<tr><th scope="row"><a href="{rel(depth, word_url(t["slug"]))}">{esc(t["term"])}</a></th>'
+                    f'{cells}<td><b>{t["answers"]}</b>/{ci["answer_count"]}</td></tr>'
+                )
+            percat.append(
+                f'<details class="cat-table"><summary>{esc(ci["label"])} — 상위 기준어 {len(terms)}개 × AI 6곳 사용 답변 수 '
+                f'(<a href="{esc(ci["genrank_url"])}" target="_blank" rel="noopener" onclick="event.stopPropagation()">GenRank.com 원문 →</a>)</summary>'
+                '<div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">기준어</th>'
+                f'{head}<th scope="col">합계 답변</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+                f'<p class="calc">각 셀은 그 AI가 {ci["label"]} 질문 답변 중 이 말을 쓴 답변 수 · 합계는 6곳 합산 · 원문 {ci["answer_count"]}개</p></details>'
+            )
+
+        body = f"""
+<div class="wrap">
+<div class="crumb"><a href="{rel(depth, "")}">사전</a> <span>›</span> 의외의 발견</div>
+<div class="page-head">
+<p class="kicker">의외의 발견 · AI {ins["surface_count"]}곳을 비교해야 보이는 것</p>
+<h1>AI 답변을 하나로 합치면 안 보이는 것</h1>
+<p class="lede">GenRank.com API v2로 받은 AI 답변 원문 {tot["answers"]}개(질문 {tot["questions"]}개 × AI {ins["surface_count"]}곳)를 6곳별로 나눠 다시 셌습니다. 모든 숫자는 실제 응답에서 계산했고, 각 발견에 검산 줄을 달았습니다. 브랜드 순위·점수는 다루지 않습니다.</p>
+<p class="dateline">{esc(self.week)} 주 측정 · 출처: GenRank.com · 측정 AI: {surf} · <a href="{GENRANK}" target="_blank" rel="noopener">GenRank.com</a></p>
+</div>
+
+<section>
+<h2>의외의 발견 4가지</h2>
+<p class="sechint">각 발견의 ‘GenRank.com 원문’ 링크를 누르면 같은 숫자가 나오는 원본 카테고리·질문 페이지가 열립니다.</p>
+{self.findings_html(depth, full=True)}
+</section>
+
+<section>
+<h2>숫자 더 보기</h2>
+{"".join(extras_html)}
+</section>
+
+<section>
+<h2>이번 주 4개 카테고리 1위 기준어</h2>
+<p class="sechint">6곳 답변을 합쳐 가장 많이 쓰인 말(답변 수 기준)입니다. 카테고리와 기준어를 누르면 해당 페이지로, 옆 링크로 GenRank.com 원문을 열 수 있습니다.</p>
+<ul class="plain">{"".join(top_rows)}</ul>
+</section>
+
+<section>
+<h2>AI 6곳 답변 스타일 비교</h2>
+<p class="sechint">같은 {tot["questions"]}개 질문에 대한 6곳의 답변({tot["answers"]}개)을 비교했습니다. 길이·인용·표 사용·이름 수는 모두 GenRank API 응답의 원문 글자에셔 셌습니다. 브랜드 추천 순위나 점수는 아닙니다.</p>
+{style_table}
+</section>
+
+<section>
+<h2>카테고리별 상위 기준어 × AI 6곳</h2>
+<p class="sechint">접어 둔 표를 열면 각 기준어가 AI 6곳에서 몇 개 답변에 나왔는지 보입니다. 같은 말을 어느 AI가 더 자주 쓰는지 볼 수 있습니다.</p>
+{"".join(percat)}
+</section>
+
+<section>
+<h2>어떻게 셌나</h2>
+<ul class="plain">
+<li><b>기준어별 사용 답변 수</b> — <code>GET /questions/results</code>의 응답별 <code>response_text</code>를 AI별로 나눠, <code>lib/lexicons/*.json</code>의 표기 변형을 <code>lib/keywords.py</code>로 찾은 답변 수입니다. 기준어 사전의 합계와 같은 원문·같은 규칙을 씁니다.</li>
+<li><b>질문×이름 쌍</b> — 같은 응답의 <code>entities</code>에서 중복을 제거한 뒤, 그 질문의 응답 6곳 중 몇 곳이 같은 이름을 댔는지를 셌습니다(914쌍). 브랜드 순위·점수는 고기하지 않았습니다.</li>
+<li><b>답변 길이·형식</b> — <code>response_text</code>의 글자 수를 AI별로 평균·중간값을 냈고, 표는 응답에 <code>|</code>가 4개 이상인 경우, 인용 수는 응답별 <code>citations</code> 길이입니다.</li>
+<li><b>조명 ‘루멘’</b> — 마크다운을 벗긴 원문에서 <code>루멘</code> 또는 단어 경계 <code>lm</code>을 찾은 답변 수(4/48)입니다.</li>
+<li><b>원문 링크</b> — 카테고리·질문·브랜드 주소는 GenRank.com 원문 페이지 패턴(/ko-kr/c/, /ko-kr/q/, /ko-kr/e/)으로, 데이터 스냅샷에 있는 slug만 사용했습니다.</li>
+</ul>
+<p class="rule-note">AI {ins["surface_count"]}곳의 답변은 각 AI 서비스가 만든 것으로 사실과 다를 수 있으며 GenRank.com의 의견이나 추천이 아닙니다. 이 페이지의 숫자는 {esc(self.week)} 주 측정 원문 기준이며, 매주 월요일 03:00 KST에 다시 계산됩니다.</p>
+</section>
+
+<section>
+<h2>원문 바로가기</h2>
+<p class="words-inline">{cat_links}</p>
+{self.automation_block(depth)}
+</section>
+</div>
+"""
+        self.og_jobs.append(("og/insights.png", "AI 6곳을 비교해야 보이는 것", f"의외의 발견 4가지 · AI 답변 {tot['answers']}개를 6곳별로 다시 셈 · 출처: GenRank.com", "의외의 발견"))
+        page = self.layout(
+            title=f"의외의 발견 — AI 6곳을 비교해야 보이는 것 | {SITE_NAME}",
+            desc=f"AI 답변 {tot['answers']}개를 6곳별로 나눠 센 의외의 발견: 선크림 1위 기준어 ‘백탁’, 침구 1위 ‘세탁’, 같은 질문 6곳 공통 이름 3쌍, AI 답변 길이 4.4배. {self.week} 주 측정, 출처: GenRank.com.",
+            path="insights/", og="og/insights.png", depth=depth, active="insights", body=body,
+            jsonld=[{
+                "@context": "https://schema.org", "@type": "Article",
+                "headline": "의외의 발견 — AI 6곳을 비교해야 보이는 것",
+                "inLanguage": "ko", "isBasedOn": GENRANK,
+            }],
+            scripts=self.scripts(depth),
+        )
+        self.write("insights/", page, "0.8")
 
     # ======================================================================
     # assets, 404, sitemap, robots
@@ -924,7 +1276,7 @@ class Site:
 <p class="kicker">404</p>
 <h1>페이지를 찾을 수 없습니다</h1>
 <p class="lede">주소가 바뀌었거나 없는 기준어입니다. 아래에서 다시 찾아보세요.</p>
-<p class="dateline"><a href="{rel(0, "")}">기준어 사전으로 가기 →</a> · <a href="{rel(0, "check/")}">문구 점검</a></p>
+<p class="dateline"><a href="{rel(0, "")}">기준어 사전으로 가기 →</a> · <a href="{rel(0, "insights/")}">의외의 발견</a> · <a href="{rel(0, "check/")}">문구 점검</a></p>
 </div>
 </div>
 """
@@ -956,6 +1308,11 @@ class Site:
         if (OUT / "og").exists():
             shutil.rmtree(og_backup, ignore_errors=True)
             shutil.copytree(OUT / "og", og_backup)
+        shots_src = ROOT / "screenshots"
+        shots_backup = ROOT / ".shots_backup"
+        if (OUT / "screenshots").exists():
+            shutil.rmtree(shots_backup, ignore_errors=True)
+            shutil.copytree(OUT / "screenshots", shots_backup)
         if OUT.exists():
             shutil.rmtree(OUT)
         OUT.mkdir(parents=True)
@@ -967,9 +1324,20 @@ class Site:
         self.build_entities()
         self.build_check()
         self.build_about()
+        self.build_insights_page()
         self.build_assets()
         self.build_404()
         self.build_sitemap()
+        # screenshots: repo-root screenshots/ is the source of truth; keep docs/screenshots in sync
+        dst_shots = OUT / "screenshots"
+        if shots_src.exists():
+            shutil.rmtree(dst_shots, ignore_errors=True)
+            shutil.copytree(shots_src, dst_shots)
+        elif shots_backup.exists():
+            shutil.copytree(shots_backup, dst_shots)
+        shutil.rmtree(shots_backup, ignore_errors=True)
+        if dst_shots.exists():
+            print(f"screenshots: {len(list(dst_shots.glob('*')))} files copied to docs/screenshots/")
         # OG images (skipped silently if no Korean font is available — existing files stay)
         try:
             import og

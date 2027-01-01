@@ -23,6 +23,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 
 import genrank  # noqa: E402
+import insights as ins  # noqa: E402
 import keywords as kw  # noqa: E402
 
 TYPE_LABEL = {
@@ -106,7 +107,8 @@ def _answers_of(result: dict) -> list[dict]:
     return out
 
 
-def build_category(key: str, src: Source, week: str, prev_week: str, ancestors_of: dict, label: str | None = None) -> dict:
+def build_category(key: str, src: Source, week: str, prev_week: str, ancestors_of: dict, label: str | None = None,
+                   insight_sink: list | None = None) -> dict:
     lex = load_lexicon(key)
     qd = src.get(f"/categories/{key}/questions", {"limit": 200}, cache_name=f"questions_{key}.json")
     cat_meta = qd.get("category") or {}
@@ -364,6 +366,19 @@ def build_category(key: str, src: Source, week: str, prev_week: str, ancestors_o
             "single_question_brands": sum(1 for qs in ent_qs.values() if len(qs) == 1),
         },
     }
+    if insight_sink is not None:
+        insight_sink.append(
+            {
+                "key": key,
+                "label": snap["category"]["label"],
+                "genrank_url": snap["meta"]["genrank_url"],
+                "results": results,
+                "questions": [{"slug": q["slug"], "text": q["text"]} for q in questions_out],
+                "terms": terms_out,
+                "answer_count": snap["answer_count"],
+                "question_count": snap["question_count"],
+            }
+        )
     return snap
 
 
@@ -410,8 +425,9 @@ def main() -> None:
     (snap_dir / "categories").mkdir(parents=True, exist_ok=True)
 
     manifest_cats = []
+    insight_inputs: list = []
     for k in keys:
-        snap = build_category(k, src, week, prev_week, ancestors_of, labels.get(k))
+        snap = build_category(k, src, week, prev_week, ancestors_of, labels.get(k), insight_sink=insight_inputs)
         genrank.save_json(snap_dir / "categories" / f"{k}.json", snap)
         top_terms = snap["terms"][:3]
         riser = snap["weekly"]["risers"][0] if snap["weekly"]["risers"] else None
@@ -455,6 +471,12 @@ def main() -> None:
         },
     }
     genrank.save_json(snap_dir / "manifest.json", manifest)
+    # Cross-surface findings (only computable while the raw answers are in hand)
+    models_list = models.get("models") or []
+    insights_data = ins.build_insights(insight_inputs, models_list, week, prev_week)
+    insights_data["generated_at"] = now_kst()
+    genrank.save_json(snap_dir / "insights.json", insights_data)
+    print(f"insights: {len(insights_data.get('findings', []))} findings · {len(insights_data.get('extras', []))} extras")
     print(f"week {week} (prev {prev_week}) · {src.calls} API calls")
 
 
