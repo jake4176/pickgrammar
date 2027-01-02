@@ -32,8 +32,8 @@ CONTEST_URL = "https://www.genrank.com/ko-kr/contest"
 REPO_URL = "https://github.com/jake4176/pickgrammar"
 ACTIONS_URL = f"{REPO_URL}/actions"
 WEEKLY_WORKFLOW_URL = f"{REPO_URL}/actions/workflows/weekly.yml"
-WEEKLY_RUN_URL = f"{REPO_URL}/actions/runs/52422448737"
-WEEKLY_RUN_LABEL = "2026-12-29 10:07 KST · weekly-update run #52422448737 (workflow_dispatch)"
+WEEKLY_RUN_URL = f"{REPO_URL}/actions/runs/53109278887"
+WEEKLY_RUN_LABEL = "2027-01-01 16:50 KST · weekly-update run #53109278887 (workflow_dispatch)"
 WEEKLY_BADGE_URL = f"{REPO_URL}/actions/workflows/weekly.yml/badge.svg"
 SCHEDULE_TEXT = "매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`)"
 CHECK_SAMPLE_URL = "check/?sample=1"
@@ -223,32 +223,67 @@ class Site:
             f'\n<script src="{rel(depth, "assets/app.js")}"></script>'
         )
 
-    def check_form(self, depth: int, default_cat: str | None = None) -> str:
+    def check_form(self, depth: int, default_cat: str | None = None, hero: bool = False) -> str:
         opts = []
+        chips = []
         for c in self.cats:
             k = c["category"]["key"]
+            label = c["category"]["label"]
             sel = " selected" if default_cat == k else ""
-            opts.append(f'<option value="{esc(k)}"{sel}>{esc(c["category"]["label"])} — 기준어 {len(c["terms"])}개</option>')
+            opts.append(f'<option value="{esc(k)}"{sel}>{esc(label)} — 기준어 {len(c["terms"])}개</option>')
+            pressed = "true" if default_cat == k else "false"
+            chips.append(
+                f'<button type="button" class="chip" data-cat-choice="{esc(k)}" aria-pressed="{pressed}">{esc(label)}</button>'
+            )
         root = "../" * depth
         sample_href = sample_check_url(depth)
+        placeholder = "예: 침실 무드등 추천 — 3000K 전구색으로 은은하게, 플리커프리 설계로 눈이 편안합니다."
+        if hero:
+            # v3 첫 화면(above the fold): 미니 입력창 + 원클릭 카테고리 칩 + [3초 점검하기] / [샘플 결과 바로 보기]
+            form_head = (
+                '<label class="hidden" for="chk-text">상품 문구</label>'
+                '<textarea id="chk-text" name="text" rows="3" maxlength="30000" aria-describedby="chk-count" '
+                f'placeholder="{esc(placeholder)}"></textarea>'
+                '<p class="charcount" id="chk-count" aria-live="polite">0 / 30,000자</p>'
+                '<div class="cat-chips" role="group" aria-label="카테고리 원클릭 선택">' + "".join(chips) + "</div>"
+                f'<select id="chk-cat" name="cat" aria-label="카테고리" class="hidden">{"".join(opts)}</select>'
+                '<div class="checker-row hero-cta">'
+                '<button class="btn" id="chk-submit" type="submit" data-idle="3초 점검하기">3초 점검하기</button>'
+                f'<a class="btn btn-outline" href="{sample_href}">샘플 결과 바로 보기 →</a>'
+                "</div>"
+            )
+            note = (
+                '<p class="note">붙여넣은 문구는 서버로 보내지 않습니다. 브라우저 안에서만 기준어와 비교하고, '
+                '빠진 기준어를 넣은 <b>개선 문구(After)</b>도 브라우저 안 규칙으로 바로 만듭니다(외부 API 호출 0). '
+                '점검 기록은 이 브라우저(localStorage)에만 남습니다. 빈 입력·30,000자 초과·오류·저장소 차단은 화면에 안내가 나옵니다.</p>'
+            )
+        else:
+            form_head = (
+                '<label class="hidden" for="chk-text">상품 문구</label>'
+                '<textarea id="chk-text" name="text" rows="5" maxlength="30000" aria-describedby="chk-count" '
+                f'placeholder="{esc(placeholder)}"></textarea>'
+                '<p class="charcount" id="chk-count" aria-live="polite">0 / 30,000자</p>'
+                '<div class="checker-row">'
+                f'<select id="chk-cat" name="cat" aria-label="카테고리">{"".join(opts)}</select>'
+                '<button class="btn" id="chk-submit" type="submit" data-idle="기준어 점검">기준어 점검</button>'
+                f'<a class="sample-link" href="{sample_href}">데모 결과 바로 보기 →</a>'
+                "</div>"
+            )
+            note = (
+                '<p class="note">붙여넣은 문구는 서버로 보내지 않습니다. 브라우저 안에서만 비교하고, 점검 기록은 이 브라우저(localStorage)에만 남습니다. '
+                '점검은 내려받은 기준어 데이터로 글자 비교만 하므로 네트워크 요청을 기다리지 않습니다. '
+                '빠진 기준어를 넣은 개선 문구(After) 초안도 브라우저 안 규칙으로 바로 만듭니다(외부 API 호출 0). '
+                '빈 입력·30,000자 초과·오류·저장소 차단은 화면에 안내가 나옵니다.</p>'
+            )
         return (
-            f'<form id="chk-form" class="checker" data-base="{root}" data-max="30000" novalidate>'
-            '<label class="hidden" for="chk-text">상품 문구</label>'
-            '<textarea id="chk-text" name="text" rows="5" maxlength="30000" aria-describedby="chk-count" '
-            'placeholder="예: 침실 무드등 추천 — 3000K 전구색으로 은은하게, 플리커프리 설계로 눈이 편안합니다."></textarea>'
-            '<p class="charcount" id="chk-count" aria-live="polite">0 / 30,000자</p>'
-            '<div class="checker-row">'
-            f'<select id="chk-cat" name="cat" aria-label="카테고리">{"".join(opts)}</select>'
-            '<button class="btn" id="chk-submit" type="submit">기준어 점검</button>'
-            f'<a class="sample-link" href="{sample_href}">데모 결과 바로 보기 →</a>'
-            "</div></form>"
+            f'<form id="chk-form" class="checker{" hero-checker" if hero else ""}" data-base="{root}" data-max="30000" novalidate>'
+            + form_head
+            + "</form>"
             '<div id="chk-error" class="error" role="alert" hidden></div>'
             '<div id="chk-result" class="result" aria-live="polite" hidden></div>'
             '<noscript><p class="error">이 점검기는 자바스크립트로 브라우저 안에서만 동작합니다. 브라우저 설정에서 자바스크립트를 허용한 뒤 새로고침해 주세요. 기준어 사전은 자바스크립트 없이도 볼 수 있습니다.</p></noscript>'
-            '<p class="note">붙여넣은 문구는 서버로 보내지 않습니다. 브라우저 안에서만 비교하고, 점검 기록은 이 브라우저(localStorage)에만 남습니다. '
-            '점검은 내려받은 기준어 데이터로 글자 비교만 하므로 네트워크 요청을 기다리지 않습니다. '
-            f'빈 입력·30,000자 초과·오류·저장소 차단은 화면에 안내가 나옵니다.</p>'
-            '<p class="note\" id="storage-note" hidden></p>'
+            + note
+            + '<p class="note" id="storage-note" hidden></p>'
         )
 
     def findings_html(self, depth: int, full: bool = False) -> str:
@@ -374,29 +409,22 @@ class Site:
 
         body = f"""
 <div class="wrap">
-<div class="page-head">
-<p class="kicker">기준어 사전 · 문구 점검</p>
+<section class="hero" id="top">
+<p class="kicker">기준어 사전 · 문구 점검 · {esc(self.week)} 주 측정</p>
 <h1>AI는 상품을 이렇게 추천한다.</h1>
-<p class="lede">AI {self.surface_count}곳이 실제 답변에서 반복해 쓰는 ‘추천 이유 표현’을 카테고리별 사전으로 모았습니다. <b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b>, <b>광고 집행 전 썸네일 문구 최종 점검</b>에 내 상품 문구를 붙여넣으면 그 말을 담았는지 바로 확인합니다.</p>
-<p class="dateline">{esc(self.week)} 주 측정 · 출처: GenRank.com · 카테고리 {len(self.cats)}개 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · <a href="{rel(0, "about/")}">데이터와 방법</a> · <a href="{ACTIONS_URL}" target="_blank" rel="noopener">자동 갱신 기록</a></p>
+<p class="hero-sub">문구를 붙여넣고 카테고리를 고른 뒤 <b>3초</b>면 끝. 빠진 기준어를 넣은 <b>개선 문구(After)</b> 초안까지 자동으로 만들어 드립니다.</p>
 <p id="week-note" class="week-note hidden" data-text="지난 방문 이후 새 주({self.week} 주)의 사전이 갱신됐습니다. 아래 ‘이번 주 변화(Weekly Diff)’부터 확인하세요."></p>
-</div>
+{self.check_form(0, hero=True)}
+<p class="hero-meta">출처: GenRank.com · 카테고리 {len(self.cats)}개 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · 기준어 {tot["term_count"]}개 · <a href="#about-tool">이 도구는 무엇인가 ↓</a> · <a href="{rel(0, "about/")}">데이터와 방법</a></p>
+</section>
 
 <section id="moments">
 <h2>이럴 때 엽니다</h2>
 <ul class="moments">
-<li><b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b> — 첫 문장이나 상품명을 붙여넣고 카테고리를 고른 뒤 ‘기준어 점검’을 누릅니다.</li>
+<li><b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b> — 첫 문장이나 상품명을 붙여넣고 카테고리를 고른 뒤 ‘3초 점검하기’를 누릅니다. 결과에서 빠진 기준어를 넣은 <b>개선 문구(After) 초안</b>까지 바로 받습니다.</li>
 <li><b>광고 집행 전 썸네일 문구 최종 점검</b> — 빠진 기준어와 AI가 실제로 쓴 문장, 바로 쓸 문장 틀을 확인합니다.</li>
 <li><b>매주 월요일 03:00 KST 사전 갱신</b> — 이번 주 변화(Weekly Diff)와 지난 점검 대비 Before → After 점수 변화를 봅니다.</li>
 </ul>
-</section>
-
-<section id="check">
-<h2>내 상품 문구 점검</h2>
-<p class="sechint">상세페이지 첫 문장, 상품명, 블로그 원고, 쇼츠 대본을 그대로 붙여넣으세요. 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 바로 쓸 수 있는 문장 틀로 이어 드립니다.</p>
-{self.check_form(0)}
-<p class="sec-foot"><a class="more-link" href="{rel(0, "check/")}">점검 전용 페이지와 내 점검 기록 보기 →</a>
- · <a class="more-link" href="{sample_check_url(0)}">샘플 문구로 점검 결과 바로 보기 (?sample=1) →</a></p>
 </section>
 
 <section id="insights">
@@ -412,6 +440,17 @@ class Site:
 <ul class="catlist">{"".join(cats_html)}</ul>
 </section>
 
+<section id="screens-v3">
+<h2>화면 미리보기 — v3 모바일 390×844</h2>
+<p class="sechint">v3 사이트를 헤드리스 Chrome으로 <b>390×844 모바일 뷰포트</b>(2배 해상도 780×1688px)와 <b>1440×900 데스크톱 뷰포트</b>(2배 해상도 2880×1800px)에서 캡처한 화면입니다. 문구 점검 결과는 <a href="{sample_check_url(0)}">?sample=1</a>로 바로 열 수 있습니다.</p>
+<div class="shots-v3">
+<figure><img src="screenshots/mobile-home-v3.png" alt="390×844 모바일 홈 v3 — 첫 화면 미니 문구 입력창과 3초 점검하기 버튼" width="780" height="1688"><figcaption>모바일 홈 v3 (390×844) — 첫 화면 즉시 행동형 미니 점검 상자</figcaption></figure>
+<figure><img src="screenshots/mobile-check-after-v3.png" alt="390×844 모바일 문구 점검 v3 — Before → After 개선 문구 초안" width="780" height="1688"><figcaption>모바일 문구 점검 v3 (390×844) — Before → After 자동 문구 보강기</figcaption></figure>
+<figure><img src="screenshots/mobile-lighting-v3.png" alt="390×844 모바일 조명 기준어 사전 v3" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v3 (390×844)</figcaption></figure>
+</div>
+<figure class="shot-v3"><img src="screenshots/desktop-check-after-v3.png" alt="1440×900 데스크톱 문구 점검 v3 — Before → After 비교와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v3 (1440×900, /check/?sample=1) — Before → After 비교와 「다음 행동」 카드</figcaption></figure>
+</section>
+
 <section id="weekly-diff">
 <h2>이번 주 변화 (Weekly Diff) — 새로 늘고 준 말</h2>
 <p class="sechint">지난주({esc(self.prev_week)}) 같은 질문의 답변과 비교 · 이번 주에 새로 측정한 질문은 비교에서 제외 · 매주 월요일 03:00 KST에 다시 계산됩니다.</p>
@@ -422,6 +461,12 @@ class Site:
 <section id="automation">
 <h2>자동 갱신 — 매주 월요일 03:00 KST</h2>
 {self.automation_block(0)}
+</section>
+
+<section id="about-tool">
+<h2>추천문법은 무엇인가</h2>
+<p class="lede">AI {self.surface_count}곳이 실제 답변에서 반복해 쓰는 ‘추천 이유 표현’을 카테고리별 사전으로 모았습니다. <b>스마트스토어·쿠팡 신상품 제목·상세페이지 올리기 직전 10초</b>, <b>광고 집행 전 썸네일 문구 최종 점검</b>에 내 상품 문구를 붙여넣으면 그 말을 담았는지 바로 확인하고, 빠진 기준어를 넣은 개선 문구(After) 초안까지 받습니다.</p>
+<p class="dateline">{esc(self.week)} 주 측정 · 출처: GenRank.com · 카테고리 {len(self.cats)}개 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · <a href="{rel(0, "about/")}">데이터와 방법</a> · <a href="{ACTIONS_URL}" target="_blank" rel="noopener">자동 갱신 기록</a></p>
 </section>
 
 <section>
@@ -902,7 +947,7 @@ class Site:
 <div class="page-head">
 <p class="kicker">문구 점검 · 스마트스토어·쿠팡 신상품 올리기 직전 10초</p>
 <h1>상품 문구 점검</h1>
-<p class="lede">스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구를 최종 점검하세요. 상세페이지 첫 문장·상품명·블로그 원고·쇼츠 대본을 그대로 붙여넣으면 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 복사용 문장 틀로 이어 드립니다.</p>
+<p class="lede">스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구를 최종 점검하세요. 상세페이지 첫 문장·상품명·블로그 원고·쇼츠 대본을 그대로 붙여넣으면 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 복사용 문장 틀로 이어 드립니다. 점검 결과는 빠진 기준어 상위 5개를 넣은 <b>개선 문구(After) 초안</b>과 기준어 수 변화(예: 6/20 → 12/20, +6)를 먼저 보여 주고, 아래 「다음 행동」 카드에서 <b>빠진 기준어만 복사 · 개선 문구 복사 · 상세페이지 적용 체크리스트 복사 · GenRank 원문 답변 비교</b>로 바로 이어집니다.</p>
 <p class="dateline">{esc(self.week)} 주 기준어 사전 · 출처: GenRank.com · <a href="{rel(depth, "")}#weekly-diff">이번 주 변화(Weekly Diff) 보기 →</a> · <a href="{rel(depth, "")}">카테고리별 기준어 사전</a></p>
 </div>
 <section>
@@ -927,6 +972,8 @@ class Site:
 <li><b>오류</b> — try/catch로 오류를 잡아 화면에 안내(새로고침 안내 문구 포함)</li>
 <li><b>기준어 데이터 로딩 실패</b> — <code>check-data.js</code> 로드 실패·지연 시 “기준어 데이터를 불러오지 못했습니다” 안내</li>
 <li><b>localStorage 차단</b> — 기록 저장이 막힌 브라우저에서는 대신 화면 안내를 보여 주고 이번 방문 동안만 기록 유지</li>
+<li><b>Before → After 자동 문구 보강</b> — 빠진 기준어 상위 5개를 AI 답변을 참고해 만든 문장 틀로 붙인 개선 문구 초안을 브라우저 안 규칙으로 생성(외부 API 호출 0). 기준어 수 변화(6/20 → 12/20, +6), 새로 담긴 기준어 강조, 「개선 문구(After) 복사」 버튼</li>
+<li><b>다음 행동 카드</b> — ① 빠진 기준어만 복사 ② 개선 문구(After) 복사 ③ 상세페이지 적용 체크리스트 복사 ④ GenRank 원문 답변 비교하러 가기(카테고리 실제 원문 링크)</li>
 </ul>
 </section>
 <div class="sec-foot"><a class="more-link" href="{rel(depth, "")}">카테고리별 기준어 사전 보기 →</a> · <a class="more-link" href="{rel(depth, "insights/")}">의외의 발견 보기 →</a></div>
@@ -935,7 +982,7 @@ class Site:
         self.og_jobs.append(("og/check.png", "상품 문구 점검", f"스마트스토어·쿠팡 신상품 올리기 직전 10초 · AI 기준어 3초 점검 · {self.week} 주 · 출처: GenRank.com", "문구 점검"))
         page = self.layout(
             title=f"상품 문구 점검 — AI 추천 기준어를 담았는지 3초 확인 (스마트스토어·쿠팡 신상품 올리기 직전) | {SITE_NAME}",
-            desc="스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구 최종 점검. 상품 문구를 붙여넣으면 카테고리별 AI 추천 기준어를 담았는지 표시하고, 빠진 말은 실제 AI 문장과 문장 틀로 제안합니다. 이전 점검과 Before → After 비교, 브라우저 안에서만 처리, 출처: GenRank.com.",
+            desc="스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구 최종 점검. 상품 문구를 붙여넣으면 카테고리별 AI 추천 기준어를 담았는지 표시하고, 빠진 기준어를 넣은 개선 문구(After) 초안을 브라우저 안 규칙으로 바로 만듭니다. 빠진 기준어만 복사·개선 문구 복사·상세페이지 적용 체크리스트 복사·GenRank 원문 답변 비교, 이전 점검과 Before → After 비교, 출처: GenRank.com.",
             path="check/", og="og/check.png", depth=depth, active="check", body=body,
             scripts=self.scripts(depth),
         )
@@ -1016,6 +1063,7 @@ class Site:
 <section>
 <h2>문구 점검은 내 브라우저 안에서</h2>
 <p>붙여넣은 상품 문구는 어떤 서버로도 보내지 않습니다. 브라우저에 내려받은 기준어 사전과 글자 그대로 비교합니다. 점검 기록은 내 브라우저의 localStorage에만 남고, 점검 페이지에서 지울 수 있습니다.</p>
+<p>점검 결과는 빠진 기준어 상위 5개를 AI 답변을 참고해 만든 문장 틀(template)로 이어 붙인 <b>개선 문구(After) 초안</b>과 기준어 수 변화(예: 6/20 → 12/20, +6)를 바로 보여 줍니다. 이 보강은 전부 브라우저 안 규칙으로 만들며 외부 API를 부르지 않습니다. 결과 아래 「다음 행동」 카드의 빠진 기준어만 복사·개선 문구 복사·상세페이지 적용 체크리스트 복사·GenRank 원문 답변 비교 링크로 바로 이어집니다.</p>
 <p>빈 입력·30,000자 초과·점검 중·오류·기준어 데이터 로딩 실패·localStorage 차단을 화면에서 다룹니다. 데모 결과는 <a href="{sample_check_url(depth)}">/check/?sample=1</a>로 바로 열어볼 수 있습니다.</p>
 </section>
 <section>
@@ -1024,14 +1072,14 @@ class Site:
 <p>측정 주 {esc(self.week)}, 지난주 {esc(self.prev_week)}, 데이터 갱신 {esc(self.gen_date)}, 방법론 v{esc(str(self.mv))}. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
 </section>
 <section id="screens">
-<h2>화면 미리보기</h2>
-<p>패치 후 실제 사이트를 모바일 390×844 뷰포트로 캡처한 화면입니다. 문구 점검 결과는 <a href="{sample_check_url(depth)}">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
+<h2>화면 미리보기 — v3</h2>
+<p>v3 사이트를 헤드리스 Chrome으로 390×844 모바일 뷰포트와 1440×900 데스크톱 뷰포트에서 캡처한 화면입니다(2배 해상도). 문구 점검 결과는 <a href="{sample_check_url(depth)}">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
 <div class="shots">
-<figure><img src="{rel(depth, "screenshots/mobile-home.png")}" alt="390×844 모바일 홈 화면 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 홈 (390×844)</figcaption></figure>
-<figure><img src="{rel(depth, "screenshots/mobile-lighting.png")}" alt="390×844 모바일 조명 기준어 사전 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 조명 사전 (390×844)</figcaption></figure>
-<figure><img src="{rel(depth, "screenshots/check-result-mobile.png")}" alt="390×844 모바일 문구 점검 결과 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 문구 점검 결과 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-home-v3.png")}" alt="390×844 모바일 홈 v3 화면 캡처 — 첫 화면 미니 점검 상자" width="780" height="1688"><figcaption>모바일 홈 v3 — 첫 화면 미니 점검 상자 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-check-after-v3.png")}" alt="390×844 모바일 문구 점검 v3 화면 캡처 — Before → After 개선 문구" width="780" height="1688"><figcaption>모바일 문구 점검 v3 — Before → After 개선 문구 초안 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-lighting-v3.png")}" alt="390×844 모바일 조명 기준어 사전 v3 화면 캡처" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v3 (390×844)</figcaption></figure>
 </div>
-<figure class="shot-wide"><img src="{rel(depth, "screenshots/check-result-desktop.png")}" alt="1440×900 데스크톱 문구 점검 결과 캡처" loading="lazy" width="1440" height="900"><figcaption>데스크톱 문구 점검 결과 (1440×900, /check/?sample=1)</figcaption></figure>
+<figure class="shot-wide"><img src="{rel(depth, "screenshots/desktop-check-after-v3.png")}" alt="1440×900 데스크톱 문구 점검 v3 캡처 — Before → After 비교와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v3 (1440×900, /check/?sample=1) — Before → After 비교와 「다음 행동」 카드</figcaption></figure>
 </section>
 <section>
 <h2>출처와 라이선스</h2>
@@ -1243,12 +1291,14 @@ class Site:
                 })
             cats.append({
                 "key": c["category"]["key"], "name": c["category"]["label"],
+                "genrank_url": c["meta"].get("genrank_url") or GENRANK,
                 "answer_count": c["answer_count"], "prev_answer_count": c["prev_answer_count"],
                 "terms": terms,
             })
         data = {
             "week": self.week, "prevWeek": self.prev_week,
             "generatedAt": self.manifest.get("generated_at"),
+            "site": SITE_URL,
             "cats": cats,
         }
         (assets / "check-data.js").write_text(
