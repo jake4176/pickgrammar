@@ -87,22 +87,23 @@
 <section>
 <h2>문구 점검은 내 브라우저 안에서</h2>
 <p>붙여넣은 상품 문구는 어떤 서버로도 보내지 않습니다. 브라우저에 내려받은 기준어 사전과 글자 그대로 비교합니다. 점검 기록은 내 브라우저의 localStorage에만 남고, 점검 페이지에서 지울 수 있습니다.</p>
+<p>점검 결과는 빠진 기준어 상위 5개를 AI 답변을 참고해 만든 문장 틀(template)로 이어 붙인 <b>개선 문구(After) 초안</b>과 기준어 수 변화(예: 6/20 → 12/20, +6)를 바로 보여 줍니다. 이 보강은 전부 브라우저 안 규칙으로 만들며 외부 API를 부르지 않습니다. 결과 아래 「다음 행동」 카드의 빠진 기준어만 복사·개선 문구 복사·상세페이지 적용 체크리스트 복사·GenRank 원문 답변 비교 링크로 바로 이어집니다.</p>
 <p>빈 입력·30,000자 초과·점검 중·오류·기준어 데이터 로딩 실패·localStorage 차단을 화면에서 다룹니다. 데모 결과는 <a href="../check/?sample=1">/check/?sample=1</a>로 바로 열어볼 수 있습니다.</p>
 </section>
 <section>
 <h2>갱신 — 매주 월요일 03:00 KST</h2>
-<div class="automation"><p class="auto-badge"><span class="stamp">AUTO</span> GitHub Actions · <code>.github/workflows/weekly.yml</code></p><p>자동 갱신 일정: <b>매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`)</b>. 정기 실행 때마다 GenRank API v2에서 새 주의 답변을 받아 기준어 사전과 이 사이트(정적 HTML)를 자동으로 다시 만듭니다.</p><p>최근 성공 실행: <b>2026-12-29 10:07 KST · weekly-update run #52422448737 (workflow_dispatch)</b> <a href="https://github.com/jake4176/pickgrammar/actions/runs/52422448737" target="_blank" rel="noopener">실행 로그 보기 →</a> · <a href="https://github.com/jake4176/pickgrammar/actions" target="_blank" rel="noopener">Actions 전체 기록 →</a> · <a href="https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml" target="_blank" rel="noopener">workflow 파일 →</a></p><p>새 주가 되면 홈의 <a href="../#weekly-diff">이번 주 변화(Weekly Diff)</a>와 <a href="../check/">문구 점검</a>의 이전 점검 비교(Before → After)가 달라집니다.</p></div>
-<p>측정 주 2026-12-27, 지난주 2026-12-20, 데이터 갱신 2027-01-01, 방법론 v. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
+<div class="automation"><p class="auto-badge"><span class="stamp">AUTO</span> GitHub Actions · <code>.github/workflows/weekly.yml</code></p><p>자동 갱신 일정: <b>매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`)</b>. 정기 실행 때마다 GenRank API v2에서 새 주의 답변을 받아 기준어 사전과 이 사이트(정적 HTML)를 자동으로 다시 만듭니다.</p><p>최근 성공 실행: <b>2027-01-01 16:50 KST · weekly-update run #53109278887 (workflow_dispatch)</b> <a href="https://github.com/jake4176/pickgrammar/actions/runs/53109278887" target="_blank" rel="noopener">실행 로그 보기 →</a> · <a href="https://github.com/jake4176/pickgrammar/actions" target="_blank" rel="noopener">Actions 전체 기록 →</a> · <a href="https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml" target="_blank" rel="noopener">workflow 파일 →</a></p><p>새 주가 되면 홈의 <a href="../#weekly-diff">이번 주 변화(Weekly Diff)</a>와 <a href="../check/">문구 점검</a>의 이전 점검 비교(Before → After)가 달라집니다.</p></div>
+<p>측정 주 2026-12-27, 지난주 2026-12-20, 데이터 갱신 2027-01-02, 방법론 v. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
 </section>
 <section id="screens">
-<h2>화면 미리보기</h2>
-<p>패치 후 실제 사이트를 모바일 390×844 뷰포트로 캡처한 화면입니다. 문구 점검 결과는 <a href="../check/?sample=1">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
+<h2>화면 미리보기 — v3</h2>
+<p>v3 사이트를 헤드리스 Chrome으로 390×844 모바일 뷰포트와 1440×900 데스크톱 뷰포트에서 캡처한 화면입니다(2배 해상도). 문구 점검 결과는 <a href="../check/?sample=1">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
 <div class="shots">
-<figure><img src="../screenshots/mobile-home.png" alt="390×844 모바일 홈 화면 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 홈 (390×844)</figcaption></figure>
-<figure><img src="../screenshots/mobile-lighting.png" alt="390×844 모바일 조명 기준어 사전 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 조명 사전 (390×844)</figcaption></figure>
-<figure><img src="../screenshots/check-result-mobile.png" alt="390×844 모바일 문구 점검 결과 캡처" loading="lazy" width="390" height="844"><figcaption>모바일 문구 점검 결과 (390×844)</figcaption></figure>
+<figure><img src="../screenshots/mobile-home-v3.png" alt="390×844 모바일 홈 v3 화면 캡처 — 첫 화면 미니 점검 상자" width="780" height="1688"><figcaption>모바일 홈 v3 — 첫 화면 미니 점검 상자 (390×844)</figcaption></figure>
+<figure><img src="../screenshots/mobile-check-after-v3.png" alt="390×844 모바일 문구 점검 v3 화면 캡처 — Before → After 개선 문구" width="780" height="1688"><figcaption>모바일 문구 점검 v3 — Before → After 개선 문구 초안 (390×844)</figcaption></figure>
+<figure><img src="../screenshots/mobile-lighting-v3.png" alt="390×844 모바일 조명 기준어 사전 v3 화면 캡처" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v3 (390×844)</figcaption></figure>
 </div>
-<figure class="shot-wide"><img src="../screenshots/check-result-desktop.png" alt="1440×900 데스크톱 문구 점검 결과 캡처" loading="lazy" width="1440" height="900"><figcaption>데스크톱 문구 점검 결과 (1440×900, /check/?sample=1)</figcaption></figure>
+<figure class="shot-wide"><img src="../screenshots/desktop-check-after-v3.png" alt="1440×900 데스크톱 문구 점검 v3 캡처 — Before → After 비교와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v3 (1440×900, /check/?sample=1) — Before → After 비교와 「다음 행동」 카드</figcaption></figure>
 </section>
 <section>
 <h2>출처와 라이선스</h2>
@@ -113,7 +114,7 @@
 </div>
 
 </main>
-<footer><div class="wrap"><p class="src-line">출처: GenRank.com — AI 답변 원문과 인용 데이터</p><p>측정 주 2026-12-27(일요일 시작 주) · 지난주 2026-12-20 · 데이터 갱신 2027-01-01 · 방법론 v · AI 6곳 답변 합산 말뭉치</p><p class="auto-line">자동 갱신: 매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`) · <a href="https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml" target="_blank" rel="noopener">weekly.yml</a> · <a href="https://github.com/jake4176/pickgrammar/actions/runs/52422448737" target="_blank" rel="noopener">최근 성공 실행</a> · <a href="https://github.com/jake4176/pickgrammar/actions" target="_blank" rel="noopener">Actions 기록</a></p><p class="gr-links">GenRank.com 원문: <a href="https://www.genrank.com/ko-kr/c/products-home-lighting" target="_blank" rel="noopener">GenRank 조명</a> · <a href="https://www.genrank.com/ko-kr/c/products-home-bedding" target="_blank" rel="noopener">GenRank 침구·타월</a> · <a href="https://www.genrank.com/ko-kr/c/products-home-air" target="_blank" rel="noopener">GenRank 공기청정기·냉난방</a> · <a href="https://www.genrank.com/ko-kr/c/products-beauty-suncare" target="_blank" rel="noopener">GenRank 선케어·자외선 차단</a></p><p>이 서비스는 브랜드 순위·점수를 다루지 않습니다. AI 답변에 자주 나온 표현과 그 말이 쓰인 문장만 보여 줍니다.</p><nav aria-label="바닥글 메뉴"><a href="../">기준어 사전</a><a href="../insights/">의외의 발견</a><a href="../check/">문구 점검</a><a href="../about/">소개와 데이터 출처</a><a href="https://www.genrank.com/ko-kr/contest" target="_blank" rel="noopener">GenRank 개발 트랙 공모전</a><a href="https://github.com/jake4176/pickgrammar" target="_blank" rel="noopener">GitHub 저장소</a></nav></div></footer>
+<footer><div class="wrap"><p class="src-line">출처: GenRank.com — AI 답변 원문과 인용 데이터</p><p>측정 주 2026-12-27(일요일 시작 주) · 지난주 2026-12-20 · 데이터 갱신 2027-01-02 · 방법론 v · AI 6곳 답변 합산 말뭉치</p><p class="auto-line">자동 갱신: 매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`) · <a href="https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml" target="_blank" rel="noopener">weekly.yml</a> · <a href="https://github.com/jake4176/pickgrammar/actions/runs/53109278887" target="_blank" rel="noopener">최근 성공 실행</a> · <a href="https://github.com/jake4176/pickgrammar/actions" target="_blank" rel="noopener">Actions 기록</a></p><p class="gr-links">GenRank.com 원문: <a href="https://www.genrank.com/ko-kr/c/products-home-lighting" target="_blank" rel="noopener">GenRank 조명</a> · <a href="https://www.genrank.com/ko-kr/c/products-home-bedding" target="_blank" rel="noopener">GenRank 침구·타월</a> · <a href="https://www.genrank.com/ko-kr/c/products-home-air" target="_blank" rel="noopener">GenRank 공기청정기·냉난방</a> · <a href="https://www.genrank.com/ko-kr/c/products-beauty-suncare" target="_blank" rel="noopener">GenRank 선케어·자외선 차단</a></p><p>이 서비스는 브랜드 순위·점수를 다루지 않습니다. AI 답변에 자주 나온 표현과 그 말이 쓰인 문장만 보여 줍니다.</p><nav aria-label="바닥글 메뉴"><a href="../">기준어 사전</a><a href="../insights/">의외의 발견</a><a href="../check/">문구 점검</a><a href="../about/">소개와 데이터 출처</a><a href="https://www.genrank.com/ko-kr/contest" target="_blank" rel="noopener">GenRank 개발 트랙 공모전</a><a href="https://github.com/jake4176/pickgrammar" target="_blank" rel="noopener">GitHub 저장소</a></nav></div></footer>
 <script src="../assets/check-data.js" onerror="window.__pgDataError=true"></script>
 <script src="../assets/app.js"></script>
 </body>

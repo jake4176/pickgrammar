@@ -1,6 +1,13 @@
 /* 추천문법 — 문구 점검 위젯 (전부 브라우저 안에서 처리, 서버 전송 없음)
  *
- * 상태 처리
+ * v3 추가
+ *  - Before → After 자동 문구 보강기: 빠진 기준어 상위 5개를 AI 답변을 참고해 만든 문장 틀(template)로 붙여
+ *    개선 문구 초안(After)을 규칙으로 즉시 생성(외부 API·서버 호출 0), 기준어 수 변화와
+ *    새로 담긴 기준어 강조, 「개선 문구(After) 복사」 버튼
+ *  - 「다음 행동」 액션 카드: 빠진 기준어만 복사 · 개선 문구 복사 · 체크리스트 복사 · GenRank 원문 링크
+ *  - 홈 첫 화면 미니 점검 상자: 원클릭 카테고리 칩 + 3초 점검하기 / 샘플 결과 바로 보기
+ *
+ * 상태 처리 (v2 유지)
  *  - 빈 입력 / 2자 미만      → 안내 문구 + 입력 칸 포커스
  *  - 30,000자 초과           → 앞부분 30,000자만 점검하고 결과에 알림
  *  - 점검 중                 → 버튼 '점검 중…', 결과 영역 로딩 문구, aria-busy
@@ -12,11 +19,12 @@
 (function () {
   "use strict";
 
-  var DATA = window.PICKGRAMMAR || { cats: [], week: "", prevWeek: "" };
+  var DATA = window.PICKGRAMMAR || { cats: [], week: "", prevWeek: "", site: "" };
   var LS_HIST = "pickgrammar_checks_v1";
   var LS_WEEK = "pickgrammar_last_week";
   var LS_CAT = "pickgrammar_cat";
   var MAX_CHARS = 30000;
+  var MAX_BOOST = 5;
   var GENRANK = "https://www.genrank.com/ko-kr";
   var SAMPLES = {
     "1": {
@@ -69,6 +77,9 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
   }
+  function escAttr(s) {
+    return escHtml(s).replace(/\r\n|\r|\n/g, "&#10;");
+  }
   function escRe(s) {
     return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   }
@@ -88,32 +99,44 @@
     var m = text.match(re);
     return m ? m.length : 0;
   }
-  function highlight(text, regs) {
+  /* 문자 위치별 강조 구간(겹치면 합침). beforeSet이 있으면 거기 없는 기준어는 '새 기준어' 표시 */
+  function collectMarks(text, list, beforeSet) {
     var marks = [];
-    regs.forEach(function (re) {
-      var m;
+    list.forEach(function (r) {
+      var re = r.re;
       re.lastIndex = 0;
+      var m;
       while ((m = re.exec(text)) !== null) {
         if (m[0].length === 0) { re.lastIndex++; continue; }
-        marks.push([m.index, m.index + m[0].length]);
+        var isNew = !!(beforeSet && !beforeSet[r.term.slug]);
+        marks.push({ s: m.index, e: m.index + m[0].length, nw: isNew });
       }
     });
-    if (!marks.length) return escHtml(text);
-    marks.sort(function (a, b) { return a[0] - b[0] || b[1] - a[1]; });
+    marks.sort(function (a, b) { return a.s - b.s || b.e - a.e; });
     var merged = [];
     marks.forEach(function (m) {
       var last = merged[merged.length - 1];
-      if (last && m[0] <= last[1]) { last[1] = Math.max(last[1], m[1]); }
-      else merged.push([m[0], m[1]]);
+      if (last && m.s <= last.e) {
+        last.e = Math.max(last.e, m.e);
+        last.nw = last.nw || m.nw;
+      } else merged.push({ s: m.s, e: m.e, nw: m.nw });
     });
+    return merged;
+  }
+  function renderMarked(text, marks) {
+    if (!marks.length) return escHtml(text);
     var out = "", pos = 0;
-    merged.forEach(function (m) {
-      out += escHtml(text.slice(pos, m[0]));
-      out += "<mark>" + escHtml(text.slice(m[0], m[1])) + "</mark>";
-      pos = m[1];
+    marks.forEach(function (m) {
+      out += escHtml(text.slice(pos, m.s));
+      out += '<mark' + (m.nw ? ' class="new"' : "") + ">" + escHtml(text.slice(m.s, m.e)) + "</mark>";
+      pos = m.e;
     });
     out += escHtml(text.slice(pos));
     return out;
+  }
+  function highlight(text, regs) {
+    var list = regs.map(function (re, i) { return { re: re, term: { slug: "__" + i } }; });
+    return renderMarked(text, collectMarks(text, list, null));
   }
   function catByKey(key) {
     for (var i = 0; i < DATA.cats.length; i++) if (DATA.cats[i].key === key) return DATA.cats[i];
@@ -130,6 +153,9 @@
     if (d > 0) return '<span class="h-delta up">+' + d + "</span>";
     if (d < 0) return '<span class="h-delta down">−' + Math.abs(d) + "</span>";
     return '<span class="h-delta same">±0</span>';
+  }
+  function byAnswers(a, b) {
+    return ((b.term && b.term.answers) || 0) - ((a.term && a.term.answers) || 0);
   }
 
   /* ---------- error / loading UI ---------- */
@@ -158,8 +184,72 @@
     return { included: included, missing: missing, total: cat.terms.length };
   }
 
-  function renderResult(box, cat, rawText, res, base, week, prev, truncated) {
+  /* ---------- v3: Before → After 자동 문구 보강기 (규칙 기반 · 서버/API 호출 없음) ----------
+   * 빠진 기준어를 AI 답변 수가 많은 순으로 최대 5개 고르고, 각 기준어의 문장 틀(template)을
+   * 원문 뒤에 붙인 개선 문구 초안(After)을 만든 뒤 같은 규칙으로 다시 센다. */
+  function topMissing(res) {
+    return res.missing.slice().sort(byAnswers).slice(0, MAX_BOOST);
+  }
+  function buildAfter(cat, text, res) {
+    if (!res.missing.length) {
+      return { text: text, res: res, picks: [], added: [], delta: 0 };
+    }
+    var picks = [];
+    var missing = res.missing.slice().sort(byAnswers);
+    for (var i = 0; i < missing.length && picks.length < MAX_BOOST; i++) {
+      var r = missing[i];
+      var tpl = (r.term.template || "").trim();
+      if (!tpl) continue;
+      var re = r.re;
+      re.lastIndex = 0;
+      if (!re.test(tpl)) continue;   /* 문장 틀이 그 기준어를 실제로 담고 있을 때만 */
+      picks.push(r);
+    }
+    if (!picks.length) return null;
+    var sentences = picks.map(function (r) { return r.term.template.trim(); });
+    var afterText = text.replace(/\s+$/, "") + "\n" + sentences.join(" ");
+    var afterRes = check(cat, afterText);
+    var beforeSet = {};
+    res.included.forEach(function (r) { beforeSet[r.term.slug] = true; });
+    var added = afterRes.included.filter(function (r) { return !beforeSet[r.term.slug]; });
+    return {
+      text: afterText,
+      res: afterRes,
+      picks: picks,
+      added: added,
+      delta: afterRes.included.length - res.included.length
+    };
+  }
+
+  /* ---------- v3: 상세페이지 적용 체크리스트 (복사용 텍스트) ---------- */
+  function buildChecklist(cat, res, after, week, site) {
+    var inc = res.included.slice(0, 8).map(function (r) { return r.term.term; }).join(", ") || "(없음)";
+    var missCount = Math.min(res.missing.length, MAX_BOOST);
+    var mis = res.missing.slice().sort(byAnswers).slice(0, MAX_BOOST).map(function (r) { return r.term.term; }).join(", ") || "(없음)";
+    var afterLine = "3. 개선 문구(After) 초안을 상세페이지 첫 문단에 반영";
+    if (after && after.delta > 0) {
+      afterLine += " — 기준어 " + res.included.length + "/" + res.total + " → " + after.res.included.length + "/" + after.res.total + " (+" + after.delta + ")";
+    }
+    return [
+      "[추천문법] " + cat.name + " 상세페이지 적용 체크리스트 (" + week + " 주 · 출처: GenRank.com)",
+      "1. 지금 담긴 기준어(" + res.included.length + "개) 유지: " + inc,
+      "2. 우선 넣을 빠진 기준어(" + missCount + "개): " + mis,
+      afterLine,
+      "4. 내 상품에 실제로 해당하는 말만 남기고 과장·허위 표현은 삭제",
+      "5. 상품명·썸네일·상세 첫 문단에 같은 기준어를 한 번씩 반복",
+      "6. 다시 점검: " + (site || "") + "check/?c=" + cat.key
+    ].join("\n");
+  }
+
+  function deltaText(d) {
+    if (d > 0) return "+" + d;
+    if (d < 0) return "−" + Math.abs(d);
+    return "±0";
+  }
+
+  function renderResult(box, cat, rawText, res, base, week, prev, truncated, site) {
     var text = norm(rawText);
+    var after = buildAfter(cat, text, res);
     var html = "";
     if (truncated) {
       html += '<p class="warn">입력이 ' + MAX_CHARS.toLocaleString() + '자를 넘어 앞부분 ' + MAX_CHARS.toLocaleString() + "자만 점검했습니다.</p>";
@@ -169,15 +259,48 @@
 
     if (prev) {
       var d = res.included.length - prev.included;
-      var dTxt = d > 0 ? "+" + d : (d < 0 ? "−" + Math.abs(d) : "±0");
-      html += '<p class="diff"><span class="diff-label">Before → After</span> 이전 점검(' + escHtml(fmtWhen(prev.at)) + ", " + escHtml(prev.catName) + ") <b>" +
+      html += '<p class="diff"><span class="diff-label">이전 점검 → 이번 점검</span> 이전 점검(' + escHtml(fmtWhen(prev.at)) + ", " + escHtml(prev.catName) + ") <b>" +
         prev.included + " / " + prev.total + "</b> → 이번 점검 <b>" + res.included.length + " / " + res.total + "</b> " +
-        '<span class="' + (d > 0 ? "up" : (d < 0 ? "down" : "same")) + '">' + dTxt + "</span></p>";
+        '<span class="' + (d > 0 ? "up" : (d < 0 ? "down" : "same")) + '">' + deltaText(d) + "</span></p>";
     } else {
       html += '<p class="diff first">첫 점검입니다. 같은 카테고리로 한 번 더 점검하면 이전 점수(Before)와 이번 점수(After)를 비교해 달라진 점수를 보여 드립니다.</p>';
     }
 
-    html += '<div class="proof" aria-label="표시한 내 문구">' + highlight(text, res.included.map(function (r) { return r.re; })) + "</div>";
+    /* ---- v3: Before → After 자동 문구 보강기 (1클릭 비교) ---- */
+    var afterText = text;
+    if (after) {
+      afterText = after.text;
+      var beforeSet = {};
+      res.included.forEach(function (r) { beforeSet[r.term.slug] = true; });
+      var beforeMarks = collectMarks(text, res.included, null);
+      var afterMarks = collectMarks(after.text, after.res.included, beforeSet);
+      var addedChips = after.added.map(function (r) {
+        return '<a class="chip-new" href="' + wordHref(base, r.term.slug) + '">' + escHtml(r.term.term) + "</a>";
+      }).join("");
+      var deltaCls = after.delta > 0 ? "up" : (after.delta < 0 ? "down" : "same");
+      html +=
+        '<div class="boost" id="chk-boost">' +
+          '<p class="boost-kicker">Before → After 자동 문구 보강</p>' +
+          '<p class="boost-title">빠진 기준어 ' + after.picks.length + '개를 넣은 개선 문구 초안</p>' +
+          '<p class="boost-score"><span class="bs">기준어 <b>' + res.included.length + " / " + res.total + '</b> → <b class="after-n">' + after.res.included.length + " / " + after.res.total + '</b> <span class="boost-delta ' + deltaCls + '">' + deltaText(after.delta) + '</span></span>' +
+          '<span class="boost-how">브라우저 안 규칙 · 외부 API 호출 0</span></p>' +
+          '<div class="compare">' +
+            '<div class="cmp-col"><p class="cmp-label">Before — 내가 쓴 문구</p><div class="proof">' + renderMarked(text, beforeMarks) + "</div></div>" +
+            '<div class="cmp-col"><p class="cmp-label">After — 개선 문구 초안 <span class="cmp-key"><mark class="new">새 기준어</mark></span></p><div class="proof after">' + renderMarked(after.text, afterMarks) + "</div></div>" +
+          "</div>" +
+          (addedChips ? '<p class="boost-added"><span class="lbl">새로 담긴 말</span> ' + addedChips + "</p>" : "") +
+          '<div class="boost-actions">' +
+            '<button type="button" class="btn copy-after" data-copy="' + escAttr(after.text) + '"><span class="btn-label" data-idle="개선 문구(After) 복사">개선 문구(After) 복사</span></button>' +
+            '<span class="boost-note">AI 답변을 참고해 만든 문장 틀을 규칙으로 이어 붙인 초안입니다. 내 상품에 실제로 해당하는 말만 남기고 다듬어 쓰세요.</span>' +
+          "</div>" +
+        "</div>";
+    } else {
+      html +=
+        '<div class="boost all-done" id="chk-boost">' +
+          '<p class="boost-kicker">Before → After 자동 문구 보강</p>' +
+          '<p class="boost-full">기준어 ' + res.total + "개를 모두 담았습니다. 더 넣을 빠진 기준어가 없습니다.</p>" +
+        "</div>";
+    }
 
     html += "<h3>담긴 말</h3>";
     if (res.included.length) {
@@ -208,13 +331,37 @@
         }
         if (t.template) {
           html += '<div class="tpl"><p><span class="tpl-label">문장 틀</span>' + escHtml(t.template) + "</p>" +
-            '<button type="button" class="copy-btn" data-copy="' + escHtml(t.template) + '">복사</button></div>';
+            '<button type="button" class="copy-btn" data-copy="' + escAttr(t.template) + '">복사</button></div>';
         }
         html += "</div>";
       });
     } else {
       html += '<p class="empty">빠진 기준어가 없습니다. 이 문구는 이번 주 사전의 말을 모두 담고 있습니다.</p>';
     }
+
+    /* ---- v3: 「다음 행동」 액션 카드 ---- */
+    var missingTop = topMissing(res);
+    var missingList = missingTop.map(function (r) { return r.term.term; }).join(", ");
+    var afterSummary = after
+      ? "기준어 " + res.included.length + "/" + res.total + " → " + after.res.included.length + "/" + after.res.total + " (" + deltaText(after.delta) + ")"
+      : "기준어 " + res.included.length + "/" + res.total + " (모두 담김)";
+    var checklist = buildChecklist(cat, res, after, week, site);
+    var gr = cat.genrank_url || GENRANK;
+    var q0 = missingTop.length && missingTop[0].term.quote && missingTop[0].term.quote.qslug ? missingTop[0] : null;
+    html +=
+      '<div class="next-actions" id="chk-next">' +
+        '<p class="na-kicker">NEXT · 다음 행동</p>' +
+        '<p class="na-title">점검 결과를 상세페이지에 바로 적용하세요</p>' +
+        '<div class="na-grid">' +
+          '<button type="button" class="na-btn" data-copy="' + escAttr(missingList) + '"><span class="na-num">1</span><span class="na-body"><b>빠진 기준어만 복사</b><small class="na-sub">' + escHtml(missingList || "빠진 기준어 없음") + "</small></span></button>" +
+          '<button type="button" class="na-btn" data-copy="' + escAttr(afterText) + '"><span class="na-num">2</span><span class="na-body"><b>개선 문구(After) 복사</b><small class="na-sub">' + escHtml(afterSummary) + "</small></span></button>" +
+          '<button type="button" class="na-btn" data-copy="' + escAttr(checklist) + '"><span class="na-num">3</span><span class="na-body"><b>상세페이지 적용 체크리스트 복사</b><small class="na-sub">6줄 체크리스트 · ' + escHtml(week) + " 주 기준</small></span></button>" +
+          '<a class="na-btn na-link" href="' + escAttr(gr) + '" target="_blank" rel="noopener"><span class="na-num">4</span><span class="na-body"><b>GenRank 원문 답변 비교하러 가기</b><small class="na-sub">GenRank.com ' + escHtml(cat.name) + " 원문 카테고리 →</small></span></a>" +
+        "</div>" +
+        (q0 ? '<p class="na-qlink">가장 먼저 넣을 말 <a href="' + GENRANK + "/q/" + encodeURIComponent(q0.term.quote.qslug) + '" target="_blank" rel="noopener">‘' + escHtml(q0.term.term) + "’ AI 답변 원문 질문 →</a></p>" : "") +
+        '<p class="na-foot">①~③은 이 브라우저에서 바로 복사됩니다. 붙여넣은 문구는 서버로 전송되지 않습니다.</p>' +
+      "</div>";
+
     box.innerHTML = html;
     box.hidden = false;
   }
@@ -258,6 +405,7 @@
     var countEl = document.getElementById("chk-count");
     var base = (form && form.getAttribute("data-base")) || "";
     var maxChars = (form && parseInt(form.getAttribute("data-max"), 10)) || MAX_CHARS;
+    var site = DATA.site || "";
 
     var storageNote = document.getElementById("storage-note");
     if (!STORAGE_OK && storageNote) {
@@ -270,6 +418,14 @@
       var n = norm(textEl.value || "").length;
       countEl.textContent = n.toLocaleString() + " / " + maxChars.toLocaleString() + "자";
       countEl.classList.toggle("over", n > maxChars);
+    }
+
+    function syncChips() {
+      var chips = document.querySelectorAll("[data-cat-choice]");
+      for (var i = 0; i < chips.length; i++) {
+        var on = catEl && chips[i].getAttribute("data-cat-choice") === catEl.value;
+        chips[i].setAttribute("aria-pressed", on ? "true" : "false");
+      }
     }
 
     if (form && textEl && catEl && box) {
@@ -288,6 +444,7 @@
       }
       if (qs.get("text") && sampleKey == null) textEl.value = qs.get("text");
       updateCount();
+      syncChips();
       textEl.addEventListener("input", updateCount);
 
       if (!dataReady) {
@@ -314,7 +471,7 @@
           if (prevList[j].cat === cat.key) { prevSame = prevList[j]; break; }
         }
         var res = check(cat, raw);
-        renderResult(box, cat, raw, res, base, DATA.week, prevSame, truncated);
+        renderResult(box, cat, raw, res, base, DATA.week, prevSame, truncated, site);
 
         var delta = prevSame ? (res.included.length - prevSame.included) : null;
         var hist = loadHistory();
@@ -351,7 +508,7 @@
             } catch (err) {
               showError("점검 중 오류가 발생했습니다: " + (err && err.message ? err.message : err) + " — 새로고침 후 다시 시도해 주세요. 붙여넣은 문구는 서버로 전송되지 않았습니다.");
             } finally {
-              if (btn) { btn.disabled = false; btn.textContent = "기준어 점검"; }
+              if (btn) { btn.disabled = false; btn.textContent = btn.getAttribute("data-idle") || "기준어 점검"; }
               box.setAttribute("aria-busy", "false");
             }
           }, 120);
@@ -366,12 +523,14 @@
 
       catEl.addEventListener("change", function () {
         try { localStorage.setItem(LS_CAT, catEl.value); } catch (e) {}
+        syncChips();
       });
       var savedCat = null;
       try { savedCat = STORAGE_OK ? localStorage.getItem(LS_CAT) : null; } catch (e) {}
       if (savedCat && !pre && catEl.querySelector('option[value="' + savedCat + '"]')) {
         catEl.value = savedCat;
       }
+      syncChips();
       updateCount();
     }
 
@@ -390,14 +549,46 @@
       try { if (STORAGE_OK) localStorage.setItem(LS_WEEK, DATA.week); } catch (e) {}
     }
 
-    // click handlers: copy, history remove, history clear, reload
+    // click handlers: copy, category chips, history remove, history clear, reload
     document.addEventListener("click", function (e) {
       var t = e.target;
       if (!t || !t.closest) return;
+      var chip = t.closest("[data-cat-choice]");
+      if (chip) {
+        var catEl2 = document.getElementById("chk-cat");
+        var textEl2 = document.getElementById("chk-text");
+        if (catEl2) {
+          catEl2.value = chip.getAttribute("data-cat-choice");
+          try { localStorage.setItem(LS_CAT, catEl2.value); } catch (err) {}
+        }
+        var chips = document.querySelectorAll("[data-cat-choice]");
+        for (var ci = 0; ci < chips.length; ci++) {
+          chips[ci].setAttribute("aria-pressed", chips[ci] === chip ? "true" : "false");
+        }
+        try { if (textEl2) textEl2.focus(); } catch (err) {}
+        return;
+      }
       var btnCopy = t.closest("[data-copy]");
       if (btnCopy) {
         var txt = btnCopy.getAttribute("data-copy") || "";
         var done = function () {
+          var lbl = btnCopy.querySelector ? btnCopy.querySelector(".btn-label") : null;
+          if (lbl) {
+            var idle = lbl.getAttribute("data-idle") || lbl.textContent;
+            lbl.textContent = "복사됨 ✓";
+            btnCopy.classList.add("done");
+            setTimeout(function () { lbl.textContent = idle; btnCopy.classList.remove("done"); }, 1500);
+            return;
+          }
+          var sub = btnCopy.querySelector ? btnCopy.querySelector(".na-sub") : null;
+          if (sub) {
+            var idle2 = sub.getAttribute("data-idle") || sub.textContent;
+            sub.setAttribute("data-idle", idle2);
+            sub.textContent = "✓ 복사됨";
+            btnCopy.classList.add("done");
+            setTimeout(function () { sub.textContent = idle2; btnCopy.classList.remove("done"); }, 1500);
+            return;
+          }
           var old = btnCopy.textContent;
           btnCopy.textContent = "복사됨"; btnCopy.classList.add("done");
           setTimeout(function () { btnCopy.textContent = old; btnCopy.classList.remove("done"); }, 1400);
