@@ -21,10 +21,12 @@
 
   var DATA = window.PICKGRAMMAR || { cats: [], week: "", prevWeek: "", site: "" };
   var LS_HIST = "pickgrammar_checks_v1";
+  var LS_DRAFTS = "pickgrammar_drafts_v1";
   var LS_WEEK = "pickgrammar_last_week";
   var LS_CAT = "pickgrammar_cat";
   var MAX_CHARS = 30000;
   var MAX_BOOST = 5;
+  var MAX_DRAFTS = 8;
   var GENRANK = "https://www.genrank.com/ko-kr";
   var SAMPLES = {
     "1": {
@@ -43,6 +45,164 @@
     } catch (e) { return false; }
   })();
   var memHistory = [];
+  var memDrafts = [];
+
+  function loadDrafts() {
+    if (!STORAGE_OK) return memDrafts.slice();
+    try {
+      var raw = localStorage.getItem(LS_DRAFTS);
+      var parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) { return memDrafts.slice(); }
+  }
+  function saveDrafts(list) {
+    memDrafts = list.slice(0, MAX_DRAFTS);
+    if (!STORAGE_OK) return;
+    try { localStorage.setItem(LS_DRAFTS, JSON.stringify(memDrafts)); } catch (e) {}
+  }
+
+  /* ---------- v4: AI 6곳별 공략 궁합표 (실제 byModel 통계 기반) ---------- */
+  function buildAiCompat(cat, res, after, base, week) {
+    var models = cat.models || [];
+    if (!models.length) return "";
+    var beforeSet = {};
+    res.included.forEach(function (r) { beforeSet[r.term.slug] = true; });
+    var afterSet = {};
+    (after ? after.res.included : res.included).forEach(function (r) { afterSet[r.term.slug] = true; });
+
+    var rows = models.map(function (m) {
+      var name = m.name;
+      var favored = 0, beforeHits = 0, afterHits = 0;
+      var topGap = null;
+      (cat.terms || []).forEach(function (t) {
+        var bm = (t.byModel && t.byModel[name]) || 0;
+        if (bm > 0) {
+          favored++;
+          if (beforeSet[t.slug]) beforeHits++;
+          if (afterSet[t.slug]) afterHits++;
+          else if (!topGap || bm > topGap.bm || (bm === topGap.bm && t.answers > topGap.term.answers)) {
+            topGap = { term: t, bm: bm };
+          }
+        }
+      });
+      return {
+        name: name,
+        provider: m.provider || "",
+        answers: m.answers || 0,
+        avgChars: m.avgChars || 0,
+        favored: favored,
+        beforeHits: beforeHits,
+        afterHits: afterHits,
+        gain: afterHits - beforeHits,
+        topGap: topGap
+      };
+    });
+
+    var ranked = rows.slice().sort(function (a, b) {
+      return b.gain - a.gain || b.afterHits - a.afterHits;
+    });
+    var gainers = ranked.filter(function (r) { return r.gain > 0; });
+    var summary = "";
+    if (gainers.length >= 2) {
+      summary = "개선 문구(After)로 바꾸면 특히 <b>" + escHtml(gainers[0].name) + " (+" + gainers[0].gain + "개)</b> · <b>" +
+        escHtml(gainers[1].name) + " (+" + gainers[1].gain + "개)</b>의 실제 답변 기준어와 가장 크게 맞아떨어집니다.";
+    } else if (gainers.length === 1) {
+      summary = "개선 문구(After)로 바꾸면 특히 <b>" + escHtml(gainers[0].name) + " (+" + gainers[0].gain + "개)</b>과의 표현 궁합이 오릅니다.";
+    } else {
+      summary = "AI 6곳이 실제 답변에서 쓴 기준어를 현재 문구가 얼마나 담고 있는지 한눈에 비교합니다.";
+    }
+
+    var listHtml = rows.map(function (r) {
+      var denom = Math.max(1, r.favored);
+      var bPct = Math.round((r.beforeHits / denom) * 100);
+      var gPct = Math.max(0, Math.round((r.afterHits / denom) * 100) - bPct);
+      var gapHtml = r.topGap
+        ? '이 AI가 ' + r.topGap.bm + '회 언급했는데 아직 빠진 말: <a href="' + wordHref(base, r.topGap.term.slug) + '">' + escHtml(r.topGap.term.term) + '</a>'
+        : '이 AI가 실제 답변에서 언급한 기준어를 모두 담았습니다.';
+      var gainSpan = r.gain > 0 ? '<span class="up">+' + r.gain + '</span>' : "";
+      var nums = after
+        ? 'Before <b>' + r.beforeHits + '</b> → After <b>' + r.afterHits + '</b> / ' + r.favored + gainSpan
+        : '<b>' + r.beforeHits + '</b> / ' + r.favored;
+      return (
+        '<li class="compat-row">' +
+          '<div class="compat-top">' +
+            '<span class="compat-name">' + escHtml(r.name) + '</span>' +
+            '<span class="compat-prov">' + escHtml(r.provider) + (r.avgChars ? " · 평균 " + r.avgChars.toLocaleString() + "자" : "") + '</span>' +
+            '<span class="compat-nums">' + nums + '</span>' +
+          '</div>' +
+          '<div class="compat-bar" aria-hidden="true">' +
+            '<span class="compat-seg before" style="width:' + bPct + '%"></span>' +
+            (gPct > 0 ? '<span class="compat-seg gain" style="width:' + gPct + '%"></span>' : "") +
+          '</div>' +
+          '<p class="compat-gap">' + gapHtml + '</p>' +
+        '</li>'
+      );
+    }).join("");
+
+    return (
+      '<div class="ai-compat" id="chk-compat">' +
+        '<p class="compat-kicker">AI 6곳별 공략 궁합 · ' + escHtml(week) + ' 주 실제 답변 기준</p>' +
+        '<p class="compat-title">같은 문구라도 AI 6곳마다 반응하는 기준어가 다릅니다</p>' +
+        '<p class="compat-summary">' + summary + '</p>' +
+        '<div class="compat-legend">' +
+          '<span><i class="lg-swatch before"></i>내 문구(Before)</span>' +
+          (after ? '<span><i class="lg-swatch gain"></i>개선 문구(After) 추가분</span>' : "") +
+        '</div>' +
+        '<ul class="compat-list">' + listHtml + '</ul>' +
+        '<p class="compat-foot">출처: GenRank.com 공개 API v2 원문 집계(byModel). 점수·순위가 아니라 각 AI가 실제 답변에서 언급한 기준어 포함 개수입니다. 외부 API 호출 0.</p>' +
+      '</div>'
+    );
+  }
+
+  /* ---------- v4: 내 상품 문구 보관함 (로컬 저장 · 주간 상승 기준어 경보) ---------- */
+  function renderDrafts(el, week) {
+    if (!el) return;
+    var list = loadDrafts();
+    var html =
+      '<div class="draft-save">' +
+        '<label class="hidden" for="draft-label">보관할 문구 이름</label>' +
+        '<input type="text" id="draft-label" maxlength="40" placeholder="문구 이름 (예: 침실 무드등 대표 상세)">' +
+        '<button type="button" class="btn" id="draft-save-btn">현재 입력 문구 보관</button>' +
+      '</div>';
+    if (!list.length) {
+      html += '<p class="empty">아직 보관한 상품 문구가 없습니다. 위 입력창에 문구를 적고 이름을 붙여 저장하면, 매주 사전이 갱신될 때 새로 오른 기준어 누락 여부를 바로 확인해 드립니다.</p>';
+      el.innerHTML = html;
+      return;
+    }
+    html += '<ul class="draft-list">';
+    list.forEach(function (d, idx) {
+      var cat = catByKey(d.cat);
+      var res = check(cat, d.text);
+      var missingRisers = res.missing.filter(function (r) { return (r.term.delta || 0) > 0; })
+        .sort(function (a, b) { return (b.term.delta || 0) - (a.term.delta || 0); });
+      var alertHtml = missingRisers.length
+        ? '<p class="draft-alert">이번 주 상승 기준어 중 빠진 말: <b>' +
+          missingRisers.slice(0, 3).map(function (r) { return escHtml(r.term.term) + " (+" + r.term.delta + ")"; }).join(", ") + '</b></p>'
+        : '<p class="draft-alert ok">이번 주(' + escHtml(week || DATA.week) + ') 새로 오른 기준어를 모두 담았습니다.</p>';
+      var preview = norm(d.text).replace(/\s+/g, " ").trim().slice(0, 62);
+      html +=
+        '<li>' +
+          '<span class="draft-name">' + escHtml(d.label) + '</span>' +
+          '<span class="draft-meta">' + escHtml(cat.name) + ' · 기준어 ' + res.included.length + ' / ' + res.total + ' · ' + escHtml(fmtWhen(d.at)) + ' 저장</span>' +
+          '<div class="draft-btns">' +
+            '<button type="button" class="primary" data-draft-load="' + idx + '">불러와 재점검</button>' +
+            '<button type="button" data-draft-del="' + idx + '">삭제</button>' +
+          '</div>' +
+          '<p class="draft-prev">' + escHtml(preview) + '</p>' +
+          alertHtml +
+        '</li>';
+    });
+    html += '</ul>';
+    el.innerHTML = html;
+  }
+
+  function buildShareUrl(cat, rawText, site) {
+    var baseUrl = (site || (location.origin + location.pathname)).replace(/\/?$/, "/");
+    if (site && baseUrl.indexOf("/check/") === -1) baseUrl += "check/";
+    var clipped = norm(rawText).trim();
+    if (!clipped || clipped.length > 500) return baseUrl + "?c=" + encodeURIComponent(cat.key);
+    return baseUrl + "?c=" + encodeURIComponent(cat.key) + "&text=" + encodeURIComponent(clipped) + "&autorun=1";
+  }
 
   function loadHistory() {
     if (!STORAGE_OK) return memHistory.slice();
@@ -302,6 +462,8 @@
         "</div>";
     }
 
+    html += buildAiCompat(cat, res, after, base, week);
+
     html += "<h3>담긴 말</h3>";
     if (res.included.length) {
       html += '<ul class="wordlist">';
@@ -346,6 +508,7 @@
       ? "기준어 " + res.included.length + "/" + res.total + " → " + after.res.included.length + "/" + after.res.total + " (" + deltaText(after.delta) + ")"
       : "기준어 " + res.included.length + "/" + res.total + " (모두 담김)";
     var checklist = buildChecklist(cat, res, after, week, site);
+    var shareUrl = buildShareUrl(cat, rawText, site);
     var gr = cat.genrank_url || GENRANK;
     var q0 = missingTop.length && missingTop[0].term.quote && missingTop[0].term.quote.qslug ? missingTop[0] : null;
     html +=
@@ -356,10 +519,11 @@
           '<button type="button" class="na-btn" data-copy="' + escAttr(missingList) + '"><span class="na-num">1</span><span class="na-body"><b>빠진 기준어만 복사</b><small class="na-sub">' + escHtml(missingList || "빠진 기준어 없음") + "</small></span></button>" +
           '<button type="button" class="na-btn" data-copy="' + escAttr(afterText) + '"><span class="na-num">2</span><span class="na-body"><b>개선 문구(After) 복사</b><small class="na-sub">' + escHtml(afterSummary) + "</small></span></button>" +
           '<button type="button" class="na-btn" data-copy="' + escAttr(checklist) + '"><span class="na-num">3</span><span class="na-body"><b>상세페이지 적용 체크리스트 복사</b><small class="na-sub">6줄 체크리스트 · ' + escHtml(week) + " 주 기준</small></span></button>" +
-          '<a class="na-btn na-link" href="' + escAttr(gr) + '" target="_blank" rel="noopener"><span class="na-num">4</span><span class="na-body"><b>GenRank 원문 답변 비교하러 가기</b><small class="na-sub">GenRank.com ' + escHtml(cat.name) + " 원문 카테고리 →</small></span></a>" +
+          '<button type="button" class="na-btn" data-copy="' + escAttr(shareUrl) + '"><span class="na-num">4</span><span class="na-body"><b>이 점검 결과 링크 복사</b><small class="na-sub">팀원에게 같은 Before → After 화면 공유</small></span></button>' +
+          '<a class="na-btn na-link" href="' + escAttr(gr) + '" target="_blank" rel="noopener"><span class="na-num">5</span><span class="na-body"><b>GenRank 원문 답변 비교하러 가기</b><small class="na-sub">GenRank.com ' + escHtml(cat.name) + " 원문 카테고리 →</small></span></a>" +
         "</div>" +
         (q0 ? '<p class="na-qlink">가장 먼저 넣을 말 <a href="' + GENRANK + "/q/" + encodeURIComponent(q0.term.quote.qslug) + '" target="_blank" rel="noopener">‘' + escHtml(q0.term.term) + "’ AI 답변 원문 질문 →</a></p>" : "") +
-        '<p class="na-foot">①~③은 이 브라우저에서 바로 복사됩니다. 붙여넣은 문구는 서버로 전송되지 않습니다.</p>' +
+        '<p class="na-foot">①~④는 이 브라우저에서 바로 복사됩니다. 붙여넣은 문구는 서버로 전송되지 않습니다.</p>' +
       "</div>";
 
     box.innerHTML = html;
@@ -536,6 +700,8 @@
 
     var histEl0 = document.getElementById("chk-history");
     renderHistory(histEl0, histEl0 && histEl0.getAttribute("data-limit"));
+    var draftsEl0 = document.getElementById("chk-drafts");
+    renderDrafts(draftsEl0, DATA.week);
 
     // weekly note for returning visitors (home)
     var weekNote = document.getElementById("week-note");
@@ -617,6 +783,52 @@
       }
       var rl = t.closest("[data-reload]");
       if (rl) { try { location.reload(); } catch (e) {} }
+      var saveDraftBtn = t.closest("#draft-save-btn");
+      if (saveDraftBtn) {
+        var textElD = document.getElementById("chk-text");
+        var catElD = document.getElementById("chk-cat");
+        var labelElD = document.getElementById("draft-label");
+        var draftText = textElD ? norm(textElD.value || "").trim() : "";
+        if (draftText.length < 2) {
+          showError("보관할 상품 문구를 위 입력창에 먼저 입력해 주세요.");
+          try { if (textElD) textElD.focus(); } catch (err) {}
+          return;
+        }
+        hideError();
+        var catD = catByKey(catElD ? catElD.value : "");
+        var dLabel = (labelElD && labelElD.value.trim()) || (catD.name + " 문구");
+        var dList = loadDrafts();
+        dList.unshift({ label: dLabel, cat: catD.key, text: draftText.slice(0, MAX_CHARS), at: Date.now() });
+        saveDrafts(dList);
+        renderDrafts(document.getElementById("chk-drafts"), DATA.week);
+        return;
+      }
+      var loadDraftBtn = t.closest("[data-draft-load]");
+      if (loadDraftBtn) {
+        var di = parseInt(loadDraftBtn.getAttribute("data-draft-load"), 10);
+        var dListL = loadDrafts();
+        var item = dListL[di];
+        if (item) {
+          var textElL = document.getElementById("chk-text");
+          var catElL = document.getElementById("chk-cat");
+          var formL = document.getElementById("chk-form");
+          if (catElL) { catElL.value = item.cat; try { localStorage.setItem(LS_CAT, item.cat); } catch (err) {} }
+          if (textElL) textElL.value = item.text;
+          syncChips();
+          updateCount();
+          if (formL && formL.dispatchEvent) formL.dispatchEvent(new Event("submit", { cancelable: true }));
+        }
+        return;
+      }
+      var delDraftBtn = t.closest("[data-draft-del]");
+      if (delDraftBtn) {
+        var dj = parseInt(delDraftBtn.getAttribute("data-draft-del"), 10);
+        var dListR = loadDrafts();
+        dListR.splice(dj, 1);
+        saveDrafts(dListR);
+        renderDrafts(document.getElementById("chk-drafts"), DATA.week);
+        return;
+      }
     });
   }
 

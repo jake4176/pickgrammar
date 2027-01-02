@@ -95,15 +95,25 @@
 <div class="automation"><p class="auto-badge"><span class="stamp">AUTO</span> GitHub Actions · <code>.github/workflows/weekly.yml</code></p><p>자동 갱신 일정: <b>매주 월요일 03:00 KST (UTC 일요일 18:00, cron `0 18 * * 0`)</b>. 정기 실행 때마다 GenRank API v2에서 새 주의 답변을 받아 기준어 사전과 이 사이트(정적 HTML)를 자동으로 다시 만듭니다.</p><p>최근 성공 실행: <b>2027-01-01 16:50 KST · weekly-update run #53109278887 (workflow_dispatch)</b> <a href="https://github.com/jake4176/pickgrammar/actions/runs/53109278887" target="_blank" rel="noopener">실행 로그 보기 →</a> · <a href="https://github.com/jake4176/pickgrammar/actions" target="_blank" rel="noopener">Actions 전체 기록 →</a> · <a href="https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml" target="_blank" rel="noopener">workflow 파일 →</a></p><p>새 주가 되면 홈의 <a href="../#weekly-diff">이번 주 변화(Weekly Diff)</a>와 <a href="../check/">문구 점검</a>의 이전 점검 비교(Before → After)가 달라집니다.</p></div>
 <p>측정 주 2026-12-27, 지난주 2026-12-20, 데이터 갱신 2027-01-02, 방법론 v. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
 </section>
+<section id="design-system">
+<h2>디자인 시스템 — 인쇄 사전·교정지 스타일</h2>
+<p>흔한 AI 대시보드 문법(보라·파란 그라데이션, 이모지 아이콘, 왼쪽 색 띠 카드, 비슷한 숫자 박스 격자, 유리 질감)을 모두 배제하고, 종이 사전과 편집 교정지처럼 글자와 1px 괘선으로만 질서를 잡았습니다.</p>
+<ul>
+<li><b>색상 팔레트</b> — 종이 바탕 <code>#FAF6EC</code> · 보조 종이 <code>#F1EAD8</code> · 잉크 본문 <code>#17140F</code> · 보조 잉크 <code>#4B4539</code> · 괘선 <code>#C8BFAA</code> · 강조 주황(교정 펜) <code>#D2451C</code> · 형광펜(담긴 말) <code>#FFD98A</code></li>
+<li><b>글꼴</b> — 제목·브랜드 <code>Noto Serif KR</code>(명조), 본문·표·UI <code>Noto Sans KR</code>(고딕), SIL OFL 1.1</li>
+<li><b>구조와 여백</b> — 본문 최대 폭 <code>720px</code>, 모든 모서리 <code>0px</code>(직각), 그림자 0, 그라데이션 0, 이모지 0. 섹션은 <code>1px</code> 수평 괘선으로만 구분</li>
+<li><b>모바일 대응</b> — <code>390×844</code> 기준 가로 스크롤 0, 첫 화면 안에 문구 입력창·카테고리 칩·점검 버튼 배치</li>
+</ul>
+</section>
 <section id="screens">
-<h2>화면 미리보기 — v3</h2>
-<p>v3 사이트를 헤드리스 Chrome으로 390×844 모바일 뷰포트와 1440×900 데스크톱 뷰포트에서 캡처한 화면입니다(2배 해상도). 문구 점검 결과는 <a href="../check/?sample=1">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
+<h2>화면 미리보기 — v4</h2>
+<p>v4 사이트를 헤드리스 Chrome으로 390×844 모바일 뷰포트와 1440×900 데스크톱 뷰포트에서 캡처한 화면입니다(2배 해상도). 문구 점검 결과와 AI 6곳별 공략 궁합은 <a href="../check/?sample=1">?sample=1</a>로 바로 열 수 있습니다.</p>
 <div class="shots">
-<figure><img src="../screenshots/mobile-home-v3.png" alt="390×844 모바일 홈 v3 화면 캡처 — 첫 화면 미니 점검 상자" width="780" height="1688"><figcaption>모바일 홈 v3 — 첫 화면 미니 점검 상자 (390×844)</figcaption></figure>
-<figure><img src="../screenshots/mobile-check-after-v3.png" alt="390×844 모바일 문구 점검 v3 화면 캡처 — Before → After 개선 문구" width="780" height="1688"><figcaption>모바일 문구 점검 v3 — Before → After 개선 문구 초안 (390×844)</figcaption></figure>
-<figure><img src="../screenshots/mobile-lighting-v3.png" alt="390×844 모바일 조명 기준어 사전 v3 화면 캡처" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v3 (390×844)</figcaption></figure>
+<figure><img src="../screenshots/mobile-home-v4.png" alt="390×844 모바일 홈 v4 화면 캡처 — 첫 화면 미니 점검 상자" width="780" height="1688"><figcaption>모바일 홈 v4 — 첫 화면 미니 점검 상자 (390×844)</figcaption></figure>
+<figure><img src="../screenshots/mobile-check-after-v4.png" alt="390×844 모바일 문구 점검 v4 화면 캡처 — Before → After와 AI 6곳별 공략 궁합" width="780" height="1688"><figcaption>모바일 문구 점검 v4 — Before → After · AI 6곳 공략 궁합 (390×844)</figcaption></figure>
+<figure><img src="../screenshots/mobile-lighting-v4.png" alt="390×844 모바일 조명 기준어 사전 v4 화면 캡처" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v4 (390×844)</figcaption></figure>
 </div>
-<figure class="shot-wide"><img src="../screenshots/desktop-check-after-v3.png" alt="1440×900 데스크톱 문구 점검 v3 캡처 — Before → After 비교와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v3 (1440×900, /check/?sample=1) — Before → After 비교와 「다음 행동」 카드</figcaption></figure>
+<figure class="shot-wide"><img src="../screenshots/desktop-check-after-v4.png" alt="1440×900 데스크톱 문구 점검 v4 캡처 — AI 6곳별 공략 궁합표와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v4 (1440×900, /check/?sample=1) — AI 6곳별 공략 궁합표 · Before → After 비교</figcaption></figure>
 </section>
 <section>
 <h2>출처와 라이선스</h2>

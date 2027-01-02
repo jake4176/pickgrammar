@@ -412,7 +412,7 @@ class Site:
 <section class="hero" id="top">
 <p class="kicker">기준어 사전 · 문구 점검 · {esc(self.week)} 주 측정</p>
 <h1>AI는 상품을 이렇게 추천한다.</h1>
-<p class="hero-sub">문구를 붙여넣고 카테고리를 고른 뒤 <b>3초</b>면 끝. 빠진 기준어를 넣은 <b>개선 문구(After)</b> 초안까지 자동으로 만들어 드립니다.</p>
+<p class="hero-sub">문구를 붙여넣고 카테고리를 고른 뒤 <b>3초</b>면 끝. <b>Before → After 개선 문구</b>와 <b>AI 6곳별 공략 궁합</b>까지 브라우저 안에서 즉시 계산합니다.</p>
 <p id="week-note" class="week-note hidden" data-text="지난 방문 이후 새 주({self.week} 주)의 사전이 갱신됐습니다. 아래 ‘이번 주 변화(Weekly Diff)’부터 확인하세요."></p>
 {self.check_form(0, hero=True)}
 <p class="hero-meta">출처: GenRank.com · 카테고리 {len(self.cats)}개 · 질문 {tot["question_count"]}개 · AI 답변 {tot["answer_count"]}개(원문 {n(tot["answer_chars"])}자) · 기준어 {tot["term_count"]}개 · <a href="#about-tool">이 도구는 무엇인가 ↓</a> · <a href="{rel(0, "about/")}">데이터와 방법</a></p>
@@ -947,11 +947,16 @@ class Site:
 <div class="page-head">
 <p class="kicker">문구 점검 · 스마트스토어·쿠팡 신상품 올리기 직전 10초</p>
 <h1>상품 문구 점검</h1>
-<p class="lede">스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구를 최종 점검하세요. 상세페이지 첫 문장·상품명·블로그 원고·쇼츠 대본을 그대로 붙여넣으면 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 복사용 문장 틀로 이어 드립니다. 점검 결과는 빠진 기준어 상위 5개를 넣은 <b>개선 문구(After) 초안</b>과 기준어 수 변화(예: 6/20 → 12/20, +6)를 먼저 보여 주고, 아래 「다음 행동」 카드에서 <b>빠진 기준어만 복사 · 개선 문구 복사 · 상세페이지 적용 체크리스트 복사 · GenRank 원문 답변 비교</b>로 바로 이어집니다.</p>
-<p class="dateline">{esc(self.week)} 주 기준어 사전 · 출처: GenRank.com · <a href="{rel(depth, "")}#weekly-diff">이번 주 변화(Weekly Diff) 보기 →</a> · <a href="{rel(depth, "")}">카테고리별 기준어 사전</a></p>
+<p class="lede">스마트스토어·쿠팡 신상품 제목·상세페이지를 올리기 직전 10초, 광고 집행 전 썸네일 문구를 최종 점검하세요. 상세페이지 첫 문장·상품명·블로그 원고·쇼츠 대본을 그대로 붙여넣으면 고른 카테고리의 기준어를 담았는지 표시하고, 빠진 말은 AI가 실제로 쓴 문장과 복사용 문장 틀로 이어 드립니다. v4는 점검 결과에 빠진 기준어 상위 5개를 넣은 <b>개선 문구(After) 초안</b>, 실제 210개 답변으로 계산한 <b>AI 6곳별 공략 궁합(Before → After)</b>, 그리고 매주 돌아와 변화를 확인하는 <b>내 상품 문구 보관함(로컬 저장)</b>을 제공합니다.</p>
+<p class="dateline">{esc(self.week)} 주 기준어 사전 · 출처: GenRank.com · <a href="{rel(depth, "")}#weekly-diff">이번 주 변화(Weekly Diff) 보기 →</a> · <a href="{rel(depth, "insights/")}">의외의 발견 4가지 →</a></p>
 </div>
 <section>
 {self.check_form(depth)}
+</section>
+<section id="drafts">
+<h2>내 상품 문구 보관함 — 매주 다시 와서 확인</h2>
+<p class="sechint">자주 고치는 상품 문구(대표 제목·상세 첫 문단·광고 썸네일 등)에 이름을 붙여 이 브라우저에 저장해 두면, 매주 월요일 03:00 KST 사전이 갱신될 때 <b>이번 주 새로 오른 기준어가 빠졌는지</b> 자동으로 알려 드립니다(localStorage, 서버 전송 0).</p>
+<div id="chk-drafts"></div>
 </section>
 <section id="history">
 <h2>내 점검 기록 — 이전 점검과 비교 (Before → After)</h2>
@@ -1071,15 +1076,25 @@ class Site:
 {self.automation_block(depth)}
 <p>측정 주 {esc(self.week)}, 지난주 {esc(self.prev_week)}, 데이터 갱신 {esc(self.gen_date)}, 방법론 v{esc(str(self.mv))}. API 오류나 빈 답변이 있으면 마지막으로 성공한 스냅샷을 그대로 유지합니다.</p>
 </section>
+<section id="design-system">
+<h2>디자인 시스템 — 인쇄 사전·교정지 스타일</h2>
+<p>흔한 AI 대시보드 문법(보라·파란 그라데이션, 이모지 아이콘, 왼쪽 색 띠 카드, 비슷한 숫자 박스 격자, 유리 질감)을 모두 배제하고, 종이 사전과 편집 교정지처럼 글자와 1px 괘선으로만 질서를 잡았습니다.</p>
+<ul>
+<li><b>색상 팔레트</b> — 종이 바탕 <code>#FAF6EC</code> · 보조 종이 <code>#F1EAD8</code> · 잉크 본문 <code>#17140F</code> · 보조 잉크 <code>#4B4539</code> · 괘선 <code>#C8BFAA</code> · 강조 주황(교정 펜) <code>#D2451C</code> · 형광펜(담긴 말) <code>#FFD98A</code></li>
+<li><b>글꼴</b> — 제목·브랜드 <code>Noto Serif KR</code>(명조), 본문·표·UI <code>Noto Sans KR</code>(고딕), SIL OFL 1.1</li>
+<li><b>구조와 여백</b> — 본문 최대 폭 <code>720px</code>, 모든 모서리 <code>0px</code>(직각), 그림자 0, 그라데이션 0, 이모지 0. 섹션은 <code>1px</code> 수평 괘선으로만 구분</li>
+<li><b>모바일 대응</b> — <code>390×844</code> 기준 가로 스크롤 0, 첫 화면 안에 문구 입력창·카테고리 칩·점검 버튼 배치</li>
+</ul>
+</section>
 <section id="screens">
-<h2>화면 미리보기 — v3</h2>
-<p>v3 사이트를 헤드리스 Chrome으로 390×844 모바일 뷰포트와 1440×900 데스크톱 뷰포트에서 캡처한 화면입니다(2배 해상도). 문구 점검 결과는 <a href="{sample_check_url(depth)}">?sample=1</a>로 같은 결과를 바로 열 수 있습니다.</p>
+<h2>화면 미리보기 — v4</h2>
+<p>v4 사이트를 헤드리스 Chrome으로 390×844 모바일 뷰포트와 1440×900 데스크톱 뷰포트에서 캡처한 화면입니다(2배 해상도). 문구 점검 결과와 AI 6곳별 공략 궁합은 <a href="{sample_check_url(depth)}">?sample=1</a>로 바로 열 수 있습니다.</p>
 <div class="shots">
-<figure><img src="{rel(depth, "screenshots/mobile-home-v3.png")}" alt="390×844 모바일 홈 v3 화면 캡처 — 첫 화면 미니 점검 상자" width="780" height="1688"><figcaption>모바일 홈 v3 — 첫 화면 미니 점검 상자 (390×844)</figcaption></figure>
-<figure><img src="{rel(depth, "screenshots/mobile-check-after-v3.png")}" alt="390×844 모바일 문구 점검 v3 화면 캡처 — Before → After 개선 문구" width="780" height="1688"><figcaption>모바일 문구 점검 v3 — Before → After 개선 문구 초안 (390×844)</figcaption></figure>
-<figure><img src="{rel(depth, "screenshots/mobile-lighting-v3.png")}" alt="390×844 모바일 조명 기준어 사전 v3 화면 캡처" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v3 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-home-v4.png")}" alt="390×844 모바일 홈 v4 화면 캡처 — 첫 화면 미니 점검 상자" width="780" height="1688"><figcaption>모바일 홈 v4 — 첫 화면 미니 점검 상자 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-check-after-v4.png")}" alt="390×844 모바일 문구 점검 v4 화면 캡처 — Before → After와 AI 6곳별 공략 궁합" width="780" height="1688"><figcaption>모바일 문구 점검 v4 — Before → After · AI 6곳 공략 궁합 (390×844)</figcaption></figure>
+<figure><img src="{rel(depth, "screenshots/mobile-lighting-v4.png")}" alt="390×844 모바일 조명 기준어 사전 v4 화면 캡처" width="780" height="1688"><figcaption>모바일 조명 기준어 사전 v4 (390×844)</figcaption></figure>
 </div>
-<figure class="shot-wide"><img src="{rel(depth, "screenshots/desktop-check-after-v3.png")}" alt="1440×900 데스크톱 문구 점검 v3 캡처 — Before → After 비교와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v3 (1440×900, /check/?sample=1) — Before → After 비교와 「다음 행동」 카드</figcaption></figure>
+<figure class="shot-wide"><img src="{rel(depth, "screenshots/desktop-check-after-v4.png")}" alt="1440×900 데스크톱 문구 점검 v4 캡처 — AI 6곳별 공략 궁합표와 다음 행동 카드" width="2880" height="1800"><figcaption>데스크톱 문구 점검 v4 (1440×900, /check/?sample=1) — AI 6곳별 공략 궁합표 · Before → After 비교</figcaption></figure>
 </section>
 <section>
 <h2>출처와 라이선스</h2>
@@ -1277,9 +1292,25 @@ class Site:
         assets.mkdir(parents=True, exist_ok=True)
         for f in ["style.css", "app.js"]:
             shutil.copyfile(STATIC / f, assets / f)
-        # check-data.js — everything the client-side checker needs
+        # check-data.js — everything the client-side checker needs (incl. v4 per-model matrix)
+        ins_cats = {}
+        if self.insights:
+            for ic in self.insights.get("categories", []):
+                ins_cats[ic["key"]] = ic
         cats = []
         for c in self.cats:
+            ck = c["category"]["key"]
+            ic = ins_cats.get(ck) or {}
+            by_model_map = {t["slug"]: (t.get("by_model") or {}) for t in ic.get("all_terms", [])}
+            models_meta = [
+                {
+                    "name": ms["name"],
+                    "provider": ms.get("provider") or "",
+                    "answers": ms.get("answers", 0),
+                    "avgChars": ms.get("avg_chars", 0),
+                }
+                for ms in ic.get("model_stats", [])
+            ]
             terms = []
             for t in c["terms"]:
                 q0 = t["quotes"][0] if t["quotes"] else None
@@ -1287,12 +1318,15 @@ class Site:
                     "term": t["term"], "slug": t["slug"], "def": t["def"],
                     "forms": t["forms"], "template": t["template"],
                     "answers": t["answers"],
+                    "delta": t.get("delta"),
+                    "byModel": by_model_map.get(t["slug"]) or {},
                     "quote": {"text": q0["text"], "qtext": q0["qtext"], "qslug": q0["question"]} if q0 else None,
                 })
             cats.append({
-                "key": c["category"]["key"], "name": c["category"]["label"],
+                "key": ck, "name": c["category"]["label"],
                 "genrank_url": c["meta"].get("genrank_url") or GENRANK,
                 "answer_count": c["answer_count"], "prev_answer_count": c["prev_answer_count"],
+                "models": models_meta,
                 "terms": terms,
             })
         data = {

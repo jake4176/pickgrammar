@@ -1,28 +1,44 @@
-# 추천문법 (pickgrammar) v3
+# 추천문법 (pickgrammar) v4
 
 [![weekly-update](https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml/badge.svg)](https://github.com/jake4176/pickgrammar/actions/workflows/weekly.yml)
-[![최근 성공 실행](https://img.shields.io/badge/weekly--update-2027--01--01%20success-D2451C)](https://github.com/jake4176/pickgrammar/actions/runs/53109278887)
+[![최근 성공 실행](https://img.shields.io/badge/weekly--update-2027--01--02%20success-D2451C)](https://github.com/jake4176/pickgrammar/actions/runs/53235400510)
 
-<p>
-<img src="docs/screenshots/mobile-home-v3.png" width="240" alt="390×844 모바일 홈 v3 — 첫 화면 미니 문구 입력창과 3초 점검하기 버튼">
-<img src="docs/screenshots/mobile-check-after-v3.png" width="240" alt="390×844 모바일 문구 점검 v3 — Before → After 개선 문구 초안">
-<img src="docs/screenshots/mobile-lighting-v3.png" width="240" alt="390×844 모바일 조명 기준어 사전 v3">
-</p>
-
-![1440×900 데스크톱 문구 점검 v3 — Before → After 비교와 다음 행동 카드](docs/screenshots/desktop-check-after-v3.png)
-
-**v3 첫 화면 미리보기** — 390×844 모바일 3장(홈 첫 화면 미니 점검 상자 · 문구 점검 Before → After 자동 문구 보강기 · 조명 기준어 사전)과 1440×900 데스크톱 1장(`/check/?sample=1`). 모두 헤드리스 Chrome으로 로컬 서빙한 v3 사이트를 실제 캡처한 것입니다(2배 해상도: 모바일 780×1688px, 데스크톱 2880×1800px).
-
-**AI가 상품을 추천할 때 실제 답변에서 반복해 쓰는 ‘추천 이유 표현(기준어)’을 카테고리별 사전으로 모으고, 셀러가 상품 문구를 붙여넣으면 그 말을 담았는지 3초 안에 점검해 주는 정적 웹 도구.** 빠진 기준어 상위 5개를 넣은 **개선 문구(After) 초안**까지 브라우저 안 규칙으로 바로 만들어 줍니다.
+**AI가 상품을 추천할 때 실제 답변 210개에서 반복해 쓰는 ‘추천 이유 표현(기준어)’을 카테고리별 사전으로 모으고, 셀러 상품 문구를 붙여넣으면 3초 안에 ① 기준어 담김/빠짐 점검 ② Before → After 개선 문구 자동 생성 ③ AI 6곳별 공략 궁합표(Before → After) ④ 내 상품 문구 보관함(주간 변화 경보)까지 브라우저 안에서 처리하는 무료 정적 웹 도구.**
 
 - 배포 주소: <https://jake4176.github.io/pickgrammar/>
-- 문구 점검 데모 바로 열기(점검 직후 Before → After 표시): <https://jake4176.github.io/pickgrammar/check/?sample=1>
-- 의외의 발견(인사이트): <https://jake4176.github.io/pickgrammar/insights/>
-- 데이터 출처: [GenRank.com](https://www.genrank.com/ko-kr) 공개 API v2 — 모든 화면에 측정 주와 `출처: GenRank.com`, 원본 페이지 링크를 표시
+- 문구 점검·AI 6곳 공략 궁합 데모 바로 열기: <https://jake4176.github.io/pickgrammar/check/?sample=1>
+- 의외의 발견(인사이트 4가지): <https://jake4176.github.io/pickgrammar/insights/>
+- 디자인 시스템·v4 캡처: <https://jake4176.github.io/pickgrammar/about/#design-system>
+- 데이터 출처: [GenRank.com](https://www.genrank.com/ko-kr) 공개 API v2 — 모든 화면에 측정 주와 `출처: GenRank.com`, 원본 페이지 링크 표시
 - 자동 갱신: **매주 월요일 03:00 KST** (UTC 일요일 18:00, cron `0 18 * * 0`, `.github/workflows/weekly.yml`)
-  - 최근 성공 실행: [2027-01-01 16:50 KST · weekly-update run #53109278887](https://github.com/jake4176/pickgrammar/actions/runs/53109278887) (workflow_dispatch, 성공 — 이 실행이 `weekly update 2027-01-01: snapshot and site` 커밋 `c529f8f`를 만듦)
-  - 전체 실행 기록: <https://github.com/jake4176/pickgrammar/actions>
-- 비용: 0원 (GitHub Pages, 서버 없음, 결제 없음)
+- 비용: 0원 (GitHub Pages, 서버 0대, 외부 AI API 호출 0)
+
+---
+
+## v4에서 바뀐 점 — 3차 AI 심사(57.0/80) 개선 반영
+
+1. **AI 6곳별 공략 궁합표 (독창성)** — `/check` 결과에서 실제 210개 답변의 모델별 기준어 집계(`byModel`)를 브라우저 안에서 교차 계산합니다(`check-data.js` 38.7KB, 외부 API 호출 0). 샘플 문구(`?sample=1`, 조명 `6/20 → 12/20`) 기준 실제 변화:
+   - `GPT-6 Luna`: `6 → 12 / 17 (+6)` · `Naver AI Briefing`: `5 → 11 / 18 (+6)` · `Claude Haiku 5.5`: `5 → 10 / 17 (+5)` · `Gemini 3.5 Flash-Lite`: `6 → 12 / 20 (+6)` · `Google AI Overviews`: `6 → 12 / 20 (+6)` · `Naver AI Tab`: `5 → 9 / 15 (+4)`
+   - 각 AI별로 **아직 빠진 결정적 기준어 1개**를 해당 사전 페이지(`/w/{slug}`)로 바로 연결합니다.
+2. **내 상품 문구 보관함 + 주간 상승 기준어 경보 (재방문 이유)** — 대표 상품명·상세 첫 문단·썸네일 문구를 이름 붙여 브라우저(`localStorage`)에 저장하면, 매주 월요일 03:00 KST 갱신 때마다 **이번 주 새로 오른 기준어(`delta > 0`) 중 내 문구에 빠진 말**을 자동 표시합니다.
+3. **공유 가능한 점검 결과 링크** — `#chk-next` 「다음 행동」 카드에 **이 점검 결과 링크 복사**(`?c=...&text=...&autorun=1`) 버튼을 추가해 팀원과 같은 Before → After 화면을 바로 공유합니다.
+4. **의외의 발견 4가지 수치 전면 재노출 (데이터의 새 쓰임)** — 원문 210개 집계 결과:
+   - ① 선크림 **48개 답변 중 38개**가 `‘백탁’`(SPF50 27개), AI 6곳 모두 5~7개 답변에서 언급
+   - ② 침구 **66개 중 41개**가 `‘세탁’`(촉감 36·호텔 33, 지난주 23→**+18**)
+   - ③ 질문×이름 **914쌍** 중 같은 질문에서 AI 6곳 모두 같은 이름을 댄 것은 **단 3쌍(0.33%)**, **82.8%(757쌍)**는 딱 한 곳에서만 등장
+   - ④ AI 답변 평균 길이 **4.4배** 격차(`Naver AI Tab` 3,321자 vs `Naver AI Briefing` 754자) · 조명 `‘루멘’` 4/48(색온도 26·눈부심 22) · 냉난방 `‘소음’` 33/48(에너지 효율 17)
+5. **디자인 시스템 명문화 (디자인과 만듦새)** — 보라·파란 그라데이션·이모지 아이콘·왼쪽 색 띠 카드·유리 질감·숫자 박스 격자를 **전부 배제**한 인쇄 사전·교정지 스타일:
+   - 색상: 종이 `#FAF6EC` · 보조 종이 `#F1EAD8` · 잉크 `#17140F` · 보조 잉크 `#4B4539` · 괘선 `#C8BFAA` · 강조 주황 `#D2451C` · 형광펜 `#FFD98A`
+   - 글꼴: `Noto Serif KR`(제목·브랜드) + `Noto Sans KR`(본문·표·UI), SIL OFL 1.1
+   - 레이아웃: 본문 최대 `720px`, 모든 모서리 `0px`(직각), 그림자 0, 그라데이션 0, 이모지 0, `1px` 수평 괘선 구분
+
+<p>
+<img src="docs/screenshots/mobile-home-v4.png" width="240" alt="390×844 모바일 홈 v4">
+<img src="docs/screenshots/mobile-check-after-v4.png" width="240" alt="390×844 모바일 문구 점검 v4 — Before → After · AI 6곳 공략 궁합">
+<img src="docs/screenshots/mobile-lighting-v4.png" width="240" alt="390×844 모바일 조명 기준어 사전 v4">
+</p>
+
+![1440×900 데스크톱 문구 점검 v4](docs/screenshots/desktop-check-after-v4.png)
 
 ---
 
